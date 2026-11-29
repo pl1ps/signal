@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T03:53:39.958978Z",
+  "generated_at": "2026-11-29T03:01:36.267725Z",
   "generator_version": 1,
   "sections": [
     {
@@ -11,28 +11,28 @@
           "url": "https://github.com/nexu-io/opengame",
           "source": "github",
           "source_label": "GitHub",
-          "why": "It demonstrates how multiple AI coding agents can work together to help build and customize video games.",
-          "summary": "OpenGame is an open-source platform that orchestrates multiple AI coding agents to create and modify games.",
+          "why": "It gives you a hands-on way to experiment with building game projects using modern AI coding agents like Claude Code.",
+          "summary": "OpenGame provides a framework and game templates that let AI coding agents generate, modify, and build video games.",
           "signal": {
             "metric": "stars",
-            "value": 2366
+            "value": 3011
           },
           "published_at": "2026-11-25T10:35:45Z",
-          "relevance": 0.85
+          "relevance": 0.88
         },
         {
           "title": "DeadInternetStudios/100x-engineer-skill",
           "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
           "source": "github",
           "source_label": "GitHub",
-          "why": "It provides a practical tool to improve the code generation quality of AI developer tools.",
-          "summary": "100x is an open-source prompt framework designed to turn standard LLM prompts into cleaner, formally verified code.",
+          "why": "It offers a practical tool for AI-assisted coding to help turn prompts into robust software.",
+          "summary": "This open-source skill for AI coding assistants attempts to automatically generate production-ready, verified code from user prompts.",
           "signal": {
             "metric": "stars",
-            "value": 961
+            "value": 1823
           },
           "published_at": "2026-11-23T11:06:07Z",
-          "relevance": 0.85
+          "relevance": 0.8
         }
       ]
     },
@@ -45,39 +45,25 @@
           "url": "https://github.com/alesha-pro/llm.asm",
           "source": "github",
           "source_label": "GitHub",
-          "why": "It is an impressive showcase of low-level assembly programming running a machine learning model from scratch.",
-          "summary": "llm.asm is an open-source project that runs an LLM directly on bare-metal hardware using pure x86-64 assembly code.",
+          "why": "It is an impressive open-source project showing how to run LLMs using low-level Assembly code instead of Python.",
+          "summary": "This project runs a small AI model directly on raw x86-64 assembly language without relying on standard C libraries or external software dependencies.",
           "signal": {
             "metric": "stars",
-            "value": 2285
+            "value": 3049
           },
           "published_at": "2026-11-25T07:28:51Z",
-          "relevance": 0.8
-        },
-        {
-          "title": "erkamyaman/safe-anything",
-          "url": "https://github.com/erkamyaman/safe-anything",
-          "source": "github",
-          "source_label": "GitHub",
-          "why": "It helps you practice security best practices by scanning your code and AI agent setups for vulnerabilities.",
-          "summary": "Safe Anything is a fast vulnerability scanner written in Rust that detects security flaws and leaked secrets in code bases and AI setups.",
-          "signal": {
-            "metric": "stars",
-            "value": 835
-          },
-          "published_at": "2026-11-22T16:44:10Z",
-          "relevance": 0.75
+          "relevance": 0.85
         },
         {
           "title": "gary23w/f-ck_data_brokers",
           "url": "https://github.com/gary23w/f-ck_data_brokers",
           "source": "github",
           "source_label": "GitHub",
-          "why": "It is a great example of a practical Python script built to automate personal privacy tasks.",
-          "summary": "fck_data_brokers is a free Python script that sends automated data deletion requests to data brokers on your behalf.",
+          "why": "As a beginner Python developer, this is a clean, practical open-source automation script you can study or use yourself.",
+          "summary": "This open-source Python script automates sending data removal and opt-out requests to online data brokers to protect personal privacy.",
           "signal": {
             "metric": "stars",
-            "value": 768
+            "value": 1400
           },
           "published_at": "2026-11-26T17:53:07Z",
           "relevance": 0.75
@@ -89,60 +75,46 @@
       "title": "Tech Discussion",
       "items": [
         {
-          "title": "1Password Security Incident",
-          "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "why": "Security notices from major software tools like 1Password are important to follow as a software developer.",
-          "summary": "Password manager 1Password disclosed a security incident, sparking widespread discussion around account security and credential safety.",
+          "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+          "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+          "source": "news",
+          "source_label": "BBC World",
+          "why": "It tracks high-stakes legal battles among major tech giants shaping the AI industry.",
+          "summary": "OpenAI has filed a lawsuit against Apple, claiming Apple stole trade secrets by hiring a former OpenAI employee.",
           "signal": {
-            "metric": "points",
-            "value": 1702
+            "metric": "",
+            "value": 0
           },
-          "published_at": "2026-11-25T17:18:26Z",
-          "relevance": 0.88
+          "published_at": "2026-11-28T11:35:34Z",
+          "relevance": 0.86
         },
         {
-          "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
-          "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+          "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+          "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
           "source": "hackernews",
           "source_label": "Hacker News",
-          "why": "It highlights the real-world risks when people rely on automated AI tools for crucial communication.",
-          "summary": "A tenant was evicted after an automated AI landlord assistant inaccurately informed her that she could delay her rent payment.",
+          "why": "If you download open-source LLMs from Hugging Face for your projects, you need to be aware of security risks hidden inside model files.",
+          "summary": "Security researchers found that thousands of users downloaded GGUF format AI model files from Hugging Face that contained concealed malware.",
           "signal": {
             "metric": "points",
-            "value": 85
+            "value": 271
           },
-          "published_at": "2026-11-28T01:32:56Z",
+          "published_at": "2026-11-28T11:57:04Z",
+          "relevance": 0.85
+        },
+        {
+          "title": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
+          "url": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "why": "It highlights major privacy and ethical issues in AI startups when user chat data gets treated as bankruptcy assets.",
+          "summary": "AI chatbot company Character.ai is auctioning off user chat logs as part of its bankruptcy proceedings, raising serious privacy concerns.",
+          "signal": {
+            "metric": "points",
+            "value": 56
+          },
+          "published_at": "2026-11-28T20:10:36Z",
           "relevance": 0.82
-        },
-        {
-          "title": "AI made self-hosting fun again",
-          "url": "https://janlukas.blog/posts/ai-self-hosting",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "why": "It offers perspective on how modern AI coding tools make running your own web services much simpler.",
-          "summary": "This article discusses how AI assistants have made setting up and managing self-hosted personal applications accessible and fun again.",
-          "signal": {
-            "metric": "points",
-            "value": 1107
-          },
-          "published_at": "2026-11-26T21:47:45Z",
-          "relevance": 0.8
-        },
-        {
-          "title": "US Air Force's cloud computing platform hacked",
-          "url": "https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "why": "It highlights a major cybersecurity breach affecting critical military cloud infrastructure.",
-          "summary": "Reports indicate that the US Air Force cloud computing environment experienced a security breach by hackers.",
-          "signal": {
-            "metric": "points",
-            "value": 336
-          },
-          "published_at": "2026-11-27T12:54:11Z",
-          "relevance": 0.78
         }
       ]
     },
@@ -151,38 +123,66 @@
       "title": "World",
       "items": [
         {
-          "title": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
-          "url": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
-          "source": "news",
-          "source_label": "BBC World",
-          "why": "It gives you an update on key international diplomatic developments regarding the war in Ukraine.",
-          "summary": "Ukrainian President Volodymyr Zelensky criticized US diplomatic approaches toward Russia and called for stronger international pressure to end the war.",
-          "signal": {
-            "metric": "",
-            "value": 0
-          },
-          "published_at": "2026-11-27T18:00:40Z",
-          "relevance": 0.85
-        },
-        {
-          "title": "Parts of US clean up after Thanksgiving storm lashes East Coast",
-          "url": "https://www.aljazeera.com/news/2026/11/28/parts-of-us-clean-up-after-thanksgiving-storm-lashes-east-coast?traffic_source=rss",
+          "title": "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
           "source": "news",
           "source_label": "Al Jazeera",
-          "why": "It covers a major natural event affecting infrastructure and power across the US.",
-          "summary": "A severe holiday storm brought heavy rain, wind, and snow to the US East Coast, leaving hundreds of thousands without electricity.",
+          "why": "It provides essential coverage of major escalating conflicts affecting global trade and security.",
+          "summary": "An oil tanker in the Strait of Hormuz caught fire after hitting a naval mine amid ongoing military clashes involving Iran.",
           "signal": {
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-11-28T03:00:00Z",
-          "relevance": 0.7
+          "published_at": "2026-11-29T00:00:47Z",
+          "relevance": 0.82
+        },
+        {
+          "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+          "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+          "source": "news",
+          "source_label": "BBC World",
+          "why": "It keeps you informed on major international news and human rights developments.",
+          "summary": "Military air strikes in Myanmar have killed dozens of civilians after targeting a school and a wedding venue.",
+          "signal": {
+            "metric": "",
+            "value": 0
+          },
+          "published_at": "2026-11-28T16:53:20Z",
+          "relevance": 0.8
+        },
+        {
+          "title": "COP31 climate talks fail to reach an agreement on fossil fuel language",
+          "url": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
+          "source": "news",
+          "source_label": "NPR News",
+          "why": "It covers important global environmental policy developments.",
+          "summary": "The COP31 UN climate conference ended without a final deal after delegates failed to agree on explicit language regarding fossil fuel reduction.",
+          "signal": {
+            "metric": "",
+            "value": 0
+          },
+          "published_at": "2026-11-28T14:28:45Z",
+          "relevance": 0.78
+        },
+        {
+          "title": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
+          "url": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
+          "source": "news",
+          "source_label": "NPR News",
+          "why": "It keeps you updated on key U.S. economic and financial news.",
+          "summary": "U.S. banking regulators officially shut down United Fidelity Bank, marking the largest domestic bank failure of the year.",
+          "signal": {
+            "metric": "",
+            "value": 0
+          },
+          "published_at": "2026-11-29T02:03:19Z",
+          "relevance": 0.75
         }
       ]
     }
   ],
   "readout": {
-    "scanned": 102,
+    "scanned": 97,
     "kept": 11,
     "levels": [
       {
@@ -190,23 +190,7 @@
         "kept": true
       },
       {
-        "v": 0.8,
-        "kept": true
-      },
-      {
-        "v": 0.75,
-        "kept": true
-      },
-      {
-        "v": 0.25,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.8,
+        "v": 0.88,
         "kept": true
       },
       {
@@ -222,8 +206,20 @@
         "kept": false
       },
       {
-        "v": 0.78,
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.85,
         "kept": true
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
       },
       {
         "v": 0.143,
@@ -238,7 +234,39 @@
         "kept": false
       },
       {
-        "v": 0.85,
+        "v": 0.8,
+        "kept": true
+      },
+      {
+        "v": 0.86,
+        "kept": true
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.75,
+        "kept": true
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.78,
         "kept": true
       },
       {
@@ -262,7 +290,7 @@
         "kept": false
       },
       {
-        "v": 0.7,
+        "v": 0.82,
         "kept": true
       },
       {
@@ -270,18 +298,6 @@
         "kept": false
       },
       {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
         "v": 0.0,
         "kept": false
       },
@@ -302,15 +318,7 @@
         "kept": false
       },
       {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.88,
+        "v": 0.8,
         "kept": true
       },
       {
@@ -360,14 +368,6 @@
       {
         "v": 0.0,
         "kept": false
-      },
-      {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.85,
-        "kept": true
       },
       {
         "v": 0.0,
