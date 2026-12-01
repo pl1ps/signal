@@ -1,100 +1,94 @@
 {
-  "generated_at": "2026-11-30T03:24:06.107081Z",
+  "generated_at": "2026-12-01T10:52:12.507423Z",
   "generator_version": 1,
   "sections": [
     {
-      "id": "ai-tools",
-      "title": "AI & Tools",
+      "id": "code-projects",
+      "title": "Code & Projects",
       "items": [
+        {
+          "title": "alesha-pro/llm.asm",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "source": "github",
+          "source_label": "GitHub",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "stars",
+            "value": 4402
+          },
+          "published_at": "2026-11-25T07:28:51Z",
+          "relevance": 0.0
+        },
         {
           "title": "nexu-io/opengame",
           "url": "https://github.com/nexu-io/opengame",
           "source": "github",
           "source_label": "GitHub",
-          "why": "It shows how multiple AI coding agents can work together to build complex applications like games.",
-          "summary": "OpenGame is an open-source platform that orchestrates over 20 coding agents to function as a full-stack AI game development studio.",
+          "why": "",
+          "summary": "",
           "signal": {
             "metric": "stars",
-            "value": 3691
+            "value": 4355
           },
           "published_at": "2026-11-25T10:35:45Z",
-          "relevance": 0.88
+          "relevance": 0.0
         },
         {
-          "title": "chunkbuffer/gemma-3-local-ai-win64",
-          "url": "https://github.com/chunkbuffer/gemma-3-local-ai-win64",
+          "title": "gary23w/f-ck_data_brokers",
+          "url": "https://github.com/gary23w/f-ck_data_brokers",
           "source": "github",
           "source_label": "GitHub",
-          "why": "It gives you an easy way to run open-source language models directly on your Windows computer without relying on cloud services.",
-          "summary": "A standalone Windows application for running Google's Gemma 3 open AI model locally on your graphics card with a web workspace.",
+          "why": "",
+          "summary": "",
           "signal": {
             "metric": "stars",
-            "value": 793
+            "value": 3424
           },
-          "published_at": "2026-11-30T02:41:13Z",
-          "relevance": 0.82
+          "published_at": "2026-11-26T17:53:07Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "Red2076-arch/waifu2x-image-upscaler-windows",
+          "url": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows",
+          "source": "github",
+          "source_label": "GitHub",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "stars",
+            "value": 1687
+          },
+          "published_at": "2026-11-27T15:17:56Z",
+          "relevance": 0.0
         },
         {
           "title": "sol1560/Captae",
           "url": "https://github.com/sol1560/Captae",
           "source": "github",
           "source_label": "GitHub",
-          "why": "It demonstrates how media tools can integrate directly with AI assistants using standard protocols like MCP.",
-          "summary": "Captae is a cross-platform media downloader that includes a Model Context Protocol (MCP) server, allowing AI assistants to control your local media library.",
+          "why": "",
+          "summary": "",
           "signal": {
             "metric": "stars",
-            "value": 1241
+            "value": 1604
           },
           "published_at": "2026-11-26T17:28:47Z",
-          "relevance": 0.8
-        }
-      ]
-    },
-    {
-      "id": "code-projects",
-      "title": "Code & Projects",
-      "items": [
-        {
-          "title": "gary23w/f-ck_data_brokers",
-          "url": "https://github.com/gary23w/f-ck_data_brokers",
-          "source": "github",
-          "source_label": "GitHub",
-          "why": "This is a great real-world example of using simple Python scripts to automate practical everyday tasks like privacy management.",
-          "summary": "An open-source Python tool that automatically submits opt-out and personal data removal requests to data brokers on your behalf.",
-          "signal": {
-            "metric": "stars",
-            "value": 2073
-          },
-          "published_at": "2026-11-26T17:53:07Z",
-          "relevance": 0.85
+          "relevance": 0.0
         },
         {
-          "title": "beautifulrem/tdl-next",
-          "url": "https://github.com/beautifulrem/tdl-next",
+          "title": "trustno1-coder/VIctory-NVIDIA",
+          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
           "source": "github",
           "source_label": "GitHub",
-          "why": "It offers a great reference project in Rust for building terminal user interfaces (TUIs) and managing media downloads.",
-          "summary": "A high-performance command-line tool and terminal interface written in Rust for downloading, uploading, and managing Telegram files.",
+          "why": "",
+          "summary": "",
           "signal": {
             "metric": "stars",
-            "value": 1006
+            "value": 11177
           },
-          "published_at": "2026-11-26T17:00:03Z",
-          "relevance": 0.78
-        },
-        {
-          "title": "Show HN: I made a tiny live replica of SFO",
-          "url": "https://tinysfo.com/",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "why": "It is an inspiring example of what a solo developer can build in the browser using web technologies and real-time data.",
-          "summary": "A browser-based interactive simulation of San Francisco International Airport featuring real-time flight tracking, radio audio, and custom artwork.",
-          "signal": {
-            "metric": "points",
-            "value": 590
-          },
-          "published_at": "2026-11-28T20:19:37Z",
-          "relevance": 0.75
+          "published_at": "2026-11-25T23:35:29Z",
+          "relevance": 0.0
         }
       ]
     },
@@ -103,32 +97,88 @@
       "title": "Tech Discussion",
       "items": [
         {
-          "title": "Claude and I found a dwarf planet candidate",
-          "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+          "title": "Cryptanalytic result from Anthropic: paper title leaked",
+          "url": "https://twitter.com/justalexoki/status/2127397764250456277",
           "source": "hackernews",
           "source_label": "Hacker News",
-          "why": "It demonstrates a practical real-world success story of using LLMs like Claude to analyze scientific data.",
-          "summary": "An amateur astronomer collaborated with Anthropic's Claude AI model to discover a potential new dwarf planet in astronomical datasets.",
+          "why": "",
+          "summary": "",
           "signal": {
             "metric": "points",
-            "value": 187
+            "value": 550
           },
-          "published_at": "2026-11-29T23:39:37Z",
-          "relevance": 0.86
+          "published_at": "2026-11-30T15:41:36Z",
+          "relevance": 0.0
         },
         {
-          "title": "College Board says hackers likely used AI to access student accounts",
-          "url": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
-          "source": "news",
-          "source_label": "NPR News",
-          "why": "As a student, this security incident highlights how automated AI tools are increasingly being used in cyber attacks against educational platforms.",
-          "summary": "The College Board reported that attackers likely used automated AI tools to breach student portal accounts and financial aid systems.",
+          "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+          "url": "https://weights-as-code.pages.dev/",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "why": "",
+          "summary": "",
           "signal": {
-            "metric": "",
-            "value": 0
+            "metric": "points",
+            "value": 513
           },
-          "published_at": "2026-11-29T16:32:50Z",
-          "relevance": 0.84
+          "published_at": "2026-11-30T13:00:19Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "We Must Pace the Frontier, Part 2",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "points",
+            "value": 509
+          },
+          "published_at": "2026-11-30T13:35:52Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "CrowdGPT – A Collaboratively Trained AI",
+          "url": "https://www.crowdgpt.net/",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "points",
+            "value": 472
+          },
+          "published_at": "2026-11-30T19:48:01Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "A Visual Guide to Agent Harnesses",
+          "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "points",
+            "value": 305
+          },
+          "published_at": "2026-11-30T16:45:17Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "People must remain in control of the future",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "points",
+            "value": 253
+          },
+          "published_at": "2026-11-30T18:49:06Z",
+          "relevance": 0.0
         }
       ]
     },
@@ -137,239 +187,295 @@
       "title": "World",
       "items": [
         {
-          "title": "Spain's conservative party wins, but will need far-right to govern",
-          "url": "https://www.npr.org/2026/11/29/nx-s1-6054932/spains-far-right-to-form-a-coalition-with-conservatives",
-          "source": "news",
-          "source_label": "NPR News",
-          "why": "It keeps you updated on major political election results shaping European governance.",
-          "summary": "Spain's conservative People's Party won the most parliamentary seats in a national election, but will require support from a far-right party to form a government.",
-          "signal": {
-            "metric": "",
-            "value": 0
-          },
-          "published_at": "2026-11-29T22:23:49Z",
-          "relevance": 0.72
-        },
-        {
-          "title": "What you need to know about Rodrigo Duterte’s historic ICC trial",
-          "url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
+          "title": "Anthropic says it has found potential flaws in encryption technology",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
           "source": "news",
           "source_label": "BBC World",
-          "why": "It keeps you informed on a historic international justice trial involving a former head of state.",
-          "summary": "Former Philippine President Rodrigo Duterte is facing trial at the International Criminal Court for alleged crimes against humanity.",
+          "why": "",
+          "summary": "",
           "signal": {
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-11-30T02:00:50Z",
-          "relevance": 0.7
+          "published_at": "2026-12-01T08:40:34Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "Pakistan asks Netflix to block Indian content in tit-for-tat move",
+          "url": "https://www.bbc.co.uk/news/articles/c9n70e4g3r7yo?at_medium=RSS&at_campaign=rss",
+          "source": "news",
+          "source_label": "BBC World",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "",
+            "value": 0
+          },
+          "published_at": "2026-12-01T07:33:52Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
+          "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
+          "source": "news",
+          "source_label": "NPR News",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "",
+            "value": 0
+          },
+          "published_at": "2026-12-01T10:38:36Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "Nvidia CEO Jensen Huang's week on Capitol Hill kicks off with closed-door hearing",
+          "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
+          "source": "news",
+          "source_label": "NPR News",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "",
+            "value": 0
+          },
+          "published_at": "2026-12-01T10:00:00Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "Canadian government detects suspected AI-assisted cyberattack",
+          "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
+          "source": "news",
+          "source_label": "NPR News",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "",
+            "value": 0
+          },
+          "published_at": "2026-12-01T06:21:51Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China",
+          "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
+          "source": "news",
+          "source_label": "NPR News",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "",
+            "value": 0
+          },
+          "published_at": "2026-12-01T01:47:24Z",
+          "relevance": 0.0
         }
       ]
     }
   ],
   "readout": {
-    "scanned": 102,
-    "kept": 10,
+    "scanned": 104,
+    "kept": 18,
     "levels": [
       {
-        "v": 0.25,
-        "kept": false
-      },
-      {
-        "v": 0.88,
+        "v": 0.55,
         "kept": true
       },
       {
-        "v": 0.85,
+        "v": 0.55,
         "kept": true
       },
       {
-        "v": 0.8,
+        "v": 0.55,
         "kept": true
       },
       {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.82,
+        "v": 0.55,
         "kept": true
       },
       {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.75,
+        "v": 0.55,
         "kept": true
       },
       {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.86,
+        "v": 0.55,
         "kept": true
       },
       {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.7,
+        "v": 0.55,
         "kept": true
       },
       {
-        "v": 0.72,
+        "v": 0.55,
         "kept": true
       },
       {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.84,
+        "v": 0.55,
         "kept": true
       },
       {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.78,
+        "v": 0.55,
         "kept": true
       },
       {
-        "v": 0.0,
-        "kept": false
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
       }
     ]
   },
@@ -381,6 +487,6 @@
       "news"
     ],
     "sources_failed": [],
-    "ai_used": true
+    "ai_used": false
   }
 }
