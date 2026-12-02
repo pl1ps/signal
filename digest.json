@@ -1,94 +1,120 @@
 {
-  "generated_at": "2026-12-01T10:52:12.507423Z",
+  "generated_at": "2026-12-02T17:26:05.536422Z",
   "generator_version": 1,
   "sections": [
     {
-      "id": "code-projects",
-      "title": "Code & Projects",
+      "id": "ai-tools",
+      "title": "AI & Tools",
       "items": [
         {
-          "title": "alesha-pro/llm.asm",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "source": "github",
-          "source_label": "GitHub",
-          "why": "",
-          "summary": "",
+          "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+          "url": "https://www.aboutamazon.com/amazon-ergo",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "why": "It highlights a major open-source AI model release from a top tech company that you can experiment with.",
+          "summary": "Amazon released Ergo, its first open-weights AI model designed to provide fast, cost-effective language processing for developers.",
           "signal": {
-            "metric": "stars",
-            "value": 4402
+            "metric": "points",
+            "value": 1711
           },
-          "published_at": "2026-11-25T07:28:51Z",
-          "relevance": 0.0
+          "published_at": "2026-12-01T17:52:30Z",
+          "relevance": 0.87
         },
         {
-          "title": "nexu-io/opengame",
-          "url": "https://github.com/nexu-io/opengame",
+          "title": "sherwinvishesh/clara",
+          "url": "https://github.com/sherwinvishesh/clara",
           "source": "github",
           "source_label": "GitHub",
-          "why": "",
-          "summary": "",
+          "why": "It gives you insight into how modern software teams organize work around AI coding assistants.",
+          "summary": "Clara is a Git-friendly project management tool where tasks are stored as Markdown files and interacted with by human devs and AI agents alike.",
           "signal": {
             "metric": "stars",
-            "value": 4355
+            "value": 717
           },
-          "published_at": "2026-11-25T10:35:45Z",
-          "relevance": 0.0
+          "published_at": "2026-11-26T23:46:06Z",
+          "relevance": 0.85
         },
         {
-          "title": "gary23w/f-ck_data_brokers",
-          "url": "https://github.com/gary23w/f-ck_data_brokers",
+          "title": "Root0ne/gguf-radar",
+          "url": "https://github.com/Root0ne/gguf-radar",
           "source": "github",
           "source_label": "GitHub",
-          "why": "",
-          "summary": "",
+          "why": "It provides a practical security solution for safely trying out open-source LLMs on your own machine.",
+          "summary": "GGUF Radar is a security tool that inspects downloaded open-source AI model files for hidden malware before you run them.",
           "signal": {
             "metric": "stars",
-            "value": 3424
+            "value": 614
           },
-          "published_at": "2026-11-26T17:53:07Z",
-          "relevance": 0.0
+          "published_at": "2026-11-27T16:43:35Z",
+          "relevance": 0.82
         },
         {
-          "title": "Red2076-arch/waifu2x-image-upscaler-windows",
-          "url": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows",
-          "source": "github",
-          "source_label": "GitHub",
-          "why": "",
-          "summary": "",
+          "title": "Show HN: A GUI for polishing the text your coding agent writes",
+          "url": "https://draftmux.raine.dev/",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "why": "It offers a hands-on way to improve how you write prompts when coding alongside AI tools.",
+          "summary": "This desktop tool provides a visual user interface to inspect and polish the text instructions sent to AI programming agents.",
           "signal": {
-            "metric": "stars",
-            "value": 1687
+            "metric": "points",
+            "value": 222
           },
-          "published_at": "2026-11-27T15:17:56Z",
-          "relevance": 0.0
+          "published_at": "2026-12-01T11:29:50Z",
+          "relevance": 0.8
         },
         {
           "title": "sol1560/Captae",
           "url": "https://github.com/sol1560/Captae",
           "source": "github",
           "source_label": "GitHub",
-          "why": "",
-          "summary": "",
+          "why": "It shows how everyday desktop utility software can integrate directly with AI assistants using open standards.",
+          "summary": "Captae is a desktop media downloader that works across platforms and connects directly to AI assistants via Model Context Protocol.",
           "signal": {
             "metric": "stars",
-            "value": 1604
+            "value": 1766
           },
           "published_at": "2026-11-26T17:28:47Z",
-          "relevance": 0.0
-        },
+          "relevance": 0.78
+        }
+      ]
+    },
+    {
+      "id": "code-projects",
+      "title": "Code & Projects",
+      "items": [
         {
-          "title": "trustno1-coder/VIctory-NVIDIA",
-          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+          "title": "gary23w/f-ck_data_brokers",
+          "url": "https://github.com/gary23w/f-ck_data_brokers",
           "source": "github",
           "source_label": "GitHub",
-          "why": "",
-          "summary": "",
+          "why": "It is a practical Python open-source project showing how automation scripts can solve real-world daily problems.",
+          "summary": "This is an open-source Python tool that automatically submits privacy opt-out and data deletion requests to data collection brokers.",
           "signal": {
             "metric": "stars",
-            "value": 11177
+            "value": 3972
           },
-          "published_at": "2026-11-25T23:35:29Z",
-          "relevance": 0.0
+          "published_at": "2026-11-26T17:53:07Z",
+          "relevance": 0.8
+        }
+      ]
+    },
+    {
+      "id": "learn-career",
+      "title": "Learn & Career",
+      "items": [
+        {
+          "title": "Job hunting? Employers prefer critical-thinking skills to AI chops",
+          "url": "https://www.npr.org/2026/12/02/nx-s1-6058061/jobs-hiring-ai-communication-critical-thinking",
+          "source": "news",
+          "source_label": "NPR News",
+          "why": "It offers reassuring career advice on focusing on core CS fundamentals while preparing for job searches.",
+          "summary": "A survey of employers reveals that hiring managers value fundamental critical-thinking and problem-solving skills over familiarity with specific AI software.",
+          "signal": {
+            "metric": "",
+            "value": 0
+          },
+          "published_at": "2026-12-02T10:00:00Z",
+          "relevance": 0.92
         }
       ]
     },
@@ -97,88 +123,18 @@
       "title": "Tech Discussion",
       "items": [
         {
-          "title": "Cryptanalytic result from Anthropic: paper title leaked",
-          "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+          "title": "Ty 1.0: Fast Python type checker and language server",
+          "url": "https://astral.sh/blog/ty-1.0",
           "source": "hackernews",
           "source_label": "Hacker News",
-          "why": "",
-          "summary": "",
+          "why": "As a Python learner, using high-speed type checkers can help you spot mistakes and learn proper coding patterns faster.",
+          "summary": "Ty 1.0 is a fast new developer tool for Python that checks your code for type errors and powers autocomplete in code editors.",
           "signal": {
             "metric": "points",
-            "value": 550
+            "value": 690
           },
-          "published_at": "2026-11-30T15:41:36Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
-          "url": "https://weights-as-code.pages.dev/",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "points",
-            "value": 513
-          },
-          "published_at": "2026-11-30T13:00:19Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "We Must Pace the Frontier, Part 2",
-          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "points",
-            "value": 509
-          },
-          "published_at": "2026-11-30T13:35:52Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "CrowdGPT – A Collaboratively Trained AI",
-          "url": "https://www.crowdgpt.net/",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "points",
-            "value": 472
-          },
-          "published_at": "2026-11-30T19:48:01Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "A Visual Guide to Agent Harnesses",
-          "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "points",
-            "value": 305
-          },
-          "published_at": "2026-11-30T16:45:17Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "People must remain in control of the future",
-          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "points",
-            "value": 253
-          },
-          "published_at": "2026-11-30T18:49:06Z",
-          "relevance": 0.0
+          "published_at": "2026-12-01T16:55:20Z",
+          "relevance": 0.88
         }
       ]
     },
@@ -187,294 +143,238 @@
       "title": "World",
       "items": [
         {
-          "title": "Anthropic says it has found potential flaws in encryption technology",
-          "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+          "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+          "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
           "source": "news",
           "source_label": "BBC World",
-          "why": "",
-          "summary": "",
+          "why": "This marks a major historical moment in global business, finance, and philanthropy.",
+          "summary": "Warren Buffett, the famous head of Berkshire Hathaway and one of the world's most influential investors, has died at age 96.",
           "signal": {
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-01T08:40:34Z",
-          "relevance": 0.0
+          "published_at": "2026-12-02T09:37:40Z",
+          "relevance": 0.95
         },
         {
-          "title": "Pakistan asks Netflix to block Indian content in tit-for-tat move",
-          "url": "https://www.bbc.co.uk/news/articles/c9n70e4g3r7yo?at_medium=RSS&at_campaign=rss",
+          "title": "Rubio warns Ukraine war risks spreading into other countries",
+          "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
           "source": "news",
           "source_label": "BBC World",
-          "why": "",
-          "summary": "",
+          "why": "This is a key update on escalating global geopolitical security risks in Europe.",
+          "summary": "US officials warned NATO members in Brussels that the conflict in Ukraine is increasingly threatening to spill over into neighboring European countries.",
           "signal": {
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-01T07:33:52Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
-          "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
-          "source": "news",
-          "source_label": "NPR News",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "",
-            "value": 0
-          },
-          "published_at": "2026-12-01T10:38:36Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "Nvidia CEO Jensen Huang's week on Capitol Hill kicks off with closed-door hearing",
-          "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
-          "source": "news",
-          "source_label": "NPR News",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "",
-            "value": 0
-          },
-          "published_at": "2026-12-01T10:00:00Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "Canadian government detects suspected AI-assisted cyberattack",
-          "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
-          "source": "news",
-          "source_label": "NPR News",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "",
-            "value": 0
-          },
-          "published_at": "2026-12-01T06:21:51Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China",
-          "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
-          "source": "news",
-          "source_label": "NPR News",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "",
-            "value": 0
-          },
-          "published_at": "2026-12-01T01:47:24Z",
-          "relevance": 0.0
+          "published_at": "2026-12-02T17:18:34Z",
+          "relevance": 0.9
         }
       ]
     }
   ],
   "readout": {
-    "scanned": 104,
-    "kept": 18,
+    "scanned": 107,
+    "kept": 10,
     "levels": [
       {
-        "v": 0.55,
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.8,
         "kept": true
       },
       {
-        "v": 0.55,
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.78,
         "kept": true
       },
       {
-        "v": 0.55,
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.85,
         "kept": true
       },
       {
-        "v": 0.55,
+        "v": 0.88,
         "kept": true
       },
       {
-        "v": 0.55,
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.82,
         "kept": true
       },
       {
-        "v": 0.55,
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.8,
         "kept": true
       },
       {
-        "v": 0.55,
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.9,
         "kept": true
       },
       {
-        "v": 0.55,
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.95,
         "kept": true
       },
       {
-        "v": 0.55,
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.92,
         "kept": true
       },
       {
-        "v": 0.55,
-        "kept": true
+        "v": 0.143,
+        "kept": false
       },
       {
-        "v": 0.55,
-        "kept": true
+        "v": 0.143,
+        "kept": false
       },
       {
-        "v": 0.55,
-        "kept": true
+        "v": 0.143,
+        "kept": false
       },
       {
-        "v": 0.55,
-        "kept": true
+        "v": 0.143,
+        "kept": false
       },
       {
-        "v": 0.55,
-        "kept": true
+        "v": 0.143,
+        "kept": false
       },
       {
-        "v": 0.55,
-        "kept": true
+        "v": 0.143,
+        "kept": false
       },
       {
-        "v": 0.55,
-        "kept": true
+        "v": 0.0,
+        "kept": false
       },
       {
-        "v": 0.55,
-        "kept": true
+        "v": 0.0,
+        "kept": false
       },
       {
-        "v": 0.55,
-        "kept": true
+        "v": 0.0,
+        "kept": false
       },
       {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
+        "v": 0.87,
         "kept": true
       }
     ]
@@ -487,6 +387,6 @@
       "news"
     ],
     "sources_failed": [],
-    "ai_used": false
+    "ai_used": true
   }
 }
