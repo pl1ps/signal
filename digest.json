@@ -1,120 +1,94 @@
 {
-  "generated_at": "2026-12-02T17:26:05.536422Z",
+  "generated_at": "2026-12-03T21:33:07.931644Z",
   "generator_version": 1,
   "sections": [
-    {
-      "id": "ai-tools",
-      "title": "AI & Tools",
-      "items": [
-        {
-          "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-          "url": "https://www.aboutamazon.com/amazon-ergo",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "why": "It highlights a major open-source AI model release from a top tech company that you can experiment with.",
-          "summary": "Amazon released Ergo, its first open-weights AI model designed to provide fast, cost-effective language processing for developers.",
-          "signal": {
-            "metric": "points",
-            "value": 1711
-          },
-          "published_at": "2026-12-01T17:52:30Z",
-          "relevance": 0.87
-        },
-        {
-          "title": "sherwinvishesh/clara",
-          "url": "https://github.com/sherwinvishesh/clara",
-          "source": "github",
-          "source_label": "GitHub",
-          "why": "It gives you insight into how modern software teams organize work around AI coding assistants.",
-          "summary": "Clara is a Git-friendly project management tool where tasks are stored as Markdown files and interacted with by human devs and AI agents alike.",
-          "signal": {
-            "metric": "stars",
-            "value": 717
-          },
-          "published_at": "2026-11-26T23:46:06Z",
-          "relevance": 0.85
-        },
-        {
-          "title": "Root0ne/gguf-radar",
-          "url": "https://github.com/Root0ne/gguf-radar",
-          "source": "github",
-          "source_label": "GitHub",
-          "why": "It provides a practical security solution for safely trying out open-source LLMs on your own machine.",
-          "summary": "GGUF Radar is a security tool that inspects downloaded open-source AI model files for hidden malware before you run them.",
-          "signal": {
-            "metric": "stars",
-            "value": 614
-          },
-          "published_at": "2026-11-27T16:43:35Z",
-          "relevance": 0.82
-        },
-        {
-          "title": "Show HN: A GUI for polishing the text your coding agent writes",
-          "url": "https://draftmux.raine.dev/",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "why": "It offers a hands-on way to improve how you write prompts when coding alongside AI tools.",
-          "summary": "This desktop tool provides a visual user interface to inspect and polish the text instructions sent to AI programming agents.",
-          "signal": {
-            "metric": "points",
-            "value": 222
-          },
-          "published_at": "2026-12-01T11:29:50Z",
-          "relevance": 0.8
-        },
-        {
-          "title": "sol1560/Captae",
-          "url": "https://github.com/sol1560/Captae",
-          "source": "github",
-          "source_label": "GitHub",
-          "why": "It shows how everyday desktop utility software can integrate directly with AI assistants using open standards.",
-          "summary": "Captae is a desktop media downloader that works across platforms and connects directly to AI assistants via Model Context Protocol.",
-          "signal": {
-            "metric": "stars",
-            "value": 1766
-          },
-          "published_at": "2026-11-26T17:28:47Z",
-          "relevance": 0.78
-        }
-      ]
-    },
     {
       "id": "code-projects",
       "title": "Code & Projects",
       "items": [
         {
-          "title": "gary23w/f-ck_data_brokers",
-          "url": "https://github.com/gary23w/f-ck_data_brokers",
+          "title": "wrong-nebula/forma",
+          "url": "https://github.com/wrong-nebula/forma",
           "source": "github",
           "source_label": "GitHub",
-          "why": "It is a practical Python open-source project showing how automation scripts can solve real-world daily problems.",
-          "summary": "This is an open-source Python tool that automatically submits privacy opt-out and data deletion requests to data collection brokers.",
+          "why": "",
+          "summary": "",
           "signal": {
             "metric": "stars",
-            "value": 3972
+            "value": 4643
           },
-          "published_at": "2026-11-26T17:53:07Z",
-          "relevance": 0.8
-        }
-      ]
-    },
-    {
-      "id": "learn-career",
-      "title": "Learn & Career",
-      "items": [
+          "published_at": "2026-12-02T18:09:07Z",
+          "relevance": 0.0
+        },
         {
-          "title": "Job hunting? Employers prefer critical-thinking skills to AI chops",
-          "url": "https://www.npr.org/2026/12/02/nx-s1-6058061/jobs-hiring-ai-communication-critical-thinking",
-          "source": "news",
-          "source_label": "NPR News",
-          "why": "It offers reassuring career advice on focusing on core CS fundamentals while preparing for job searches.",
-          "summary": "A survey of employers reveals that hiring managers value fundamental critical-thinking and problem-solving skills over familiarity with specific AI software.",
+          "title": "mocasus/unprompted",
+          "url": "https://github.com/mocasus/unprompted",
+          "source": "github",
+          "source_label": "GitHub",
+          "why": "",
+          "summary": "",
           "signal": {
-            "metric": "",
-            "value": 0
+            "metric": "stars",
+            "value": 580
           },
-          "published_at": "2026-12-02T10:00:00Z",
-          "relevance": 0.92
+          "published_at": "2026-11-29T15:09:21Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "nullmoth/daisy",
+          "url": "https://github.com/nullmoth/daisy",
+          "source": "github",
+          "source_label": "GitHub",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "stars",
+            "value": 519
+          },
+          "published_at": "2026-11-28T18:11:52Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "lumtekvn/lumreels",
+          "url": "https://github.com/lumtekvn/lumreels",
+          "source": "github",
+          "source_label": "GitHub",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "stars",
+            "value": 472
+          },
+          "published_at": "2026-11-27T17:34:40Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "QuixiAI/nvdriver",
+          "url": "https://github.com/QuixiAI/nvdriver",
+          "source": "github",
+          "source_label": "GitHub",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "stars",
+            "value": 6260
+          },
+          "published_at": "2026-11-27T20:42:34Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "Wangdev0/ebti",
+          "url": "https://github.com/Wangdev0/ebti",
+          "source": "github",
+          "source_label": "GitHub",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "stars",
+            "value": 1160
+          },
+          "published_at": "2026-11-30T16:12:36Z",
+          "relevance": 0.0
         }
       ]
     },
@@ -123,18 +97,88 @@
       "title": "Tech Discussion",
       "items": [
         {
-          "title": "Ty 1.0: Fast Python type checker and language server",
-          "url": "https://astral.sh/blog/ty-1.0",
+          "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+          "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
           "source": "hackernews",
           "source_label": "Hacker News",
-          "why": "As a Python learner, using high-speed type checkers can help you spot mistakes and learn proper coding patterns faster.",
-          "summary": "Ty 1.0 is a fast new developer tool for Python that checks your code for type errors and powers autocomplete in code editors.",
+          "why": "",
+          "summary": "",
           "signal": {
             "metric": "points",
-            "value": 690
+            "value": 978
           },
-          "published_at": "2026-12-01T16:55:20Z",
-          "relevance": 0.88
+          "published_at": "2026-12-02T21:26:00Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "Anthropic and OpenAI should release their secret internal models",
+          "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "points",
+            "value": 841
+          },
+          "published_at": "2026-12-02T20:28:54Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "A fictional, and simplified, account of an AI-enabled attack",
+          "url": "https://ai-killchain.airwars.org",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "points",
+            "value": 526
+          },
+          "published_at": "2026-12-03T08:18:38Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
+          "url": "https://www.grilled.media/feed-a-bee/",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "points",
+            "value": 454
+          },
+          "published_at": "2026-12-03T14:43:06Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "Rex is now available to everyone",
+          "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "points",
+            "value": 425
+          },
+          "published_at": "2026-12-03T17:20:53Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "The bitter lesson ate your AI factory",
+          "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "points",
+            "value": 412
+          },
+          "published_at": "2026-12-02T11:52:13Z",
+          "relevance": 0.0
         }
       ]
     },
@@ -143,238 +187,294 @@
       "title": "World",
       "items": [
         {
-          "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
-          "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
+          "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+          "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
           "source": "news",
           "source_label": "BBC World",
-          "why": "This marks a major historical moment in global business, finance, and philanthropy.",
-          "summary": "Warren Buffett, the famous head of Berkshire Hathaway and one of the world's most influential investors, has died at age 96.",
+          "why": "",
+          "summary": "",
           "signal": {
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-02T09:37:40Z",
-          "relevance": 0.95
+          "published_at": "2026-12-03T21:15:15Z",
+          "relevance": 0.0
         },
         {
-          "title": "Rubio warns Ukraine war risks spreading into other countries",
-          "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+          "title": "Tech companies issue urgent call for advanced security over AI threat",
+          "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
           "source": "news",
           "source_label": "BBC World",
-          "why": "This is a key update on escalating global geopolitical security risks in Europe.",
-          "summary": "US officials warned NATO members in Brussels that the conflict in Ukraine is increasingly threatening to spill over into neighboring European countries.",
+          "why": "",
+          "summary": "",
           "signal": {
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-02T17:18:34Z",
-          "relevance": 0.9
+          "published_at": "2026-12-03T14:55:41Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+          "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+          "source": "news",
+          "source_label": "BBC World",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "",
+            "value": 0
+          },
+          "published_at": "2026-12-03T19:10:57Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "China seeks to regulate relationships between humans and robots",
+          "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+          "source": "news",
+          "source_label": "BBC World",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "",
+            "value": 0
+          },
+          "published_at": "2026-12-03T18:53:03Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+          "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+          "source": "news",
+          "source_label": "BBC World",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "",
+            "value": 0
+          },
+          "published_at": "2026-12-03T20:08:37Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+          "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
+          "source": "news",
+          "source_label": "BBC World",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "",
+            "value": 0
+          },
+          "published_at": "2026-12-03T16:46:35Z",
+          "relevance": 0.0
         }
       ]
     }
   ],
   "readout": {
-    "scanned": 107,
-    "kept": 10,
+    "scanned": 100,
+    "kept": 18,
     "levels": [
       {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.8,
+        "v": 0.55,
         "kept": true
       },
       {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.78,
+        "v": 0.55,
         "kept": true
       },
       {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.85,
+        "v": 0.55,
         "kept": true
       },
       {
-        "v": 0.88,
+        "v": 0.55,
         "kept": true
       },
       {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.82,
+        "v": 0.55,
         "kept": true
       },
       {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.8,
+        "v": 0.55,
         "kept": true
       },
       {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.9,
+        "v": 0.55,
         "kept": true
       },
       {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.95,
+        "v": 0.55,
         "kept": true
       },
       {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.92,
+        "v": 0.55,
         "kept": true
       },
       {
-        "v": 0.143,
-        "kept": false
+        "v": 0.55,
+        "kept": true
       },
       {
-        "v": 0.143,
-        "kept": false
+        "v": 0.55,
+        "kept": true
       },
       {
-        "v": 0.143,
-        "kept": false
+        "v": 0.55,
+        "kept": true
       },
       {
-        "v": 0.143,
-        "kept": false
+        "v": 0.55,
+        "kept": true
       },
       {
-        "v": 0.143,
-        "kept": false
+        "v": 0.55,
+        "kept": true
       },
       {
-        "v": 0.143,
-        "kept": false
+        "v": 0.55,
+        "kept": true
       },
       {
-        "v": 0.0,
-        "kept": false
+        "v": 0.55,
+        "kept": true
       },
       {
-        "v": 0.0,
-        "kept": false
+        "v": 0.55,
+        "kept": true
       },
       {
-        "v": 0.0,
-        "kept": false
+        "v": 0.55,
+        "kept": true
       },
       {
-        "v": 0.87,
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
         "kept": true
       }
     ]
@@ -387,6 +487,6 @@
       "news"
     ],
     "sources_failed": [],
-    "ai_used": true
+    "ai_used": false
   }
 }
