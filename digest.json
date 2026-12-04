@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T21:33:07.931644Z",
+  "generated_at": "2026-12-04T11:04:03.507356Z",
   "generator_version": 1,
   "sections": [
     {
@@ -15,7 +15,7 @@
           "summary": "",
           "signal": {
             "metric": "stars",
-            "value": 4643
+            "value": 6462
           },
           "published_at": "2026-12-02T18:09:07Z",
           "relevance": 0.0
@@ -29,7 +29,7 @@
           "summary": "",
           "signal": {
             "metric": "stars",
-            "value": 580
+            "value": 628
           },
           "published_at": "2026-11-29T15:09:21Z",
           "relevance": 0.0
@@ -43,37 +43,23 @@
           "summary": "",
           "signal": {
             "metric": "stars",
-            "value": 519
+            "value": 545
           },
           "published_at": "2026-11-28T18:11:52Z",
           "relevance": 0.0
         },
         {
-          "title": "lumtekvn/lumreels",
-          "url": "https://github.com/lumtekvn/lumreels",
+          "title": "paipiange/uncensored-nsfw-ai-zh",
+          "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
           "source": "github",
           "source_label": "GitHub",
           "why": "",
           "summary": "",
           "signal": {
             "metric": "stars",
-            "value": 472
+            "value": 1171
           },
-          "published_at": "2026-11-27T17:34:40Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "QuixiAI/nvdriver",
-          "url": "https://github.com/QuixiAI/nvdriver",
-          "source": "github",
-          "source_label": "GitHub",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "stars",
-            "value": 6260
-          },
-          "published_at": "2026-11-27T20:42:34Z",
+          "published_at": "2026-12-01T11:45:03Z",
           "relevance": 0.0
         },
         {
@@ -85,9 +71,23 @@
           "summary": "",
           "signal": {
             "metric": "stars",
-            "value": 1160
+            "value": 1159
           },
           "published_at": "2026-11-30T16:12:36Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "luka0x12/Lyra",
+          "url": "https://github.com/luka0x12/Lyra",
+          "source": "github",
+          "source_label": "GitHub",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "stars",
+            "value": 1029
+          },
+          "published_at": "2026-12-02T20:52:39Z",
           "relevance": 0.0
         }
       ]
@@ -97,6 +97,20 @@
       "title": "Tech Discussion",
       "items": [
         {
+          "title": "I quit big tech to build with AI",
+          "url": "https://drawsolve.com/blog/building-with-ai",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "points",
+            "value": 615
+          },
+          "published_at": "2026-12-04T00:55:48Z",
+          "relevance": 0.0
+        },
+        {
           "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
           "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
           "source": "hackernews",
@@ -105,51 +119,9 @@
           "summary": "",
           "signal": {
             "metric": "points",
-            "value": 978
+            "value": 988
           },
           "published_at": "2026-12-02T21:26:00Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "Anthropic and OpenAI should release their secret internal models",
-          "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "points",
-            "value": 841
-          },
-          "published_at": "2026-12-02T20:28:54Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "A fictional, and simplified, account of an AI-enabled attack",
-          "url": "https://ai-killchain.airwars.org",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "points",
-            "value": 526
-          },
-          "published_at": "2026-12-03T08:18:38Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
-          "url": "https://www.grilled.media/feed-a-bee/",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "points",
-            "value": 454
-          },
-          "published_at": "2026-12-03T14:43:06Z",
           "relevance": 0.0
         },
         {
@@ -161,23 +133,51 @@
           "summary": "",
           "signal": {
             "metric": "points",
-            "value": 425
+            "value": 886
           },
           "published_at": "2026-12-03T17:20:53Z",
           "relevance": 0.0
         },
         {
-          "title": "The bitter lesson ate your AI factory",
-          "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+          "title": "Qwen4-35B-A3B",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
           "source": "hackernews",
           "source_label": "Hacker News",
           "why": "",
           "summary": "",
           "signal": {
             "metric": "points",
-            "value": 412
+            "value": 738
           },
-          "published_at": "2026-12-02T11:52:13Z",
+          "published_at": "2026-12-04T02:12:12Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
+          "url": "https://www.grilled.media/feed-a-bee/",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "points",
+            "value": 525
+          },
+          "published_at": "2026-12-03T14:43:06Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "Post-quantum key exchange in Tailscale v1.106",
+          "url": "https://tailscale.com/blog/pqc-key-exchange",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "points",
+            "value": 444
+          },
+          "published_at": "2026-12-03T18:29:02Z",
           "relevance": 0.0
         }
       ]
@@ -186,6 +186,20 @@
       "id": "world",
       "title": "World",
       "items": [
+        {
+          "title": "AI agents can save you money — but this is what you have to give up",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6037745/ai-agents-chatbots-muse-shopping",
+          "source": "news",
+          "source_label": "NPR News",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "",
+            "value": 0
+          },
+          "published_at": "2026-12-04T10:00:00Z",
+          "relevance": 0.0
+        },
         {
           "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
           "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
@@ -197,12 +211,12 @@
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-03T21:15:15Z",
+          "published_at": "2026-12-04T07:16:32Z",
           "relevance": 0.0
         },
         {
-          "title": "Tech companies issue urgent call for advanced security over AI threat",
-          "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+          "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+          "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
           "source": "news",
           "source_label": "BBC World",
           "why": "",
@@ -211,12 +225,12 @@
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-03T14:55:41Z",
+          "published_at": "2026-12-04T04:22:31Z",
           "relevance": 0.0
         },
         {
-          "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-          "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+          "title": "Number of billionaires hits record high, banking giant says",
+          "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
           "source": "news",
           "source_label": "BBC World",
           "why": "",
@@ -225,12 +239,12 @@
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-03T19:10:57Z",
+          "published_at": "2026-12-04T01:51:56Z",
           "relevance": 0.0
         },
         {
-          "title": "China seeks to regulate relationships between humans and robots",
-          "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+          "title": "Young Africans increasingly keen to study and work in China, report shows",
+          "url": "https://www.bbc.co.uk/news/articles/cvze7jj07lexo?at_medium=RSS&at_campaign=rss",
           "source": "news",
           "source_label": "BBC World",
           "why": "",
@@ -239,12 +253,12 @@
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-03T18:53:03Z",
+          "published_at": "2026-12-04T09:59:28Z",
           "relevance": 0.0
         },
         {
-          "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-          "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+          "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
+          "url": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
           "source": "news",
           "source_label": "BBC World",
           "why": "",
@@ -253,28 +267,14 @@
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-03T20:08:37Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
-          "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
-          "source": "news",
-          "source_label": "BBC World",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "",
-            "value": 0
-          },
-          "published_at": "2026-12-03T16:46:35Z",
+          "published_at": "2026-12-04T09:35:40Z",
           "relevance": 0.0
         }
       ]
     }
   ],
   "readout": {
-    "scanned": 100,
+    "scanned": 110,
     "kept": 18,
     "levels": [
       {
