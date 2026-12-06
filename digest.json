@@ -1,10 +1,167 @@
 {
-  "generated_at": "2026-12-05T03:38:12.061564Z",
+  "generated_at": "2026-12-06T03:13:20.164498Z",
   "generator_version": 1,
-  "sections": [],
+  "sections": [
+    {
+      "id": "ai-tools",
+      "title": "AI & Tools",
+      "items": [
+        {
+          "title": "Mistral Vibe: The coding agent for chonky codebases",
+          "url": "https://mistral.ai/products/vibe/",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "why": "Keeping up with new AI coding agents helps you discover tools that can boost your daily programming productivity.",
+          "summary": "Mistral released Vibe, a new AI agent designed specifically for understanding and editing large programming codebases.",
+          "signal": {
+            "metric": "points",
+            "value": 343
+          },
+          "published_at": "2026-12-05T15:38:36Z",
+          "relevance": 0.9
+        },
+        {
+          "title": "sarvarbekabdupattoyev/dictator-win",
+          "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+          "source": "github",
+          "source_label": "GitHub",
+          "why": "This is a practical open-source tool that lets you use AI for hands-free typing and system control on your PC.",
+          "summary": "Dictator for Windows is an open-source desktop AI assistant that converts speech to text across any application using your choice of AI model.",
+          "signal": {
+            "metric": "stars",
+            "value": 759
+          },
+          "published_at": "2026-12-03T11:33:09Z",
+          "relevance": 0.85
+        }
+      ]
+    },
+    {
+      "id": "code-projects",
+      "title": "Code & Projects",
+      "items": [
+        {
+          "title": "DimitriFourny/vibeOS",
+          "url": "https://github.com/DimitriFourny/vibeOS",
+          "source": "github",
+          "source_label": "GitHub",
+          "why": "It is a fascinating demonstration of how current LLMs can generate low-level, complex software like an operating system kernel.",
+          "summary": "vibeOS is an experimental operating system for ARM processors written entirely by AI models without using standard external libraries.",
+          "signal": {
+            "metric": "stars",
+            "value": 608
+          },
+          "published_at": "2026-12-04T07:40:42Z",
+          "relevance": 0.88
+        },
+        {
+          "title": "VRonGitHub/RustCord",
+          "url": "https://github.com/VRonGitHub/RustCord",
+          "source": "github",
+          "source_label": "GitHub",
+          "why": "It shows how to build lightweight, native desktop applications in Rust without using resource-heavy browser wrappers like Electron.",
+          "summary": "RustCord is an open-source, native Discord app built from scratch in Rust to use far less memory than official clients.",
+          "signal": {
+            "metric": "stars",
+            "value": 566
+          },
+          "published_at": "2026-12-02T18:00:25Z",
+          "relevance": 0.83
+        }
+      ]
+    },
+    {
+      "id": "learn-career",
+      "title": "Learn & Career",
+      "items": [
+        {
+          "title": "l0K1ngg/how-to-train-your-gpt-zh",
+          "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
+          "source": "github",
+          "source_label": "GitHub",
+          "why": "This open-source guide breaks down how Large Language Models work under the hood with detailed code explanations.",
+          "summary": "This repository provides a step-by-step tutorial for building a GPT model from scratch, covering everything from tokenization to fine-tuning.",
+          "signal": {
+            "metric": "stars",
+            "value": 438
+          },
+          "published_at": "2026-12-01T09:45:30Z",
+          "relevance": 0.95
+        },
+        {
+          "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+          "url": "https://kidger.site/thoughts/just-know-stuff/",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "why": "This article offers practical advice on building foundational knowledge if you want to pursue a career in machine learning.",
+          "summary": "A guidance piece outlining realistic strategies, mindsets, and learning habits for succeeding in machine learning research and development.",
+          "signal": {
+            "metric": "points",
+            "value": 101
+          },
+          "published_at": "2026-12-05T13:36:57Z",
+          "relevance": 0.92
+        }
+      ]
+    },
+    {
+      "id": "tech-discussion",
+      "title": "Tech Discussion",
+      "items": [
+        {
+          "title": "The bitter lesson for agent memory",
+          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "why": "Understanding agent memory design is essential if you plan to build modern autonomous AI applications.",
+          "summary": "This article analyzes key architectural challenges and strategies involved in giving AI agents long-term memory.",
+          "signal": {
+            "metric": "points",
+            "value": 140
+          },
+          "published_at": "2026-12-06T00:06:28Z",
+          "relevance": 0.82
+        },
+        {
+          "title": "California to require businesses to provide customers with human support",
+          "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "why": "This law addresses public frustration with AI customer service and could shape how tech companies build customer support systems.",
+          "summary": "California is proposing legislation that forces businesses to provide access to human customer service agents instead of only AI chatbots.",
+          "signal": {
+            "metric": "points",
+            "value": 649
+          },
+          "published_at": "2026-12-05T08:00:58Z",
+          "relevance": 0.8
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "items": [
+        {
+          "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+          "source": "news",
+          "source_label": "BBC World",
+          "why": "This is a major global news event involving U.S. military operations in a critical international waterway.",
+          "summary": "A U.S. fighter jet was downed over the Strait of Hormuz, and international authorities reported the pilot was safely rescued.",
+          "signal": {
+            "metric": "",
+            "value": 0
+          },
+          "published_at": "2026-12-05T19:04:15Z",
+          "relevance": 0.9
+        }
+      ]
+    }
+  ],
   "readout": {
-    "scanned": 106,
-    "kept": 0,
+    "scanned": 100,
+    "kept": 9,
     "levels": [
       {
         "v": 0.25,
@@ -15,18 +172,14 @@
         "kept": false
       },
       {
-        "v": 0.25,
-        "kept": false
+        "v": 0.85,
+        "kept": true
       },
       {
         "v": 0.25,
         "kept": false
       },
       {
-        "v": 0.25,
-        "kept": false
-      },
-      {
         "v": 0.143,
         "kept": false
       },
@@ -79,8 +232,8 @@
         "kept": false
       },
       {
-        "v": 0.143,
-        "kept": false
+        "v": 0.88,
+        "kept": true
       },
       {
         "v": 0.143,
@@ -91,8 +244,20 @@
         "kept": false
       },
       {
+        "v": 0.95,
+        "kept": true
+      },
+      {
+        "v": 0.9,
+        "kept": true
+      },
+      {
         "v": 0.143,
         "kept": false
+      },
+      {
+        "v": 0.82,
+        "kept": true
       },
       {
         "v": 0.143,
@@ -103,52 +268,12 @@
         "kept": false
       },
       {
-        "v": 0.143,
-        "kept": false
+        "v": 0.92,
+        "kept": true
       },
       {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
+        "v": 0.9,
+        "kept": true
       },
       {
         "v": 0.143,
@@ -201,6 +326,38 @@
       {
         "v": 0.0,
         "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.8,
+        "kept": true
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.83,
+        "kept": true
       },
       {
         "v": 0.0,
