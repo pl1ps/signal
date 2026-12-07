@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T03:13:20.164498Z",
+  "generated_at": "2026-12-07T03:25:01.734600Z",
   "generator_version": 1,
   "sections": [
     {
@@ -7,32 +7,32 @@
       "title": "AI & Tools",
       "items": [
         {
-          "title": "Mistral Vibe: The coding agent for chonky codebases",
-          "url": "https://mistral.ai/products/vibe/",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "why": "Keeping up with new AI coding agents helps you discover tools that can boost your daily programming productivity.",
-          "summary": "Mistral released Vibe, a new AI agent designed specifically for understanding and editing large programming codebases.",
+          "title": "okimesem1983/blender-ai-mcp-addon",
+          "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+          "source": "github",
+          "source_label": "GitHub",
+          "why": "This is a practical open-source tool demonstrating how AI agents and MCP can automate complex 3D software workflows.",
+          "summary": "An open-source Blender addon that brings AI chat, visual tools, and multi-agent scripting workflows into 3D software.",
           "signal": {
-            "metric": "points",
-            "value": 343
+            "metric": "stars",
+            "value": 1578
           },
-          "published_at": "2026-12-05T15:38:36Z",
-          "relevance": 0.9
+          "published_at": "2026-12-04T15:18:15Z",
+          "relevance": 0.85
         },
         {
           "title": "sarvarbekabdupattoyev/dictator-win",
           "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
           "source": "github",
           "source_label": "GitHub",
-          "why": "This is a practical open-source tool that lets you use AI for hands-free typing and system control on your PC.",
-          "summary": "Dictator for Windows is an open-source desktop AI assistant that converts speech to text across any application using your choice of AI model.",
+          "why": "It is a practical hands-on example of an open-source AI desktop agent for Windows.",
+          "summary": "An open-source Windows application that uses local or remote AI models to transcribe your speech and control your PC.",
           "signal": {
             "metric": "stars",
-            "value": 759
+            "value": 757
           },
           "published_at": "2026-12-03T11:33:09Z",
-          "relevance": 0.85
+          "relevance": 0.8
         }
       ]
     },
@@ -41,66 +41,74 @@
       "title": "Code & Projects",
       "items": [
         {
+          "title": "openai/mcpfs",
+          "url": "https://github.com/openai/mcpfs",
+          "source": "github",
+          "source_label": "GitHub",
+          "why": "It is an official OpenAI repository demonstrating standard ways to build file system tools for AI agents.",
+          "summary": "An open-source toolset from OpenAI that allows AI agents to safely interact with local file systems using the Model Context Protocol.",
+          "signal": {
+            "metric": "stars",
+            "value": 2609
+          },
+          "published_at": "2026-12-01T22:52:12Z",
+          "relevance": 0.9
+        },
+        {
+          "title": "luka0x12/Lyra",
+          "url": "https://github.com/luka0x12/Lyra",
+          "source": "github",
+          "source_label": "GitHub",
+          "why": "It offers a clean reference project showing how small LLMs are built and trained from scratch on consumer GPUs.",
+          "summary": "A lightweight 326M parameter language model trained from scratch on a consumer RTX 3060 Ti with full pretraining and fine-tuning code.",
+          "signal": {
+            "metric": "stars",
+            "value": 1734
+          },
+          "published_at": "2026-12-02T20:52:39Z",
+          "relevance": 0.88
+        },
+        {
           "title": "DimitriFourny/vibeOS",
           "url": "https://github.com/DimitriFourny/vibeOS",
           "source": "github",
           "source_label": "GitHub",
-          "why": "It is a fascinating demonstration of how current LLMs can generate low-level, complex software like an operating system kernel.",
-          "summary": "vibeOS is an experimental operating system for ARM processors written entirely by AI models without using standard external libraries.",
+          "why": "It demonstrates the current capabilities and limits of LLMs in writing low-level systems software.",
+          "summary": "An ARM64 desktop operating system written in Rust entirely by LLMs without any external code dependencies.",
           "signal": {
             "metric": "stars",
-            "value": 608
+            "value": 779
           },
           "published_at": "2026-12-04T07:40:42Z",
-          "relevance": 0.88
+          "relevance": 0.84
         },
         {
-          "title": "VRonGitHub/RustCord",
-          "url": "https://github.com/VRonGitHub/RustCord",
+          "title": "vercel-labs/tui",
+          "url": "https://github.com/vercel-labs/tui",
           "source": "github",
           "source_label": "GitHub",
-          "why": "It shows how to build lightweight, native desktop applications in Rust without using resource-heavy browser wrappers like Electron.",
-          "summary": "RustCord is an open-source, native Discord app built from scratch in Rust to use far less memory than official clients.",
+          "why": "It provides an easy way to build modern terminal applications using familiar JavaScript/TypeScript skills.",
+          "summary": "A TypeScript framework from Vercel Labs for constructing fast terminal user interfaces that compile to native binaries.",
           "signal": {
             "metric": "stars",
-            "value": 566
+            "value": 516
           },
-          "published_at": "2026-12-02T18:00:25Z",
-          "relevance": 0.83
-        }
-      ]
-    },
-    {
-      "id": "learn-career",
-      "title": "Learn & Career",
-      "items": [
-        {
-          "title": "l0K1ngg/how-to-train-your-gpt-zh",
-          "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
-          "source": "github",
-          "source_label": "GitHub",
-          "why": "This open-source guide breaks down how Large Language Models work under the hood with detailed code explanations.",
-          "summary": "This repository provides a step-by-step tutorial for building a GPT model from scratch, covering everything from tokenization to fine-tuning.",
-          "signal": {
-            "metric": "stars",
-            "value": 438
-          },
-          "published_at": "2026-12-01T09:45:30Z",
-          "relevance": 0.95
+          "published_at": "2026-12-05T01:34:25Z",
+          "relevance": 0.81
         },
         {
-          "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-          "url": "https://kidger.site/thoughts/just-know-stuff/",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "why": "This article offers practical advice on building foundational knowledge if you want to pursue a career in machine learning.",
-          "summary": "A guidance piece outlining realistic strategies, mindsets, and learning habits for succeeding in machine learning research and development.",
+          "title": "xikhar/pixelcore",
+          "url": "https://github.com/xikhar/pixelcore",
+          "source": "github",
+          "source_label": "GitHub",
+          "why": "It shows how specialized skills can be developed for AI agents to assist with game development and creative projects.",
+          "summary": "An open-source agent skill designed to help AI models create pixel art games and animations automatically.",
           "signal": {
-            "metric": "points",
-            "value": 101
+            "metric": "stars",
+            "value": 926
           },
-          "published_at": "2026-12-05T13:36:57Z",
-          "relevance": 0.92
+          "published_at": "2026-12-04T00:52:37Z",
+          "relevance": 0.78
         }
       ]
     },
@@ -109,32 +117,88 @@
       "title": "Tech Discussion",
       "items": [
         {
+          "title": "Local models are good enough now",
+          "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "why": "It helps you understand when and how to leverage local AI models on your own laptop without relying on paid APIs.",
+          "summary": "A discussion detailing how open-source models running locally on personal hardware have reached sufficient quality for daily developer tasks.",
+          "signal": {
+            "metric": "points",
+            "value": 536
+          },
+          "published_at": "2026-12-06T12:32:50Z",
+          "relevance": 0.89
+        },
+        {
+          "title": "California could be the first state to require standards for powerful AI models",
+          "url": "https://www.npr.org/2026/12/06/nx-s1-5094150/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models",
+          "source": "news",
+          "source_label": "NPR News",
+          "why": "It highlights major state legislation that will shape how leading tech companies build and deploy AI models.",
+          "summary": "California lawmakers passed a bill requiring developers of large frontier AI models to conduct safety testing prior to release.",
+          "signal": {
+            "metric": "",
+            "value": 0
+          },
+          "published_at": "2026-12-06T12:38:44Z",
+          "relevance": 0.86
+        },
+        {
           "title": "The bitter lesson for agent memory",
           "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
           "source": "hackernews",
           "source_label": "Hacker News",
-          "why": "Understanding agent memory design is essential if you plan to build modern autonomous AI applications.",
-          "summary": "This article analyzes key architectural challenges and strategies involved in giving AI agents long-term memory.",
+          "why": "Understanding agent memory patterns is essential if you want to build intelligent, context-aware AI software.",
+          "summary": "An insightful discussion exploring architectural design choices and tradeoffs when building long-term memory for AI agents.",
           "signal": {
             "metric": "points",
-            "value": 140
+            "value": 581
           },
           "published_at": "2026-12-06T00:06:28Z",
+          "relevance": 0.83
+        },
+        {
+          "title": "LLM UI smells and how to avoid them",
+          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "why": "It gives clear, practical advice on designing better user experiences when building AI-powered apps.",
+          "summary": "A developer guide highlighting common user interface antipatterns in LLM applications and offering practical tips to fix them.",
+          "signal": {
+            "metric": "points",
+            "value": 798
+          },
+          "published_at": "2026-12-06T13:36:11Z",
           "relevance": 0.82
         },
         {
-          "title": "California to require businesses to provide customers with human support",
-          "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+          "title": "Learnings from running an LLM honeypot network",
+          "url": "https://vectoral.com/blog/llm-honeypot-network",
           "source": "hackernews",
           "source_label": "Hacker News",
-          "why": "This law addresses public frustration with AI customer service and could shape how tech companies build customer support systems.",
-          "summary": "California is proposing legislation that forces businesses to provide access to human customer service agents instead of only AI chatbots.",
+          "why": "It shares practical insights into cybersecurity risks and modern bot behaviors surrounding AI systems.",
+          "summary": "A technical post describing what security researchers learned from running honeypot servers targeted by automated LLM scrapers and agents.",
           "signal": {
             "metric": "points",
-            "value": 649
+            "value": 79
           },
-          "published_at": "2026-12-05T08:00:58Z",
-          "relevance": 0.8
+          "published_at": "2026-12-06T20:02:17Z",
+          "relevance": 0.81
+        },
+        {
+          "title": "OpenAI trails internal targets in year-end push to increase revenue",
+          "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "why": "It gives useful tech industry context on the business realities driving major AI companies.",
+          "summary": "A report detailing OpenAI's revenue targets and internal financial goals during its ongoing push to commercialize AI tools.",
+          "signal": {
+            "metric": "points",
+            "value": 57
+          },
+          "published_at": "2026-12-04T11:26:34Z",
+          "relevance": 0.78
         }
       ]
     },
@@ -143,34 +207,40 @@
       "title": "World",
       "items": [
         {
-          "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+          "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+          "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
           "source": "news",
           "source_label": "BBC World",
-          "why": "This is a major global news event involving U.S. military operations in a critical international waterway.",
-          "summary": "A U.S. fighter jet was downed over the Strait of Hormuz, and international authorities reported the pilot was safely rescued.",
+          "why": "This covers a major military event and friendly-fire incident in a critical global conflict zone.",
+          "summary": "A US F-16 fighter jet was accidentally targeted and shot down by another US aircraft near the Strait of Hormuz, though the pilot was rescued.",
           "signal": {
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-05T19:04:15Z",
-          "relevance": 0.9
+          "published_at": "2026-12-07T00:45:21Z",
+          "relevance": 0.75
+        },
+        {
+          "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+          "source": "news",
+          "source_label": "NPR News",
+          "why": "It reports on significant geopolitical developments and escalating security events in the Middle East.",
+          "summary": "A high-rise building in Saudi Arabia's capital was struck during a military attack claimed by Yemen's Houthi rebels.",
+          "signal": {
+            "metric": "",
+            "value": 0
+          },
+          "published_at": "2026-12-06T17:13:38Z",
+          "relevance": 0.75
         }
       ]
     }
   ],
   "readout": {
-    "scanned": 100,
-    "kept": 9,
+    "scanned": 96,
+    "kept": 15,
     "levels": [
-      {
-        "v": 0.25,
-        "kept": false
-      },
-      {
-        "v": 0.25,
-        "kept": false
-      },
       {
         "v": 0.85,
         "kept": true
@@ -180,56 +250,12 @@
         "kept": false
       },
       {
-        "v": 0.143,
-        "kept": false
+        "v": 0.8,
+        "kept": true
       },
       {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
+        "v": 0.9,
+        "kept": true
       },
       {
         "v": 0.88,
@@ -244,120 +270,172 @@
         "kept": false
       },
       {
-        "v": 0.95,
-        "kept": true
-      },
-      {
-        "v": 0.9,
-        "kept": true
+        "v": 0.143,
+        "kept": false
       },
       {
         "v": 0.143,
         "kept": false
+      },
+      {
+        "v": 0.78,
+        "kept": true
       },
       {
         "v": 0.82,
         "kept": true
       },
       {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.92,
+        "v": 0.84,
         "kept": true
-      },
-      {
-        "v": 0.9,
-        "kept": true
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.8,
-        "kept": true
-      },
-      {
-        "v": 0.0,
-        "kept": false
       },
       {
         "v": 0.83,
         "kept": true
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.81,
+        "kept": true
+      },
+      {
+        "v": 0.78,
+        "kept": true
+      },
+      {
+        "v": 0.75,
+        "kept": true
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.75,
+        "kept": true
+      },
+      {
+        "v": 0.86,
+        "kept": true
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.89,
+        "kept": true
+      },
+      {
+        "v": 0.81,
+        "kept": true
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
       },
       {
         "v": 0.0,
