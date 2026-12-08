@@ -1,114 +1,94 @@
 {
-  "generated_at": "2026-12-07T03:25:01.734600Z",
+  "generated_at": "2026-12-08T07:41:09.014751Z",
   "generator_version": 1,
   "sections": [
     {
-      "id": "ai-tools",
-      "title": "AI & Tools",
+      "id": "code-projects",
+      "title": "Code & Projects",
       "items": [
         {
-          "title": "okimesem1983/blender-ai-mcp-addon",
-          "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+          "title": "wrong-nebula/sculta",
+          "url": "https://github.com/wrong-nebula/sculta",
           "source": "github",
           "source_label": "GitHub",
-          "why": "This is a practical open-source tool demonstrating how AI agents and MCP can automate complex 3D software workflows.",
-          "summary": "An open-source Blender addon that brings AI chat, visual tools, and multi-agent scripting workflows into 3D software.",
+          "why": "",
+          "summary": "",
           "signal": {
             "metric": "stars",
-            "value": 1578
+            "value": 13158
           },
-          "published_at": "2026-12-04T15:18:15Z",
-          "relevance": 0.85
+          "published_at": "2026-12-02T18:09:07Z",
+          "relevance": 0.0
         },
         {
           "title": "sarvarbekabdupattoyev/dictator-win",
           "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
           "source": "github",
           "source_label": "GitHub",
-          "why": "It is a practical hands-on example of an open-source AI desktop agent for Windows.",
-          "summary": "An open-source Windows application that uses local or remote AI models to transcribe your speech and control your PC.",
+          "why": "",
+          "summary": "",
           "signal": {
             "metric": "stars",
-            "value": 757
+            "value": 819
           },
           "published_at": "2026-12-03T11:33:09Z",
-          "relevance": 0.8
-        }
-      ]
-    },
-    {
-      "id": "code-projects",
-      "title": "Code & Projects",
-      "items": [
+          "relevance": 0.0
+        },
         {
-          "title": "openai/mcpfs",
-          "url": "https://github.com/openai/mcpfs",
+          "title": "sai2fast/zword",
+          "url": "https://github.com/sai2fast/zword",
           "source": "github",
           "source_label": "GitHub",
-          "why": "It is an official OpenAI repository demonstrating standard ways to build file system tools for AI agents.",
-          "summary": "An open-source toolset from OpenAI that allows AI agents to safely interact with local file systems using the Model Context Protocol.",
+          "why": "",
+          "summary": "",
           "signal": {
             "metric": "stars",
-            "value": 2609
+            "value": 627
           },
-          "published_at": "2026-12-01T22:52:12Z",
-          "relevance": 0.9
+          "published_at": "2026-12-07T06:58:03Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "MiniMax-AI/MFlashKV",
+          "url": "https://github.com/MiniMax-AI/MFlashKV",
+          "source": "github",
+          "source_label": "GitHub",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "stars",
+            "value": 1960
+          },
+          "published_at": "2026-12-05T06:13:39Z",
+          "relevance": 0.0
         },
         {
           "title": "luka0x12/Lyra",
           "url": "https://github.com/luka0x12/Lyra",
           "source": "github",
           "source_label": "GitHub",
-          "why": "It offers a clean reference project showing how small LLMs are built and trained from scratch on consumer GPUs.",
-          "summary": "A lightweight 326M parameter language model trained from scratch on a consumer RTX 3060 Ti with full pretraining and fine-tuning code.",
+          "why": "",
+          "summary": "",
           "signal": {
             "metric": "stars",
-            "value": 1734
+            "value": 1841
           },
           "published_at": "2026-12-02T20:52:39Z",
-          "relevance": 0.88
-        },
-        {
-          "title": "DimitriFourny/vibeOS",
-          "url": "https://github.com/DimitriFourny/vibeOS",
-          "source": "github",
-          "source_label": "GitHub",
-          "why": "It demonstrates the current capabilities and limits of LLMs in writing low-level systems software.",
-          "summary": "An ARM64 desktop operating system written in Rust entirely by LLMs without any external code dependencies.",
-          "signal": {
-            "metric": "stars",
-            "value": 779
-          },
-          "published_at": "2026-12-04T07:40:42Z",
-          "relevance": 0.84
-        },
-        {
-          "title": "vercel-labs/tui",
-          "url": "https://github.com/vercel-labs/tui",
-          "source": "github",
-          "source_label": "GitHub",
-          "why": "It provides an easy way to build modern terminal applications using familiar JavaScript/TypeScript skills.",
-          "summary": "A TypeScript framework from Vercel Labs for constructing fast terminal user interfaces that compile to native binaries.",
-          "signal": {
-            "metric": "stars",
-            "value": 516
-          },
-          "published_at": "2026-12-05T01:34:25Z",
-          "relevance": 0.81
+          "relevance": 0.0
         },
         {
           "title": "xikhar/pixelcore",
           "url": "https://github.com/xikhar/pixelcore",
           "source": "github",
           "source_label": "GitHub",
-          "why": "It shows how specialized skills can be developed for AI agents to assist with game development and creative projects.",
-          "summary": "An open-source agent skill designed to help AI models create pixel art games and animations automatically.",
+          "why": "",
+          "summary": "",
           "signal": {
             "metric": "stars",
-            "value": 926
+            "value": 1642
           },
           "published_at": "2026-12-04T00:52:37Z",
-          "relevance": 0.78
+          "relevance": 0.0
         }
       ]
     },
@@ -117,88 +97,88 @@
       "title": "Tech Discussion",
       "items": [
         {
-          "title": "Local models are good enough now",
-          "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+          "title": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
+          "url": "https://news.ycombinator.com/item?id=50795410",
           "source": "hackernews",
           "source_label": "Hacker News",
-          "why": "It helps you understand when and how to leverage local AI models on your own laptop without relying on paid APIs.",
-          "summary": "A discussion detailing how open-source models running locally on personal hardware have reached sufficient quality for daily developer tasks.",
+          "why": "",
+          "summary": "",
           "signal": {
             "metric": "points",
-            "value": 536
+            "value": 549
           },
-          "published_at": "2026-12-06T12:32:50Z",
-          "relevance": 0.89
+          "published_at": "2026-12-07T14:06:55Z",
+          "relevance": 0.0
         },
         {
-          "title": "California could be the first state to require standards for powerful AI models",
-          "url": "https://www.npr.org/2026/12/06/nx-s1-5094150/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models",
-          "source": "news",
-          "source_label": "NPR News",
-          "why": "It highlights major state legislation that will shape how leading tech companies build and deploy AI models.",
-          "summary": "California lawmakers passed a bill requiring developers of large frontier AI models to conduct safety testing prior to release.",
-          "signal": {
-            "metric": "",
-            "value": 0
-          },
-          "published_at": "2026-12-06T12:38:44Z",
-          "relevance": 0.86
-        },
-        {
-          "title": "The bitter lesson for agent memory",
-          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+          "title": "Critical Vulnerability Chain in TeamViewer Clients",
+          "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
           "source": "hackernews",
           "source_label": "Hacker News",
-          "why": "Understanding agent memory patterns is essential if you want to build intelligent, context-aware AI software.",
-          "summary": "An insightful discussion exploring architectural design choices and tradeoffs when building long-term memory for AI agents.",
+          "why": "",
+          "summary": "",
           "signal": {
             "metric": "points",
-            "value": 581
+            "value": 547
           },
-          "published_at": "2026-12-06T00:06:28Z",
-          "relevance": 0.83
+          "published_at": "2026-12-07T11:35:17Z",
+          "relevance": 0.0
         },
         {
-          "title": "LLM UI smells and how to avoid them",
-          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+          "title": "Intel confirms hyper-threading flaw across multiple CPU generations",
+          "url": "https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned",
           "source": "hackernews",
           "source_label": "Hacker News",
-          "why": "It gives clear, practical advice on designing better user experiences when building AI-powered apps.",
-          "summary": "A developer guide highlighting common user interface antipatterns in LLM applications and offering practical tips to fix them.",
+          "why": "",
+          "summary": "",
           "signal": {
             "metric": "points",
-            "value": 798
+            "value": 425
           },
-          "published_at": "2026-12-06T13:36:11Z",
-          "relevance": 0.82
+          "published_at": "2026-12-06T07:53:47Z",
+          "relevance": 0.0
         },
         {
-          "title": "Learnings from running an LLM honeypot network",
-          "url": "https://vectoral.com/blog/llm-honeypot-network",
+          "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+          "url": "https://news.ycombinator.com/item?id=50796504",
           "source": "hackernews",
           "source_label": "Hacker News",
-          "why": "It shares practical insights into cybersecurity risks and modern bot behaviors surrounding AI systems.",
-          "summary": "A technical post describing what security researchers learned from running honeypot servers targeted by automated LLM scrapers and agents.",
+          "why": "",
+          "summary": "",
           "signal": {
             "metric": "points",
-            "value": 79
+            "value": 303
           },
-          "published_at": "2026-12-06T20:02:17Z",
-          "relevance": 0.81
+          "published_at": "2026-12-07T15:39:06Z",
+          "relevance": 0.0
         },
         {
-          "title": "OpenAI trails internal targets in year-end push to increase revenue",
-          "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
+          "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+          "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
           "source": "hackernews",
           "source_label": "Hacker News",
-          "why": "It gives useful tech industry context on the business realities driving major AI companies.",
-          "summary": "A report detailing OpenAI's revenue targets and internal financial goals during its ongoing push to commercialize AI tools.",
+          "why": "",
+          "summary": "",
           "signal": {
             "metric": "points",
-            "value": 57
+            "value": 245
           },
-          "published_at": "2026-12-04T11:26:34Z",
-          "relevance": 0.78
+          "published_at": "2026-12-07T07:08:03Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)",
+          "url": "https://github.com/gfire-sigs/gvx",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "points",
+            "value": 68
+          },
+          "published_at": "2026-12-05T15:20:15Z",
+          "relevance": 0.0
         }
       ]
     },
@@ -207,239 +187,295 @@
       "title": "World",
       "items": [
         {
-          "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-          "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+          "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+          "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
           "source": "news",
           "source_label": "BBC World",
-          "why": "This covers a major military event and friendly-fire incident in a critical global conflict zone.",
-          "summary": "A US F-16 fighter jet was accidentally targeted and shot down by another US aircraft near the Strait of Hormuz, though the pilot was rescued.",
+          "why": "",
+          "summary": "",
           "signal": {
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-07T00:45:21Z",
-          "relevance": 0.75
+          "published_at": "2026-12-08T03:23:34Z",
+          "relevance": 0.0
         },
         {
-          "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
-          "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+          "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+          "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
           "source": "news",
-          "source_label": "NPR News",
-          "why": "It reports on significant geopolitical developments and escalating security events in the Middle East.",
-          "summary": "A high-rise building in Saudi Arabia's capital was struck during a military attack claimed by Yemen's Houthi rebels.",
+          "source_label": "BBC World",
+          "why": "",
+          "summary": "",
           "signal": {
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-06T17:13:38Z",
-          "relevance": 0.75
+          "published_at": "2026-12-08T01:09:29Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "North Koreans told to use app to donate for warships",
+          "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
+          "source": "news",
+          "source_label": "BBC World",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "",
+            "value": 0
+          },
+          "published_at": "2026-12-08T04:19:33Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "Retail giant Woolworths websites down after new suspected cyberattack",
+          "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+          "source": "news",
+          "source_label": "BBC World",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "",
+            "value": 0
+          },
+          "published_at": "2026-12-08T06:52:29Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
+          "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+          "source": "news",
+          "source_label": "BBC World",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "",
+            "value": 0
+          },
+          "published_at": "2026-12-07T11:28:46Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "Federal court blocks Trump administration's posting of unredacted 'USAID files'",
+          "url": "https://www.npr.org/2026/12/07/g-s1-157890/trump-administration-usaid",
+          "source": "news",
+          "source_label": "NPR News",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "",
+            "value": 0
+          },
+          "published_at": "2026-12-07T22:59:54Z",
+          "relevance": 0.0
         }
       ]
     }
   ],
   "readout": {
-    "scanned": 96,
-    "kept": 15,
+    "scanned": 106,
+    "kept": 18,
     "levels": [
       {
-        "v": 0.85,
+        "v": 0.55,
         "kept": true
       },
       {
-        "v": 0.25,
-        "kept": false
-      },
-      {
-        "v": 0.8,
+        "v": 0.55,
         "kept": true
       },
       {
-        "v": 0.9,
+        "v": 0.55,
         "kept": true
       },
       {
-        "v": 0.88,
+        "v": 0.55,
         "kept": true
       },
       {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.78,
+        "v": 0.55,
         "kept": true
       },
       {
-        "v": 0.82,
+        "v": 0.55,
         "kept": true
       },
       {
-        "v": 0.84,
+        "v": 0.55,
         "kept": true
       },
       {
-        "v": 0.83,
+        "v": 0.55,
         "kept": true
       },
       {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.81,
+        "v": 0.55,
         "kept": true
       },
       {
-        "v": 0.78,
+        "v": 0.55,
         "kept": true
       },
       {
-        "v": 0.75,
+        "v": 0.55,
         "kept": true
       },
       {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.75,
+        "v": 0.55,
         "kept": true
       },
       {
-        "v": 0.86,
+        "v": 0.55,
         "kept": true
       },
       {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.89,
+        "v": 0.55,
         "kept": true
       },
       {
-        "v": 0.81,
+        "v": 0.55,
         "kept": true
       },
       {
-        "v": 0.0,
-        "kept": false
+        "v": 0.55,
+        "kept": true
       },
       {
-        "v": 0.0,
-        "kept": false
+        "v": 0.55,
+        "kept": true
       },
       {
-        "v": 0.0,
-        "kept": false
+        "v": 0.55,
+        "kept": true
       },
       {
-        "v": 0.0,
-        "kept": false
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
+      },
+      {
+        "v": 0.55,
+        "kept": true
       }
     ]
   },
@@ -451,6 +487,6 @@
       "news"
     ],
     "sources_failed": [],
-    "ai_used": true
+    "ai_used": false
   }
 }
