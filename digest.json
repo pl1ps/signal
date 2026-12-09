@@ -1,94 +1,148 @@
 {
-  "generated_at": "2026-12-08T07:41:09.014751Z",
+  "generated_at": "2026-12-09T06:43:15.570722Z",
   "generator_version": 1,
   "sections": [
     {
-      "id": "code-projects",
-      "title": "Code & Projects",
+      "id": "ai-tools",
+      "title": "AI & Tools",
       "items": [
         {
-          "title": "wrong-nebula/sculta",
-          "url": "https://github.com/wrong-nebula/sculta",
+          "title": "sarvarbekabdupattoyev/dictator-win",
+          "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
           "source": "github",
           "source_label": "GitHub",
-          "why": "",
-          "summary": "",
+          "why": "It is a practical example of how AI agents can interact directly with your operating system to automate everyday computer tasks.",
+          "summary": "This open-source tool lets you set up an AI assistant on Windows that can perform actions like navigating Chrome, managing files, and running tasks via Telegram commands inside an isolated container.",
           "signal": {
             "metric": "stars",
-            "value": 13158
+            "value": 820
           },
-          "published_at": "2026-12-02T18:09:07Z",
-          "relevance": 0.0
+          "published_at": "2026-12-03T11:33:09Z",
+          "relevance": 0.88
         },
         {
           "title": "sarvarbekabdupattoyev/dictator-win",
           "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
           "source": "github",
           "source_label": "GitHub",
-          "why": "",
-          "summary": "",
+          "why": "It is a practical example of how AI agents can interact directly with your operating system to automate everyday computer tasks.",
+          "summary": "This open-source tool lets you set up an AI assistant on Windows that can perform actions like navigating Chrome, managing files, and running tasks via Telegram commands inside an isolated container.",
           "signal": {
             "metric": "stars",
-            "value": 819
+            "value": 820
           },
           "published_at": "2026-12-03T11:33:09Z",
-          "relevance": 0.0
+          "relevance": 0.88
         },
         {
-          "title": "sai2fast/zword",
-          "url": "https://github.com/sai2fast/zword",
+          "title": "EL4CTEO/rust-blender-mcp",
+          "url": "https://github.com/EL4CTEO/rust-blender-mcp",
           "source": "github",
           "source_label": "GitHub",
-          "why": "",
-          "summary": "",
+          "why": "It shows how new open standards like MCP let LLM tools connect directly to complex creative software.",
+          "summary": "A fast open-source integration written in Rust that allows AI assistants to control the 3D graphics software Blender using the Model Context Protocol.",
           "signal": {
             "metric": "stars",
-            "value": 627
+            "value": 1051
           },
-          "published_at": "2026-12-07T06:58:03Z",
-          "relevance": 0.0
+          "published_at": "2026-12-03T19:33:16Z",
+          "relevance": 0.82
+        }
+      ]
+    },
+    {
+      "id": "code-projects",
+      "title": "Code & Projects",
+      "items": [
+        {
+          "title": "DimitriFourny/vibeOS",
+          "url": "https://github.com/DimitriFourny/vibeOS",
+          "source": "github",
+          "source_label": "GitHub",
+          "why": "It shows a creative and extreme example of how coding assistants can be used to write low-level systems software.",
+          "summary": "A project demonstrating a simple operating system built from scratch for modern processors, where all the code was generated using Large Language Models.",
+          "signal": {
+            "metric": "stars",
+            "value": 916
+          },
+          "published_at": "2026-12-04T07:40:42Z",
+          "relevance": 0.82
         },
         {
-          "title": "MiniMax-AI/MFlashKV",
-          "url": "https://github.com/MiniMax-AI/MFlashKV",
+          "title": "atomsprout/vphone-windows",
+          "url": "https://github.com/atomsprout/vphone-windows",
           "source": "github",
           "source_label": "GitHub",
-          "why": "",
-          "summary": "",
+          "why": "It is a impressive open-source engineering project showing how system virtualization and graphics rendering work together.",
+          "summary": "An open-source project that emulates an iPhone inside a desktop window on Windows by leveraging virtual machine technology and graphics acceleration.",
           "signal": {
             "metric": "stars",
-            "value": 1960
+            "value": 1364
           },
-          "published_at": "2026-12-05T06:13:39Z",
-          "relevance": 0.0
+          "published_at": "2026-12-06T02:37:02Z",
+          "relevance": 0.78
         },
         {
-          "title": "luka0x12/Lyra",
-          "url": "https://github.com/luka0x12/Lyra",
+          "title": "nvdriver/nvdriver-windows",
+          "url": "https://github.com/nvdriver/nvdriver-windows",
           "source": "github",
           "source_label": "GitHub",
-          "why": "",
-          "summary": "",
+          "why": "It is a standout open-source systems project demonstrating modern hardware driver development.",
+          "summary": "An open-source project building a clean-room, custom driver for NVIDIA graphics cards written entirely in the Rust programming language.",
           "signal": {
             "metric": "stars",
-            "value": 1841
+            "value": 968
           },
-          "published_at": "2026-12-02T20:52:39Z",
-          "relevance": 0.0
+          "published_at": "2026-12-03T00:52:13Z",
+          "relevance": 0.76
+        }
+      ]
+    },
+    {
+      "id": "learn-career",
+      "title": "Learn & Career",
+      "items": [
+        {
+          "title": "aporiafox/AI-Xue",
+          "url": "https://github.com/aporiafox/AI-Xue",
+          "source": "github",
+          "source_label": "GitHub",
+          "why": "It provides a clear, structured learning path for understanding how AI models work under the hood without overwhelming academic jargon.",
+          "summary": "An open-source textbook and interactive lab course that explains the foundational mathematics behind artificial intelligence and large language models in accessible terms.",
+          "signal": {
+            "metric": "stars",
+            "value": 733
+          },
+          "published_at": "2026-12-04T04:57:01Z",
+          "relevance": 0.95
         },
         {
-          "title": "xikhar/pixelcore",
-          "url": "https://github.com/xikhar/pixelcore",
-          "source": "github",
-          "source_label": "GitHub",
-          "why": "",
-          "summary": "",
+          "title": "Tell HN: Ten years ago I asked HN for help",
+          "url": "https://news.ycombinator.com/item?id=50805617",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "why": "It offers inspiring, long-term perspective on how developer careers unfold over time.",
+          "summary": "A software engineer reflects on a decade-long journey of seeking career advice, learning skills, and building a software career with community guidance.",
           "signal": {
-            "metric": "stars",
-            "value": 1642
+            "metric": "points",
+            "value": 1460
           },
-          "published_at": "2026-12-04T00:52:37Z",
-          "relevance": 0.0
+          "published_at": "2026-12-08T08:17:34Z",
+          "relevance": 0.8
+        },
+        {
+          "title": "Thank You HN: Six Years of Mathematics",
+          "url": "https://news.ycombinator.com/item?id=50798828",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "why": "It provides great encouragement and practical inspiration for foundational learning as a computer science student.",
+          "summary": "A self-taught developer shares their six-year experience learning mathematics from scratch after being inspired by online recommendations.",
+          "signal": {
+            "metric": "points",
+            "value": 1257
+          },
+          "published_at": "2026-12-07T18:46:09Z",
+          "relevance": 0.8
         }
       ]
     },
@@ -97,88 +151,60 @@
       "title": "Tech Discussion",
       "items": [
         {
-          "title": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
-          "url": "https://news.ycombinator.com/item?id=50795410",
+          "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+          "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
           "source": "hackernews",
           "source_label": "Hacker News",
-          "why": "",
-          "summary": "",
+          "why": "Hearing one of computer science's foundational figures discuss modern AI coding assistants provides valuable historical context.",
+          "summary": "Computer science legend Donald Knuth shared insights and commentary regarding modern AI tools like Claude and their impact on traditional programming principles.",
           "signal": {
             "metric": "points",
-            "value": 549
+            "value": 798
           },
-          "published_at": "2026-12-07T14:06:55Z",
-          "relevance": 0.0
+          "published_at": "2026-12-08T14:48:53Z",
+          "relevance": 0.89
         },
         {
-          "title": "Critical Vulnerability Chain in TeamViewer Clients",
-          "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+          "title": "Local LLM development is here?",
+          "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
           "source": "hackernews",
           "source_label": "Hacker News",
-          "why": "",
-          "summary": "",
+          "why": "Understanding local LLM development helps you build AI apps without paying for cloud API subscriptions.",
+          "summary": "A community discussion exploring the current tools, hardware requirements, and practical setups for running and developing software with AI models locally on your own computer.",
           "signal": {
             "metric": "points",
-            "value": 547
+            "value": 328
           },
-          "published_at": "2026-12-07T11:35:17Z",
-          "relevance": 0.0
+          "published_at": "2026-12-08T11:43:29Z",
+          "relevance": 0.85
         },
         {
-          "title": "Intel confirms hyper-threading flaw across multiple CPU generations",
-          "url": "https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned",
+          "title": "Ask HN: I'm burned out",
+          "url": "https://news.ycombinator.com/item?id=50808749",
           "source": "hackernews",
           "source_label": "Hacker News",
-          "why": "",
-          "summary": "",
+          "why": "It offers valuable perspective on managing learning burnout and expectations as you navigate the fast-paced tech industry.",
+          "summary": "A developer-driven discussion on the mental burnout caused by trying to keep up with the fast-moving pace of AI, agentic coding tools, and modern software development.",
           "signal": {
             "metric": "points",
-            "value": 425
+            "value": 794
           },
-          "published_at": "2026-12-06T07:53:47Z",
-          "relevance": 0.0
+          "published_at": "2026-12-08T14:25:02Z",
+          "relevance": 0.75
         },
         {
-          "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-          "url": "https://news.ycombinator.com/item?id=50796504",
+          "title": "I am curious about the anti-AI motivations",
+          "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
           "source": "hackernews",
           "source_label": "Hacker News",
-          "why": "",
-          "summary": "",
+          "why": "It gives you well-rounded context on the broader societal and developer debates surrounding AI adoption.",
+          "summary": "A broad discussion examining the different reasons developers and creators feel hesitant or critical toward generative AI technologies.",
           "signal": {
             "metric": "points",
-            "value": 303
+            "value": 90
           },
-          "published_at": "2026-12-07T15:39:06Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-          "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "points",
-            "value": 245
-          },
-          "published_at": "2026-12-07T07:08:03Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)",
-          "url": "https://github.com/gfire-sigs/gvx",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "points",
-            "value": 68
-          },
-          "published_at": "2026-12-05T15:20:15Z",
-          "relevance": 0.0
+          "published_at": "2026-12-08T18:25:27Z",
+          "relevance": 0.7
         }
       ]
     },
@@ -187,295 +213,267 @@
       "title": "World",
       "items": [
         {
-          "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-          "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+          "title": "World on borrowed time with AI safety, Microsoft warns",
+          "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
           "source": "news",
           "source_label": "BBC World",
-          "why": "",
-          "summary": "",
+          "why": "It is major world tech news highlighting how tech leaders are pushing for global AI governance and safety rules.",
+          "summary": "Microsoft's leadership called for proactive government regulations on artificial intelligence, warning that societies should not wait for major safety failures before creating guardrails.",
           "signal": {
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-08T03:23:34Z",
-          "relevance": 0.0
+          "published_at": "2026-12-08T17:47:05Z",
+          "relevance": 0.9
         },
         {
-          "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
-          "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-          "source": "news",
-          "source_label": "BBC World",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "",
-            "value": 0
-          },
-          "published_at": "2026-12-08T01:09:29Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "North Koreans told to use app to donate for warships",
-          "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
-          "source": "news",
-          "source_label": "BBC World",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "",
-            "value": 0
-          },
-          "published_at": "2026-12-08T04:19:33Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "Retail giant Woolworths websites down after new suspected cyberattack",
-          "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-          "source": "news",
-          "source_label": "BBC World",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "",
-            "value": 0
-          },
-          "published_at": "2026-12-08T06:52:29Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
-          "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
-          "source": "news",
-          "source_label": "BBC World",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "",
-            "value": 0
-          },
-          "published_at": "2026-12-07T11:28:46Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "Federal court blocks Trump administration's posting of unredacted 'USAID files'",
-          "url": "https://www.npr.org/2026/12/07/g-s1-157890/trump-administration-usaid",
+          "title": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting",
           "source": "news",
           "source_label": "NPR News",
-          "why": "",
-          "summary": "",
+          "why": "This is critical global news concerning AI policy, ethics, and the real-world responsibilities of model providers.",
+          "summary": "Court filings reveal that an alleged school shooter used ChatGPT to plan an attack, prompting scrutiny over how AI companies flag dangerous behavior and report risks to law enforcement.",
           "signal": {
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-07T22:59:54Z",
-          "relevance": 0.0
+          "published_at": "2026-12-09T01:05:27Z",
+          "relevance": 0.85
+        },
+        {
+          "title": "Alexandria Ocasio-Cortez says she will run for U.S. Senate",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate",
+          "source": "news",
+          "source_label": "NPR News",
+          "why": "It is notable U.S. political news regarding high-profile leadership moves in government.",
+          "summary": "Representative Alexandria Ocasio-Cortez announced plans to run for the U.S. Senate seat currently held by Chuck Schumer in New York upon the conclusion of his term in 2028.",
+          "signal": {
+            "metric": "",
+            "value": 0
+          },
+          "published_at": "2026-12-08T13:58:43Z",
+          "relevance": 0.72
+        },
+        {
+          "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+          "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+          "source": "news",
+          "source_label": "BBC World",
+          "why": "This is major global cultural news reporting the passing of a legendary storyteller.",
+          "summary": "Frank Miller, the influential comic book writer and artist responsible for seminal works like 'The Dark Knight Returns', 'Sin City', and '300', has died at age 69.",
+          "signal": {
+            "metric": "",
+            "value": 0
+          },
+          "published_at": "2026-12-08T19:15:56Z",
+          "relevance": 0.65
         }
       ]
     }
   ],
   "readout": {
-    "scanned": 106,
-    "kept": 18,
+    "scanned": 104,
+    "kept": 17,
     "levels": [
       {
-        "v": 0.55,
+        "v": 0.25,
+        "kept": false
+      },
+      {
+        "v": 0.88,
         "kept": true
       },
       {
-        "v": 0.55,
+        "v": 0.75,
         "kept": true
       },
       {
-        "v": 0.55,
+        "v": 0.95,
         "kept": true
       },
       {
-        "v": 0.55,
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.82,
         "kept": true
       },
       {
-        "v": 0.55,
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.85,
         "kept": true
       },
       {
-        "v": 0.55,
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.7,
         "kept": true
       },
       {
-        "v": 0.55,
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.9,
         "kept": true
       },
       {
-        "v": 0.55,
+        "v": 0.65,
         "kept": true
       },
       {
-        "v": 0.55,
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.85,
         "kept": true
       },
       {
-        "v": 0.55,
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.72,
         "kept": true
       },
       {
-        "v": 0.55,
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.8,
         "kept": true
       },
       {
-        "v": 0.55,
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.78,
         "kept": true
       },
       {
-        "v": 0.55,
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.8,
         "kept": true
       },
       {
-        "v": 0.55,
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.82,
         "kept": true
       },
       {
-        "v": 0.55,
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.76,
         "kept": true
       },
       {
-        "v": 0.55,
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.89,
         "kept": true
       },
       {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
+        "v": 0.0,
+        "kept": false
       }
     ]
   },
@@ -487,6 +485,6 @@
       "news"
     ],
     "sources_failed": [],
-    "ai_used": false
+    "ai_used": true
   }
 }
