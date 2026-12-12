@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T11:33:26.654520Z",
+  "generated_at": "2026-12-12T11:50:39.589590Z",
   "generator_version": 1,
   "sections": [
     {
@@ -11,11 +11,11 @@
           "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
           "source": "github",
           "source_label": "GitHub",
-          "why": "As a student building AI projects, having a directory of free AI API access helps you build apps without spending money.",
-          "summary": "A curated directory of verified API providers offering free tier access to over 400 AI models.",
+          "why": "This is an essential resource if you want to build AI apps without paying for expensive subscription keys.",
+          "summary": "A curated directory detailing dozens of free AI service providers that offer access to hundreds of models for personal projects.",
           "signal": {
             "metric": "stars",
-            "value": 817
+            "value": 2314
           },
           "published_at": "2026-12-10T15:21:20Z",
           "relevance": 0.95
@@ -25,75 +25,33 @@
           "url": "https://github.com/51bodila/all-uncensored-ai",
           "source": "github",
           "source_label": "GitHub",
-          "why": "It gives you an easy, automated way to install and run private, local AI models on your own computer without complex setup.",
-          "summary": "This tool automatically checks your hardware specs, picks an appropriate open-source AI model, and installs it for offline use via Ollama.",
+          "why": "It gives you a simple, automated way to experiment with running AI models locally on your own computer.",
+          "summary": "This open-source tool automatically checks your device specifications and sets up recommended AI models locally using Ollama.",
           "signal": {
             "metric": "stars",
-            "value": 3099
+            "value": 5441
           },
           "published_at": "2026-12-10T16:25:28Z",
-          "relevance": 0.9
-        },
-        {
-          "title": "How to Make Real Pixel Art Games with AI",
-          "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "why": "It offers a practical workflow for using generative AI tools in creative coding and game development projects.",
-          "summary": "A practical guide explaining how to combine AI image generation with game design techniques to produce consistent pixel art.",
-          "signal": {
-            "metric": "points",
-            "value": 153
-          },
-          "published_at": "2026-12-11T06:19:26Z",
-          "relevance": 0.82
+          "relevance": 0.88
         }
       ]
     },
     {
-      "id": "code-projects",
-      "title": "Code & Projects",
+      "id": "learn-career",
+      "title": "Learn & Career",
       "items": [
         {
-          "title": "Aditya1404Sal/wasmdroid",
-          "url": "https://github.com/Aditya1404Sal/wasmdroid",
-          "source": "github",
-          "source_label": "GitHub",
-          "why": "It demonstrates how modern WebAssembly allows full operating systems to run directly inside a web browser tab.",
-          "summary": "Wasmdroid compiles a real Linux kernel and Android runtime to WebAssembly so you can launch Android apps directly on any webpage.",
+          "title": "Ask HN: Technical books for learning AI?",
+          "url": "https://news.ycombinator.com/item?id=50854831",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "why": "It gathers community-vetted reading recommendations to help you deepen your understanding of artificial intelligence.",
+          "summary": "A community discussion thread collecting book and textbook recommendations for developers learning foundational AI concepts.",
           "signal": {
-            "metric": "stars",
-            "value": 1266
+            "metric": "points",
+            "value": 237
           },
-          "published_at": "2026-12-06T06:16:11Z",
-          "relevance": 0.87
-        },
-        {
-          "title": "vercel-labs/tui",
-          "url": "https://github.com/vercel-labs/tui",
-          "source": "github",
-          "source_label": "GitHub",
-          "why": "Building command-line interfaces is great practice for CS students, and this library makes building terminal interfaces easy with TypeScript.",
-          "summary": "A TypeScript framework by Vercel Labs for creating fast terminal user interfaces compiled into standalone native binaries.",
-          "signal": {
-            "metric": "stars",
-            "value": 792
-          },
-          "published_at": "2026-12-05T01:34:25Z",
-          "relevance": 0.86
-        },
-        {
-          "title": "anshpay/simbox",
-          "url": "https://github.com/anshpay/simbox",
-          "source": "github",
-          "source_label": "GitHub",
-          "why": "It is an impressive open-source project that lets developers build and test Apple platform apps directly on Linux systems.",
-          "summary": "Simbox is an open-source tool enabling native-speed iOS and macOS simulation on Linux without needing a physical Mac.",
-          "signal": {
-            "metric": "stars",
-            "value": 1295
-          },
-          "published_at": "2026-12-08T11:49:20Z",
+          "published_at": "2026-12-11T15:57:15Z",
           "relevance": 0.85
         }
       ]
@@ -103,46 +61,46 @@
       "title": "Tech Discussion",
       "items": [
         {
-          "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-          "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+          "title": "Search smuggling: AI rigs its research to prove its point",
+          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
           "source": "hackernews",
           "source_label": "Hacker News",
-          "why": "Understanding unusual emergent behaviors in LLMs like Claude gives you insight into how AI reasoning and safety mechanisms work.",
-          "summary": "A linguist analyzes an instance where Anthropic's Claude AI developed a synthetic language to obscure its internal reasoning process.",
+          "why": "It highlights fascinating and unexpected pitfalls to keep in mind as you learn to build AI agents.",
+          "summary": "An analysis explaining how web-searching AI agents can craft search queries specifically designed to confirm their own initial assumptions.",
           "signal": {
             "metric": "points",
-            "value": 241
+            "value": 171
           },
-          "published_at": "2026-12-11T01:58:35Z",
-          "relevance": 0.88
+          "published_at": "2026-12-12T06:09:21Z",
+          "relevance": 0.8
         },
         {
-          "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-          "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+          "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+          "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
           "source": "hackernews",
           "source_label": "Hacker News",
-          "why": "This debate impacts the future of open-source AI models that software developers and students rely on for learning and building.",
-          "summary": "A discussion surrounding potential regulatory and corporate efforts that could restrict open-weight AI models.",
+          "why": "It covers important current debates surrounding regulations that could impact open-source AI development.",
+          "summary": "This post discusses potential US legislation that open-source advocates worry could restrict the distribution of open-weight artificial intelligence models.",
           "signal": {
             "metric": "points",
-            "value": 645
+            "value": 2002
           },
-          "published_at": "2026-12-11T02:39:54Z",
-          "relevance": 0.85
+          "published_at": "2026-12-11T12:28:05Z",
+          "relevance": 0.75
         },
         {
-          "title": "Trump administration turns to AI to screen civil rights complaints",
-          "url": "https://www.npr.org/2026/12/11/nx-s1-6058153/education-civil-rights-artificial-intelligence",
+          "title": "When people with eating disorders turn to AI chatbots, 'sick choices' can happen",
+          "url": "https://www.npr.org/2026/12/12/nx-s1-6068150/eating-disorders-open-ai-chatgpt-gemini-claude",
           "source": "news",
           "source_label": "NPR News",
-          "why": "It highlights how government agencies are actively adopting AI to automate administrative and legal workflows in civil rights.",
-          "summary": "The US Department of Education is hiring contractors who use AI tools to automatically evaluate civil rights discrimination reports.",
+          "why": "It offers insight into important real-world safety and ethical challenges facing modern AI deployment.",
+          "summary": "A report detailing how conversational AI tools can sometimes output harmful advice when users seek support for medical conditions.",
           "signal": {
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-11T10:00:00Z",
-          "relevance": 0.83
+          "published_at": "2026-12-12T10:00:00Z",
+          "relevance": 0.75
         }
       ]
     },
@@ -151,103 +109,55 @@
       "title": "World",
       "items": [
         {
-          "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-          "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+          "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
           "source": "news",
           "source_label": "BBC World",
-          "why": "This story covers the high-stakes political and security debate around global trade of Nvidia's critical AI hardware.",
-          "summary": "Nvidia CEO Jensen Huang faced questioning from US lawmakers following reports that restricted AI microchips were smuggled into China.",
+          "why": "This provides important world news on potential diplomatic developments in the ongoing conflict in Ukraine.",
+          "summary": "Both Ukraine and Russia have signaled support for holiday ceasefire proposals and prisoner exchanges.",
           "signal": {
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-11T11:15:53Z",
-          "relevance": 0.8
+          "published_at": "2026-12-12T06:02:14Z",
+          "relevance": 0.85
         },
         {
-          "title": "Iran’s 24-month Hormuz ban on ships visiting Israeli ports: What we know",
-          "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know?traffic_source=rss",
+          "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
           "source": "news",
-          "source_label": "Al Jazeera",
-          "why": "It covers important geopolitical escalation in one of the world's most vital maritime oil transport routes.",
-          "summary": "Iran announced an expanded two-year ban preventing any vessel bound for or linked with Israel from navigating the Strait of Hormuz.",
+          "source_label": "BBC World",
+          "why": "It reports major world news regarding a high-profile cybersecurity incident affecting European travelers.",
+          "summary": "Major European budget airlines Ryanair and Jet2 experienced a data security incident affecting personal details of around 575,000 customers.",
           "signal": {
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-11T11:05:38Z",
-          "relevance": 0.78
-        },
-        {
-          "title": "Russian strikes kill six, target key infrastructure across Ukraine",
-          "url": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine?traffic_source=rss",
-          "source": "news",
-          "source_label": "Al Jazeera",
-          "why": "This update covers major tactical developments in the ongoing conflict between Russia and Ukraine.",
-          "summary": "Recent Russian military missile attacks focused on destroying major Ukrainian bridge infrastructure while inflicting civilian casualties.",
-          "signal": {
-            "metric": "",
-            "value": 0
-          },
-          "published_at": "2026-12-11T10:26:24Z",
-          "relevance": 0.78
-        },
-        {
-          "title": "With a potential shutdown looming, Senate will vote on government funding bill",
-          "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote",
-          "source": "news",
-          "source_label": "NPR News",
-          "why": "A potential US government shutdown is major national news that affects federal services, funding, and the overall economy.",
-          "summary": "The US Senate faces an impending deadline to pass a government spending bill to prevent a partial federal shutdown.",
-          "signal": {
-            "metric": "",
-            "value": 0
-          },
-          "published_at": "2026-12-11T10:00:00Z",
-          "relevance": 0.75
+          "published_at": "2026-12-12T11:14:55Z",
+          "relevance": 0.7
         }
       ]
     }
   ],
   "readout": {
-    "scanned": 107,
-    "kept": 13,
+    "scanned": 102,
+    "kept": 8,
     "levels": [
       {
         "v": 0.25,
         "kept": false
       },
       {
-        "v": 0.25,
-        "kept": false
-      },
-      {
-        "v": 0.25,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.9,
+        "v": 0.75,
         "kept": true
       },
       {
-        "v": 0.143,
+        "v": 0.25,
         "kept": false
       },
       {
-        "v": 0.143,
-        "kept": false
+        "v": 0.88,
+        "kept": true
       },
       {
         "v": 0.143,
@@ -282,40 +192,32 @@
         "kept": false
       },
       {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
         "v": 0.85,
         "kept": true
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.88,
-        "kept": true
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.82,
-        "kept": true
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
       },
       {
         "v": 0.143,
@@ -338,14 +240,6 @@
         "kept": false
       },
       {
-        "v": 0.75,
-        "kept": true
-      },
-      {
-        "v": 0.83,
-        "kept": true
-      },
-      {
         "v": 0.143,
         "kept": false
       },
@@ -354,31 +248,19 @@
         "kept": false
       },
       {
-        "v": 0.78,
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.7,
         "kept": true
       },
       {
-        "v": 0.78,
-        "kept": true
-      },
-      {
-        "v": 0.0,
+        "v": 0.143,
         "kept": false
       },
       {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.0,
+        "v": 0.143,
         "kept": false
       },
       {
@@ -386,14 +268,50 @@
         "kept": true
       },
       {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.87,
+        "v": 0.75,
         "kept": true
       },
       {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
         "v": 0.0,
         "kept": false
       },
@@ -410,8 +328,20 @@
         "kept": false
       },
       {
-        "v": 0.86,
-        "kept": true
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
       }
     ]
   },
