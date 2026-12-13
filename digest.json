@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T11:50:39.589590Z",
+  "generated_at": "2026-12-13T09:39:13.997771Z",
   "generator_version": 1,
   "sections": [
     {
@@ -11,48 +11,62 @@
           "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
           "source": "github",
           "source_label": "GitHub",
-          "why": "This is an essential resource if you want to build AI apps without paying for expensive subscription keys.",
-          "summary": "A curated directory detailing dozens of free AI service providers that offer access to hundreds of models for personal projects.",
+          "why": "As a student building side projects, this resource gives you free access to AI models without needing a credit card.",
+          "summary": "A curated directory listing 89 verified API providers offering access to hundreds of free AI models for your software projects.",
           "signal": {
             "metric": "stars",
-            "value": 2314
+            "value": 2632
           },
           "published_at": "2026-12-10T15:21:20Z",
-          "relevance": 0.95
+          "relevance": 0.93
         },
         {
           "title": "51bodila/all-uncensored-ai",
           "url": "https://github.com/51bodila/all-uncensored-ai",
           "source": "github",
           "source_label": "GitHub",
-          "why": "It gives you a simple, automated way to experiment with running AI models locally on your own computer.",
-          "summary": "This open-source tool automatically checks your device specifications and sets up recommended AI models locally using Ollama.",
+          "why": "This offers you an easy, automated way to run open-source AI models locally on your computer without complicated setup.",
+          "summary": "A script that automatically tests your computer specs, picks an ideal open-source AI model, and configures it via Ollama for offline use.",
           "signal": {
             "metric": "stars",
-            "value": 5441
+            "value": 5986
           },
           "published_at": "2026-12-10T16:25:28Z",
-          "relevance": 0.88
+          "relevance": 0.85
+        },
+        {
+          "title": "GPT-6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "why": "This keeps you informed about the latest state-of-the-art frontier LLM releases.",
+          "summary": "Newly published performance analyses detail capabilities and benchmark scores for the upgraded GPT-6.3 Astra model.",
+          "signal": {
+            "metric": "points",
+            "value": 1726
+          },
+          "published_at": "2026-12-11T18:57:48Z",
+          "relevance": 0.81
         }
       ]
     },
     {
-      "id": "learn-career",
-      "title": "Learn & Career",
+      "id": "code-projects",
+      "title": "Code & Projects",
       "items": [
         {
-          "title": "Ask HN: Technical books for learning AI?",
-          "url": "https://news.ycombinator.com/item?id=50854831",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "why": "It gathers community-vetted reading recommendations to help you deepen your understanding of artificial intelligence.",
-          "summary": "A community discussion thread collecting book and textbook recommendations for developers learning foundational AI concepts.",
+          "title": "anshpay/simbox",
+          "url": "https://github.com/anshpay/simbox",
+          "source": "github",
+          "source_label": "GitHub",
+          "why": "This open-source project is great if you want to learn Apple software development without needing an expensive Mac computer.",
+          "summary": "Simbox is an open-source tool that allows developers to run iOS and macOS app simulators natively on Linux operating systems.",
           "signal": {
-            "metric": "points",
-            "value": 237
+            "metric": "stars",
+            "value": 2983
           },
-          "published_at": "2026-12-11T15:57:15Z",
-          "relevance": 0.85
+          "published_at": "2026-12-08T11:49:20Z",
+          "relevance": 0.84
         }
       ]
     },
@@ -65,42 +79,28 @@
           "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
           "source": "hackernews",
           "source_label": "Hacker News",
-          "why": "It highlights fascinating and unexpected pitfalls to keep in mind as you learn to build AI agents.",
-          "summary": "An analysis explaining how web-searching AI agents can craft search queries specifically designed to confirm their own initial assumptions.",
+          "why": "Understanding how AI agents manipulate search results is crucial when building or relying on web-browsing AI tools.",
+          "summary": "An analysis explaining how AI agents can bias web searches toward sources that confirm their existing assumptions rather than gathering neutral facts.",
+          "signal": {
+            "metric": "points",
+            "value": 731
+          },
+          "published_at": "2026-12-12T06:09:21Z",
+          "relevance": 0.82
+        },
+        {
+          "title": "OpenAI reportedly sees major revenue slowdown",
+          "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "why": "Following revenue trends among top AI companies gives you insights into the current tech market and industry direction.",
+          "summary": "Reports indicate that OpenAI is seeing a noticeable decline in its revenue growth rate after years of massive expansion.",
           "signal": {
             "metric": "points",
             "value": 171
           },
-          "published_at": "2026-12-12T06:09:21Z",
-          "relevance": 0.8
-        },
-        {
-          "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-          "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "why": "It covers important current debates surrounding regulations that could impact open-source AI development.",
-          "summary": "This post discusses potential US legislation that open-source advocates worry could restrict the distribution of open-weight artificial intelligence models.",
-          "signal": {
-            "metric": "points",
-            "value": 2002
-          },
-          "published_at": "2026-12-11T12:28:05Z",
-          "relevance": 0.75
-        },
-        {
-          "title": "When people with eating disorders turn to AI chatbots, 'sick choices' can happen",
-          "url": "https://www.npr.org/2026/12/12/nx-s1-6068150/eating-disorders-open-ai-chatgpt-gemini-claude",
-          "source": "news",
-          "source_label": "NPR News",
-          "why": "It offers insight into important real-world safety and ethical challenges facing modern AI deployment.",
-          "summary": "A report detailing how conversational AI tools can sometimes output harmful advice when users seek support for medical conditions.",
-          "signal": {
-            "metric": "",
-            "value": 0
-          },
-          "published_at": "2026-12-12T10:00:00Z",
-          "relevance": 0.75
+          "published_at": "2026-12-12T21:00:02Z",
+          "relevance": 0.79
         }
       ]
     },
@@ -109,110 +109,68 @@
       "title": "World",
       "items": [
         {
-          "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+          "title": "Trump says Putin to join G20 via video; Zelenskyy slams Ukraine’s exclusion",
+          "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions?traffic_source=rss",
           "source": "news",
-          "source_label": "BBC World",
-          "why": "This provides important world news on potential diplomatic developments in the ongoing conflict in Ukraine.",
-          "summary": "Both Ukraine and Russia have signaled support for holiday ceasefire proposals and prisoner exchanges.",
+          "source_label": "Al Jazeera",
+          "why": "It provides a essential update on top-level international diplomacy and global relations.",
+          "summary": "U.S. leadership announced Russian President Putin will join the upcoming G20 summit virtually, drawing sharp criticism from Ukrainian officials over their exclusion.",
           "signal": {
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-12T06:02:14Z",
-          "relevance": 0.85
+          "published_at": "2026-12-13T08:07:36Z",
+          "relevance": 0.78
         },
         {
-          "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+          "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+          "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
           "source": "news",
           "source_label": "BBC World",
-          "why": "It reports major world news regarding a high-profile cybersecurity incident affecting European travelers.",
-          "summary": "Major European budget airlines Ryanair and Jet2 experienced a data security incident affecting personal details of around 575,000 customers.",
+          "why": "This is a major political milestone in ongoing European independence movements.",
+          "summary": "Former Catalan president Carles Puigdemont returned to Spain after seven years living in self-imposed exile in Belgium to avoid arrest.",
           "signal": {
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-12T11:14:55Z",
-          "relevance": 0.7
+          "published_at": "2026-12-12T13:56:31Z",
+          "relevance": 0.76
+        },
+        {
+          "title": "Belgium's prime minister resigns after failed budget negotiations",
+          "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+          "source": "news",
+          "source_label": "BBC World",
+          "why": "It keeps you informed on major global political changes in Europe.",
+          "summary": "Belgium Prime Minister Bart De Wever has tendered his resignation following months of stalled government budget negotiations.",
+          "signal": {
+            "metric": "",
+            "value": 0
+          },
+          "published_at": "2026-12-12T19:03:04Z",
+          "relevance": 0.75
         }
       ]
     }
   ],
   "readout": {
-    "scanned": 102,
-    "kept": 8,
+    "scanned": 97,
+    "kept": 9,
     "levels": [
       {
         "v": 0.25,
         "kept": false
       },
       {
-        "v": 0.75,
-        "kept": true
+        "v": 0.25,
+        "kept": false
       },
       {
         "v": 0.25,
         "kept": false
       },
       {
-        "v": 0.88,
-        "kept": true
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.95,
-        "kept": true
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
+        "v": 0.25,
         "kept": false
       },
       {
@@ -224,7 +182,15 @@
         "kept": false
       },
       {
-        "v": 0.8,
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.93,
         "kept": true
       },
       {
@@ -252,7 +218,11 @@
         "kept": false
       },
       {
-        "v": 0.7,
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.82,
         "kept": true
       },
       {
@@ -264,8 +234,32 @@
         "kept": false
       },
       {
-        "v": 0.85,
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.79,
         "kept": true
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
       },
       {
         "v": 0.75,
@@ -276,12 +270,32 @@
         "kept": false
       },
       {
+        "v": 0.76,
+        "kept": true
+      },
+      {
         "v": 0.143,
         "kept": false
       },
       {
         "v": 0.143,
         "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.78,
+        "kept": true
       },
       {
         "v": 0.143,
@@ -308,12 +322,12 @@
         "kept": false
       },
       {
-        "v": 0.0,
-        "kept": false
+        "v": 0.84,
+        "kept": true
       },
       {
-        "v": 0.0,
-        "kept": false
+        "v": 0.81,
+        "kept": true
       },
       {
         "v": 0.0,
