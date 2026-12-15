@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T09:59:37.514415Z",
+  "generated_at": "2026-12-15T16:02:03.845631Z",
   "generator_version": 1,
   "sections": [
     {
@@ -7,17 +7,17 @@
       "title": "Code & Projects",
       "items": [
         {
-          "title": "maobao-ai/banana3-25d-parallax",
-          "url": "https://github.com/maobao-ai/banana3-25d-parallax",
+          "title": "walidboulanouar/freefall",
+          "url": "https://github.com/walidboulanouar/freefall",
           "source": "github",
           "source_label": "GitHub",
           "why": "",
           "summary": "",
           "signal": {
             "metric": "stars",
-            "value": 1122
+            "value": 3608
           },
-          "published_at": "2026-12-09T16:31:18Z",
+          "published_at": "2026-12-15T00:03:35Z",
           "relevance": 0.0
         },
         {
@@ -29,23 +29,9 @@
           "summary": "",
           "signal": {
             "metric": "stars",
-            "value": 1018
+            "value": 1106
           },
           "published_at": "2026-12-11T21:31:11Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "mikutyan4/P-Accept",
-          "url": "https://github.com/mikutyan4/P-Accept",
-          "source": "github",
-          "source_label": "GitHub",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "stars",
-            "value": 958
-          },
-          "published_at": "2026-12-08T08:20:41Z",
           "relevance": 0.0
         },
         {
@@ -57,9 +43,37 @@
           "summary": "",
           "signal": {
             "metric": "stars",
-            "value": 739
+            "value": 798
           },
           "published_at": "2026-12-12T03:51:51Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "future-agi/omega",
+          "url": "https://github.com/future-agi/omega",
+          "source": "github",
+          "source_label": "GitHub",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "stars",
+            "value": 684
+          },
+          "published_at": "2026-12-10T07:24:56Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "xsser/agx",
+          "url": "https://github.com/xsser/agx",
+          "source": "github",
+          "source_label": "GitHub",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "stars",
+            "value": 617
+          },
+          "published_at": "2026-12-12T09:11:12Z",
           "relevance": 0.0
         },
         {
@@ -71,23 +85,9 @@
           "summary": "",
           "signal": {
             "metric": "stars",
-            "value": 6456
+            "value": 6922
           },
           "published_at": "2026-12-10T16:25:28Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "RitOnchain/awesome-claude-trading",
-          "url": "https://github.com/RitOnchain/awesome-claude-trading",
-          "source": "github",
-          "source_label": "GitHub",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "stars",
-            "value": 4542
-          },
-          "published_at": "2026-12-08T10:52:45Z",
           "relevance": 0.0
         }
       ]
@@ -97,87 +97,87 @@
       "title": "Tech Discussion",
       "items": [
         {
-          "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-          "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+          "title": "Show HN: Grad – open-source post-training stack for developers",
+          "url": "https://github.com/gradiated/grad",
           "source": "hackernews",
           "source_label": "Hacker News",
           "why": "",
           "summary": "",
           "signal": {
             "metric": "points",
-            "value": 604
+            "value": 214
           },
-          "published_at": "2026-12-12T21:18:38Z",
+          "published_at": "2026-12-14T17:25:06Z",
           "relevance": 0.0
         },
         {
-          "title": "Young viewers are losing interest in AI-made content",
-          "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+          "title": "Brazil's Nubank will provide an MCP server for AI agents",
+          "url": "https://nu-mcp.nubank.com.br/?lang=en",
           "source": "hackernews",
           "source_label": "Hacker News",
           "why": "",
           "summary": "",
           "signal": {
             "metric": "points",
-            "value": 503
+            "value": 107
           },
-          "published_at": "2026-12-14T01:37:28Z",
+          "published_at": "2026-12-15T01:24:02Z",
           "relevance": 0.0
         },
         {
-          "title": "AI is writing the equivalent of the public internet every 15 days",
-          "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+          "title": "Gemini Agent",
+          "url": "https://gemini.google/overview/agent/",
           "source": "hackernews",
           "source_label": "Hacker News",
           "why": "",
           "summary": "",
           "signal": {
             "metric": "points",
-            "value": 409
+            "value": 597
           },
-          "published_at": "2026-12-13T19:06:06Z",
+          "published_at": "2026-12-14T17:12:31Z",
           "relevance": 0.0
         },
         {
-          "title": "How Diplomats See the World",
-          "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+          "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+          "url": "https://twitter.com/paulg/status/2132515722815316160",
           "source": "hackernews",
           "source_label": "Hacker News",
           "why": "",
           "summary": "",
           "signal": {
             "metric": "points",
-            "value": 915
+            "value": 275
           },
-          "published_at": "2026-12-12T01:09:04Z",
+          "published_at": "2026-12-14T18:25:33Z",
           "relevance": 0.0
         },
         {
-          "title": "I found re-used images in Alzheimer's papers",
-          "url": "https://science.caseyhandmer.com/alzheimers/",
+          "title": "LLM Memory Calculator",
+          "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
           "source": "hackernews",
           "source_label": "Hacker News",
           "why": "",
           "summary": "",
           "signal": {
             "metric": "points",
-            "value": 737
+            "value": 144
           },
-          "published_at": "2026-12-12T21:44:48Z",
+          "published_at": "2026-12-14T16:01:18Z",
           "relevance": 0.0
         },
         {
-          "title": "Ask HN: What are you optimistic about?",
-          "url": "https://news.ycombinator.com/item?id=50872798",
+          "title": "Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets",
+          "url": "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/",
           "source": "hackernews",
           "source_label": "Hacker News",
           "why": "",
           "summary": "",
           "signal": {
             "metric": "points",
-            "value": 655
+            "value": 120
           },
-          "published_at": "2026-12-13T04:16:47Z",
+          "published_at": "2026-12-14T16:45:03Z",
           "relevance": 0.0
         }
       ]
@@ -187,8 +187,8 @@
       "title": "World",
       "items": [
         {
-          "title": "Burnham will call out Putin if he joins G20 via video",
-          "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+          "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
           "source": "news",
           "source_label": "BBC World",
           "why": "",
@@ -197,12 +197,12 @@
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-14T09:15:49Z",
+          "published_at": "2026-12-15T10:24:52Z",
           "relevance": 0.0
         },
         {
-          "title": "Nigeria ranks world's second-deadliest conflict nation after Ukraine",
-          "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+          "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
           "source": "news",
           "source_label": "BBC World",
           "why": "",
@@ -211,12 +211,12 @@
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-14T06:38:01Z",
+          "published_at": "2026-12-15T15:28:02Z",
           "relevance": 0.0
         },
         {
-          "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
-          "url": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
+          "title": "Hope and anguish as Indian miners remain trapped since Sunday",
+          "url": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
           "source": "news",
           "source_label": "BBC World",
           "why": "",
@@ -225,12 +225,12 @@
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-14T07:54:07Z",
+          "published_at": "2026-12-15T07:53:41Z",
           "relevance": 0.0
         },
         {
-          "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+          "title": "Tesla's self-driving system approved for whole of EU",
+          "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
           "source": "news",
           "source_label": "BBC World",
           "why": "",
@@ -239,12 +239,12 @@
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-13T20:59:41Z",
+          "published_at": "2026-12-15T14:06:38Z",
           "relevance": 0.0
         },
         {
-          "title": "Somalia's national airline takes off again after 35 years on the ground",
-          "url": "https://www.bbc.co.uk/news/articles/cq39gmrkx92do?at_medium=RSS&at_campaign=rss",
+          "title": "Venezuela pardons more than 1,000 people detained over political protests",
+          "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
           "source": "news",
           "source_label": "BBC World",
           "why": "",
@@ -253,12 +253,12 @@
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-14T05:18:43Z",
+          "published_at": "2026-12-15T11:21:45Z",
           "relevance": 0.0
         },
         {
-          "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
-          "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
+          "title": "Three people injured after planes clip tails at JFK airport in New York",
+          "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
           "source": "news",
           "source_label": "BBC World",
           "why": "",
@@ -267,7 +267,7 @@
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-13T18:45:13Z",
+          "published_at": "2026-12-15T12:51:18Z",
           "relevance": 0.0
         }
       ]
