@@ -1,94 +1,86 @@
 {
-  "generated_at": "2026-12-15T16:02:03.845631Z",
+  "generated_at": "2026-12-16T09:50:32.411279Z",
   "generator_version": 1,
   "sections": [
     {
-      "id": "code-projects",
-      "title": "Code & Projects",
+      "id": "ai-tools",
+      "title": "AI & Tools",
       "items": [
         {
-          "title": "walidboulanouar/freefall",
-          "url": "https://github.com/walidboulanouar/freefall",
+          "title": "RitOnchain/awesome-free-ai-apis",
+          "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
           "source": "github",
           "source_label": "GitHub",
-          "why": "",
-          "summary": "",
+          "why": "Access to free API tiers is incredibly useful when building personal software projects on a student budget.",
+          "summary": "A curated repository listing 89 verified providers offering free API access to over 400 AI models.",
           "signal": {
             "metric": "stars",
-            "value": 3608
+            "value": 3017
           },
-          "published_at": "2026-12-15T00:03:35Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "51bodila/awesome-chatgpt-trading",
-          "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-          "source": "github",
-          "source_label": "GitHub",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "stars",
-            "value": 1106
-          },
-          "published_at": "2026-12-11T21:31:11Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "hejingzhouai/geminidock",
-          "url": "https://github.com/hejingzhouai/geminidock",
-          "source": "github",
-          "source_label": "GitHub",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "stars",
-            "value": 798
-          },
-          "published_at": "2026-12-12T03:51:51Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "future-agi/omega",
-          "url": "https://github.com/future-agi/omega",
-          "source": "github",
-          "source_label": "GitHub",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "stars",
-            "value": 684
-          },
-          "published_at": "2026-12-10T07:24:56Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "xsser/agx",
-          "url": "https://github.com/xsser/agx",
-          "source": "github",
-          "source_label": "GitHub",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "stars",
-            "value": 617
-          },
-          "published_at": "2026-12-12T09:11:12Z",
-          "relevance": 0.0
+          "published_at": "2026-12-10T15:21:20Z",
+          "relevance": 0.92
         },
         {
           "title": "51bodila/all-uncensored-ai",
           "url": "https://github.com/51bodila/all-uncensored-ai",
           "source": "github",
           "source_label": "GitHub",
-          "why": "",
-          "summary": "",
+          "why": "This gives you a simple way to run free, private AI models directly on your laptop without paying for subscriptions.",
+          "summary": "An open-source tool that tests your computer specs and automatically downloads and configures the best matching AI model inside Ollama.",
           "signal": {
             "metric": "stars",
-            "value": 6922
+            "value": 7067
           },
           "published_at": "2026-12-10T16:25:28Z",
-          "relevance": 0.0
+          "relevance": 0.88
+        },
+        {
+          "title": "saadkamal/opensky",
+          "url": "https://github.com/saadkamal/opensky",
+          "source": "github",
+          "source_label": "GitHub",
+          "why": "It is a practical open-source project demonstrating how AI agents can interact with desktop operating systems.",
+          "summary": "A desktop tool that lets you control your computer via voice or text using cloud AI or local models like Ollama.",
+          "signal": {
+            "metric": "stars",
+            "value": 1486
+          },
+          "published_at": "2026-12-14T22:23:08Z",
+          "relevance": 0.85
+        }
+      ]
+    },
+    {
+      "id": "learn-career",
+      "title": "Learn & Career",
+      "items": [
+        {
+          "title": "Ask HN: How do I stop getting dumber",
+          "url": "https://news.ycombinator.com/item?id=50906074",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "why": "As a beginner programmer, learning how to use AI tools without losing core coding skills is essential for your long-term growth.",
+          "summary": "A community discussion among early-career developers on how to stay sharp and build problem-solving skills while relying on modern AI assistants.",
+          "signal": {
+            "metric": "points",
+            "value": 612
+          },
+          "published_at": "2026-12-15T15:26:14Z",
+          "relevance": 0.95
+        },
+        {
+          "title": "O2eg/prompt-and-agent-engineering",
+          "url": "https://github.com/O2eg/prompt-and-agent-engineering",
+          "source": "github",
+          "source_label": "GitHub",
+          "why": "Understanding prompt engineering and agent workflows will help you write better software alongside AI tools.",
+          "summary": "A practical guide covering prompt engineering fundamentals, writing clear instructions for coding agents, and reviewing AI-generated code.",
+          "signal": {
+            "metric": "stars",
+            "value": 806
+          },
+          "published_at": "2026-12-10T21:52:25Z",
+          "relevance": 0.9
         }
       ]
     },
@@ -97,88 +89,32 @@
       "title": "Tech Discussion",
       "items": [
         {
-          "title": "Show HN: Grad – open-source post-training stack for developers",
-          "url": "https://github.com/gradiated/grad",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "why": "",
-          "summary": "",
+          "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+          "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+          "source": "news",
+          "source_label": "BBC World",
+          "why": "It highlights an important perspective on the rapid pace of AI advancement from a leading industry expert.",
+          "summary": "Anthropic co-founder Jack Clark noted that AI development speed is beginning to outpace human ability to keep up.",
           "signal": {
-            "metric": "points",
-            "value": 214
+            "metric": "",
+            "value": 0
           },
-          "published_at": "2026-12-14T17:25:06Z",
-          "relevance": 0.0
+          "published_at": "2026-12-15T18:02:43Z",
+          "relevance": 0.88
         },
         {
-          "title": "Brazil's Nubank will provide an MCP server for AI agents",
-          "url": "https://nu-mcp.nubank.com.br/?lang=en",
+          "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+          "url": "https://news.ycombinator.com/item?id=50908326",
           "source": "hackernews",
           "source_label": "Hacker News",
-          "why": "",
-          "summary": "",
+          "why": "It provides insight into how real software engineering teams are adapting to AI-generated internal tools.",
+          "summary": "Developers discuss whether informal, AI-built tools actually end up being used and maintained by engineering teams.",
           "signal": {
             "metric": "points",
-            "value": 107
+            "value": 347
           },
-          "published_at": "2026-12-15T01:24:02Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "Gemini Agent",
-          "url": "https://gemini.google/overview/agent/",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "points",
-            "value": 597
-          },
-          "published_at": "2026-12-14T17:12:31Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
-          "url": "https://twitter.com/paulg/status/2132515722815316160",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "points",
-            "value": 275
-          },
-          "published_at": "2026-12-14T18:25:33Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "LLM Memory Calculator",
-          "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "points",
-            "value": 144
-          },
-          "published_at": "2026-12-14T16:01:18Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets",
-          "url": "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "points",
-            "value": 120
-          },
-          "published_at": "2026-12-14T16:45:03Z",
-          "relevance": 0.0
+          "published_at": "2026-12-15T18:02:09Z",
+          "relevance": 0.8
         }
       ]
     },
@@ -187,295 +123,239 @@
       "title": "World",
       "items": [
         {
-          "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-          "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-          "source": "news",
-          "source_label": "BBC World",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "",
-            "value": 0
-          },
-          "published_at": "2026-12-15T10:24:52Z",
-          "relevance": 0.0
-        },
-        {
           "title": "Russia and Ukraine begin largest prisoner exchange of the war",
           "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
           "source": "news",
           "source_label": "BBC World",
-          "why": "",
-          "summary": "",
+          "why": "This is a major piece of breaking world news regarding the humanitarian aspect of the Russia-Ukraine war.",
+          "summary": "Russia and Ukraine have initiated their largest prisoner exchange of the conflict, swapping over a thousand captives.",
           "signal": {
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-15T15:28:02Z",
-          "relevance": 0.0
+          "published_at": "2026-12-15T21:32:38Z",
+          "relevance": 0.9
         },
         {
-          "title": "Hope and anguish as Indian miners remain trapped since Sunday",
-          "url": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
+          "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+          "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
           "source": "news",
           "source_label": "BBC World",
-          "why": "",
-          "summary": "",
+          "why": "It keeps you informed on major diplomatic meetings and the state of international AI policy discussions.",
+          "summary": "The G20 summit in Miami concluded with focus on the war in Ukraine and minimal agreement on international AI regulation.",
           "signal": {
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-15T07:53:41Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "Tesla's self-driving system approved for whole of EU",
-          "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
-          "source": "news",
-          "source_label": "BBC World",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "",
-            "value": 0
-          },
-          "published_at": "2026-12-15T14:06:38Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "Venezuela pardons more than 1,000 people detained over political protests",
-          "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
-          "source": "news",
-          "source_label": "BBC World",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "",
-            "value": 0
-          },
-          "published_at": "2026-12-15T11:21:45Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "Three people injured after planes clip tails at JFK airport in New York",
-          "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
-          "source": "news",
-          "source_label": "BBC World",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "",
-            "value": 0
-          },
-          "published_at": "2026-12-15T12:51:18Z",
-          "relevance": 0.0
+          "published_at": "2026-12-16T05:53:15Z",
+          "relevance": 0.82
         }
       ]
     }
   ],
   "readout": {
-    "scanned": 105,
-    "kept": 18,
+    "scanned": 106,
+    "kept": 9,
     "levels": [
       {
-        "v": 0.55,
+        "v": 0.25,
+        "kept": false
+      },
+      {
+        "v": 0.25,
+        "kept": false
+      },
+      {
+        "v": 0.25,
+        "kept": false
+      },
+      {
+        "v": 0.25,
+        "kept": false
+      },
+      {
+        "v": 0.25,
+        "kept": false
+      },
+      {
+        "v": 0.95,
         "kept": true
       },
       {
-        "v": 0.55,
+        "v": 0.25,
+        "kept": false
+      },
+      {
+        "v": 0.25,
+        "kept": false
+      },
+      {
+        "v": 0.25,
+        "kept": false
+      },
+      {
+        "v": 0.88,
         "kept": true
       },
       {
-        "v": 0.55,
+        "v": 0.92,
         "kept": true
       },
       {
-        "v": 0.55,
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.85,
         "kept": true
       },
       {
-        "v": 0.55,
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.9,
         "kept": true
       },
       {
-        "v": 0.55,
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.8,
         "kept": true
       },
       {
-        "v": 0.55,
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.82,
         "kept": true
       },
       {
-        "v": 0.55,
+        "v": 0.9,
         "kept": true
       },
       {
-        "v": 0.55,
+        "v": 0.88,
         "kept": true
       },
       {
-        "v": 0.55,
-        "kept": true
+        "v": 0.143,
+        "kept": false
       },
       {
-        "v": 0.55,
-        "kept": true
+        "v": 0.143,
+        "kept": false
       },
       {
-        "v": 0.55,
-        "kept": true
+        "v": 0.143,
+        "kept": false
       },
       {
-        "v": 0.55,
-        "kept": true
+        "v": 0.143,
+        "kept": false
       },
       {
-        "v": 0.55,
-        "kept": true
+        "v": 0.143,
+        "kept": false
       },
       {
-        "v": 0.55,
-        "kept": true
+        "v": 0.143,
+        "kept": false
       },
       {
-        "v": 0.55,
-        "kept": true
+        "v": 0.143,
+        "kept": false
       },
       {
-        "v": 0.55,
-        "kept": true
+        "v": 0.143,
+        "kept": false
       },
       {
-        "v": 0.55,
-        "kept": true
+        "v": 0.143,
+        "kept": false
       },
       {
-        "v": 0.55,
-        "kept": true
+        "v": 0.143,
+        "kept": false
       },
       {
-        "v": 0.55,
-        "kept": true
+        "v": 0.0,
+        "kept": false
       },
       {
-        "v": 0.55,
-        "kept": true
+        "v": 0.0,
+        "kept": false
       },
       {
-        "v": 0.55,
-        "kept": true
+        "v": 0.0,
+        "kept": false
       },
       {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
+        "v": 0.0,
+        "kept": false
       }
     ]
   },
@@ -487,6 +367,6 @@
       "news"
     ],
     "sources_failed": [],
-    "ai_used": false
+    "ai_used": true
   }
 }
