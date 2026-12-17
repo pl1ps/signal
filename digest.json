@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T09:50:32.411279Z",
+  "generated_at": "2026-12-17T02:21:39.670483Z",
   "generator_version": 1,
   "sections": [
     {
@@ -7,46 +7,38 @@
       "title": "AI & Tools",
       "items": [
         {
-          "title": "RitOnchain/awesome-free-ai-apis",
-          "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+          "title": "walidboulanouar/freefall",
+          "url": "https://github.com/walidboulanouar/freefall",
           "source": "github",
           "source_label": "GitHub",
-          "why": "Access to free API tiers is incredibly useful when building personal software projects on a student budget.",
-          "summary": "A curated repository listing 89 verified providers offering free API access to over 400 AI models.",
+          "why": "It is a practical open-source voice and screen agent that you can experiment with on your own computer.",
+          "summary": "Freefall is an open-source tool that allows you to control your computer screen and interact with AI models using voice commands.",
           "signal": {
             "metric": "stars",
-            "value": 3017
+            "value": 19060
           },
-          "published_at": "2026-12-10T15:21:20Z",
-          "relevance": 0.92
-        },
-        {
-          "title": "51bodila/all-uncensored-ai",
-          "url": "https://github.com/51bodila/all-uncensored-ai",
-          "source": "github",
-          "source_label": "GitHub",
-          "why": "This gives you a simple way to run free, private AI models directly on your laptop without paying for subscriptions.",
-          "summary": "An open-source tool that tests your computer specs and automatically downloads and configures the best matching AI model inside Ollama.",
-          "signal": {
-            "metric": "stars",
-            "value": 7067
-          },
-          "published_at": "2026-12-10T16:25:28Z",
+          "published_at": "2026-12-15T00:03:35Z",
           "relevance": 0.88
-        },
+        }
+      ]
+    },
+    {
+      "id": "code-projects",
+      "title": "Code & Projects",
+      "items": [
         {
-          "title": "saadkamal/opensky",
-          "url": "https://github.com/saadkamal/opensky",
+          "title": "anomalyco/blood",
+          "url": "https://github.com/anomalyco/blood",
           "source": "github",
           "source_label": "GitHub",
-          "why": "It is a practical open-source project demonstrating how AI agents can interact with desktop operating systems.",
-          "summary": "A desktop tool that lets you control your computer via voice or text using cloud AI or local models like Ollama.",
+          "why": "Exploring novel open-source programming languages is a great way to learn about modern language design concepts.",
+          "summary": "Blood is a new open-source systems programming language designed to guarantee complete memory safety without allowing unsafe code blocks.",
           "signal": {
             "metric": "stars",
-            "value": 1486
+            "value": 2271
           },
-          "published_at": "2026-12-14T22:23:08Z",
-          "relevance": 0.85
+          "published_at": "2026-12-12T01:26:58Z",
+          "relevance": 0.75
         }
       ]
     },
@@ -55,32 +47,18 @@
       "title": "Learn & Career",
       "items": [
         {
-          "title": "Ask HN: How do I stop getting dumber",
-          "url": "https://news.ycombinator.com/item?id=50906074",
+          "title": "LoomNano: Three tiny transformers you can train from scratch",
+          "url": "https://github.com/kaicianflone/LoomNano",
           "source": "hackernews",
           "source_label": "Hacker News",
-          "why": "As a beginner programmer, learning how to use AI tools without losing core coding skills is essential for your long-term growth.",
-          "summary": "A community discussion among early-career developers on how to stay sharp and build problem-solving skills while relying on modern AI assistants.",
+          "why": "It provides a practical, beginner-friendly way to understand the core architecture behind modern LLMs by building them yourself.",
+          "summary": "LoomNano offers three minimal transformer neural network models designed to be simple enough for beginners to train and study from scratch.",
           "signal": {
             "metric": "points",
-            "value": 612
+            "value": 86
           },
-          "published_at": "2026-12-15T15:26:14Z",
+          "published_at": "2026-12-16T17:40:07Z",
           "relevance": 0.95
-        },
-        {
-          "title": "O2eg/prompt-and-agent-engineering",
-          "url": "https://github.com/O2eg/prompt-and-agent-engineering",
-          "source": "github",
-          "source_label": "GitHub",
-          "why": "Understanding prompt engineering and agent workflows will help you write better software alongside AI tools.",
-          "summary": "A practical guide covering prompt engineering fundamentals, writing clear instructions for coding agents, and reviewing AI-generated code.",
-          "signal": {
-            "metric": "stars",
-            "value": 806
-          },
-          "published_at": "2026-12-10T21:52:25Z",
-          "relevance": 0.9
         }
       ]
     },
@@ -89,32 +67,46 @@
       "title": "Tech Discussion",
       "items": [
         {
-          "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-          "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+          "title": "AI undermines decades of research on effective problem solving",
+          "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "why": "As a CS student, understanding the balance between using AI assistants and building core problem-solving skills is critical for your growth.",
+          "summary": "This article explores how over-relying on AI code generators can impede learners from developing foundational problem-solving skills.",
+          "signal": {
+            "metric": "points",
+            "value": 380
+          },
+          "published_at": "2026-12-16T16:23:17Z",
+          "relevance": 0.9
+        },
+        {
+          "title": "Google says it will let schools turn off its AI features following a $1B settlement",
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
           "source": "news",
-          "source_label": "BBC World",
-          "why": "It highlights an important perspective on the rapid pace of AI advancement from a leading industry expert.",
-          "summary": "Anthropic co-founder Jack Clark noted that AI development speed is beginning to outpace human ability to keep up.",
+          "source_label": "NPR News",
+          "why": "This is major tech news regarding how AI search tools are regulated in school environments.",
+          "summary": "Google agreed to let educational institutions disable AI search features after settling a $1 billion FTC lawsuit over deceptive software integration.",
           "signal": {
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-15T18:02:43Z",
-          "relevance": 0.88
+          "published_at": "2026-12-16T22:01:42Z",
+          "relevance": 0.85
         },
         {
-          "title": "Ask HN: Are you using your co-workers vibecoded tools?",
-          "url": "https://news.ycombinator.com/item?id=50908326",
+          "title": "I don't want your goddamn Claude output",
+          "url": "https://news.ycombinator.com/item?id=50927814",
           "source": "hackernews",
           "source_label": "Hacker News",
-          "why": "It provides insight into how real software engineering teams are adapting to AI-generated internal tools.",
-          "summary": "Developers discuss whether informal, AI-built tools actually end up being used and maintained by engineering teams.",
+          "why": "It offers useful workplace advice on how to communicate professionally when using AI coding assistants.",
+          "summary": "This post highlights developer frustration with colleagues who copy and paste unedited AI responses rather than writing human messages.",
           "signal": {
             "metric": "points",
-            "value": 347
+            "value": 960
           },
-          "published_at": "2026-12-15T18:02:09Z",
-          "relevance": 0.8
+          "published_at": "2026-12-16T23:28:40Z",
+          "relevance": 0.82
         }
       ]
     },
@@ -123,82 +115,124 @@
       "title": "World",
       "items": [
         {
-          "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+          "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+          "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
           "source": "news",
           "source_label": "BBC World",
-          "why": "This is a major piece of breaking world news regarding the humanitarian aspect of the Russia-Ukraine war.",
-          "summary": "Russia and Ukraine have initiated their largest prisoner exchange of the conflict, swapping over a thousand captives.",
+          "why": "It covers today's major international news event regarding the war in Ukraine.",
+          "summary": "Russia and Ukraine completed their largest prisoner of war exchange since the invasion began, swapping over 2,000 detainees.",
           "signal": {
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-15T21:32:38Z",
-          "relevance": 0.9
-        },
-        {
-          "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-          "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-          "source": "news",
-          "source_label": "BBC World",
-          "why": "It keeps you informed on major diplomatic meetings and the state of international AI policy discussions.",
-          "summary": "The G20 summit in Miami concluded with focus on the war in Ukraine and minimal agreement on international AI regulation.",
-          "signal": {
-            "metric": "",
-            "value": 0
-          },
-          "published_at": "2026-12-16T05:53:15Z",
-          "relevance": 0.82
+          "published_at": "2026-12-16T14:22:58Z",
+          "relevance": 0.85
         }
       ]
     }
   ],
   "readout": {
-    "scanned": 106,
-    "kept": 9,
+    "scanned": 103,
+    "kept": 7,
     "levels": [
-      {
-        "v": 0.25,
-        "kept": false
-      },
-      {
-        "v": 0.25,
-        "kept": false
-      },
-      {
-        "v": 0.25,
-        "kept": false
-      },
-      {
-        "v": 0.25,
-        "kept": false
-      },
-      {
-        "v": 0.25,
-        "kept": false
-      },
-      {
-        "v": 0.95,
-        "kept": true
-      },
-      {
-        "v": 0.25,
-        "kept": false
-      },
-      {
-        "v": 0.25,
-        "kept": false
-      },
-      {
-        "v": 0.25,
-        "kept": false
-      },
       {
         "v": 0.88,
         "kept": true
       },
       {
-        "v": 0.92,
+        "v": 0.25,
+        "kept": false
+      },
+      {
+        "v": 0.25,
+        "kept": false
+      },
+      {
+        "v": 0.25,
+        "kept": false
+      },
+      {
+        "v": 0.25,
+        "kept": false
+      },
+      {
+        "v": 0.25,
+        "kept": false
+      },
+      {
+        "v": 0.25,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.9,
+        "kept": true
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.95,
         "kept": true
       },
       {
@@ -218,112 +252,24 @@
         "kept": false
       },
       {
-        "v": 0.9,
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.85,
         "kept": true
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.8,
-        "kept": true
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.82,
-        "kept": true
-      },
-      {
-        "v": 0.9,
-        "kept": true
-      },
-      {
-        "v": 0.88,
-        "kept": true
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
       },
       {
         "v": 0.143,
@@ -344,6 +290,38 @@
       {
         "v": 0.0,
         "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.75,
+        "kept": true
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.82,
+        "kept": true
       },
       {
         "v": 0.0,
