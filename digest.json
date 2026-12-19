@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T01:30:23.889905Z",
+  "generated_at": "2026-12-19T01:16:15.022436Z",
   "generator_version": 1,
   "sections": [
     {
@@ -15,65 +15,23 @@
           "summary": "",
           "signal": {
             "metric": "stars",
-            "value": 26039
+            "value": 30703
           },
           "published_at": "2026-12-15T00:03:35Z",
           "relevance": 0.0
         },
         {
-          "title": "hejingzhouai/geminidock",
-          "url": "https://github.com/hejingzhouai/geminidock",
+          "title": "51bodila/101-percent-of-astra-6.3",
+          "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
           "source": "github",
           "source_label": "GitHub",
           "why": "",
           "summary": "",
           "signal": {
             "metric": "stars",
-            "value": 889
+            "value": 1007
           },
-          "published_at": "2026-12-12T03:51:51Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "xsser/agx",
-          "url": "https://github.com/xsser/agx",
-          "source": "github",
-          "source_label": "GitHub",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "stars",
-            "value": 740
-          },
-          "published_at": "2026-12-12T09:11:12Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "flowith-ai/awesome-gpt-6.3-astra",
-          "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra",
-          "source": "github",
-          "source_label": "GitHub",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "stars",
-            "value": 650
-          },
-          "published_at": "2026-12-12T02:31:50Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "icodehq/icode-dive",
-          "url": "https://github.com/icodehq/icode-dive",
-          "source": "github",
-          "source_label": "GitHub",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "stars",
-            "value": 545
-          },
-          "published_at": "2026-12-15T07:17:07Z",
+          "published_at": "2026-12-17T17:43:09Z",
           "relevance": 0.0
         },
         {
@@ -85,9 +43,51 @@
           "summary": "",
           "signal": {
             "metric": "stars",
-            "value": 451
+            "value": 754
           },
           "published_at": "2026-12-16T08:59:17Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "A7s-AI/a7s-builder",
+          "url": "https://github.com/A7s-AI/a7s-builder",
+          "source": "github",
+          "source_label": "GitHub",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "stars",
+            "value": 600
+          },
+          "published_at": "2026-12-14T15:33:41Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "icodehq/icode-dive",
+          "url": "https://github.com/icodehq/icode-dive",
+          "source": "github",
+          "source_label": "GitHub",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "stars",
+            "value": 561
+          },
+          "published_at": "2026-12-15T07:17:07Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "xuliang2024/lowb",
+          "url": "https://github.com/xuliang2024/lowb",
+          "source": "github",
+          "source_label": "GitHub",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "stars",
+            "value": 519
+          },
+          "published_at": "2026-12-16T14:46:24Z",
           "relevance": 0.0
         }
       ]
@@ -97,45 +97,45 @@
       "title": "Tech Discussion",
       "items": [
         {
-          "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-          "url": "https://news.ycombinator.com/item?id=50936177",
+          "title": "Gmail \"Send as\" for third-party accounts is staying",
+          "url": "https://support.google.com/mail/answer/17101213?hl=en",
           "source": "hackernews",
           "source_label": "Hacker News",
           "why": "",
           "summary": "",
           "signal": {
             "metric": "points",
-            "value": 627
+            "value": 496
           },
-          "published_at": "2026-12-17T14:24:41Z",
+          "published_at": "2026-12-17T06:42:36Z",
           "relevance": 0.0
         },
         {
-          "title": "Unshredding the Epstein Files",
-          "url": "https://thijs.net/posts/epstein-files-unshredded",
+          "title": "Lies, Damned Lies, and AI Benchmarks",
+          "url": "https://hamel.dev/blog/posts/benchmarks/",
           "source": "hackernews",
           "source_label": "Hacker News",
           "why": "",
           "summary": "",
           "signal": {
             "metric": "points",
-            "value": 415
+            "value": 480
           },
-          "published_at": "2026-12-17T04:44:07Z",
+          "published_at": "2026-12-18T08:44:07Z",
           "relevance": 0.0
         },
         {
-          "title": "1Password autofill leaked name, email and partial card numbers",
-          "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+          "title": "Ask HN: Should HN have its own /meet page?",
+          "url": "https://news.ycombinator.com/item?id=50950472",
           "source": "hackernews",
           "source_label": "Hacker News",
           "why": "",
           "summary": "",
           "signal": {
             "metric": "points",
-            "value": 319
+            "value": 321
           },
-          "published_at": "2026-12-17T17:43:42Z",
+          "published_at": "2026-12-18T12:25:18Z",
           "relevance": 0.0
         },
         {
@@ -147,37 +147,37 @@
           "summary": "",
           "signal": {
             "metric": "points",
-            "value": 159
+            "value": 311
           },
           "published_at": "2026-12-17T22:46:08Z",
           "relevance": 0.0
         },
         {
-          "title": "If AI takes all the jobs, what will people do all day?",
-          "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+          "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+          "url": "https://github.com/web-casa/divemakeup",
           "source": "hackernews",
           "source_label": "Hacker News",
           "why": "",
           "summary": "",
           "signal": {
             "metric": "points",
-            "value": 109
+            "value": 273
           },
-          "published_at": "2026-12-17T13:40:46Z",
+          "published_at": "2026-12-18T05:30:04Z",
           "relevance": 0.0
         },
         {
-          "title": "The end of Anna's Archive",
-          "url": "https://annas-archive.gl/",
+          "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+          "url": "https://github.com/emberian/swarmholler",
           "source": "hackernews",
           "source_label": "Hacker News",
           "why": "",
           "summary": "",
           "signal": {
             "metric": "points",
-            "value": 3857
+            "value": 197
           },
-          "published_at": "2026-12-16T18:58:40Z",
+          "published_at": "2026-12-18T18:04:36Z",
           "relevance": 0.0
         }
       ]
@@ -187,8 +187,8 @@
       "title": "World",
       "items": [
         {
-          "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-          "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+          "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+          "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
           "source": "news",
           "source_label": "BBC World",
           "why": "",
@@ -197,12 +197,12 @@
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-17T11:20:14Z",
+          "published_at": "2026-12-18T23:54:54Z",
           "relevance": 0.0
         },
         {
-          "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
-          "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
           "source": "news",
           "source_label": "BBC World",
           "why": "",
@@ -211,12 +211,12 @@
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-18T00:32:48Z",
+          "published_at": "2026-12-18T21:45:15Z",
           "relevance": 0.0
         },
         {
-          "title": "Five countries first to receive cash from UN loss and damage climate fund",
-          "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+          "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+          "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
           "source": "news",
           "source_label": "BBC World",
           "why": "",
@@ -225,12 +225,12 @@
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-17T16:38:34Z",
+          "published_at": "2026-12-18T19:55:02Z",
           "relevance": 0.0
         },
         {
-          "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-          "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+          "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+          "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
           "source": "news",
           "source_label": "BBC World",
           "why": "",
@@ -239,12 +239,12 @@
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-17T23:22:33Z",
+          "published_at": "2026-12-19T00:33:50Z",
           "relevance": 0.0
         },
         {
-          "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
-          "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
+          "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+          "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
           "source": "news",
           "source_label": "BBC World",
           "why": "",
@@ -253,28 +253,28 @@
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-17T22:13:02Z",
+          "published_at": "2026-12-18T21:18:24Z",
           "relevance": 0.0
         },
         {
-          "title": "At least 13 killed by mudslide in Peruvian Andes",
-          "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+          "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
           "source": "news",
-          "source_label": "BBC World",
+          "source_label": "NPR News",
           "why": "",
           "summary": "",
           "signal": {
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-17T20:51:07Z",
+          "published_at": "2026-12-18T15:53:15Z",
           "relevance": 0.0
         }
       ]
     }
   ],
   "readout": {
-    "scanned": 101,
+    "scanned": 103,
     "kept": 18,
     "levels": [
       {
