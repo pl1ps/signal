@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T01:16:15.022436Z",
+  "generated_at": "2026-12-20T00:55:37.356567Z",
   "generator_version": 1,
   "sections": [
     {
@@ -15,7 +15,7 @@
           "summary": "",
           "signal": {
             "metric": "stars",
-            "value": 30703
+            "value": 33826
           },
           "published_at": "2026-12-15T00:03:35Z",
           "relevance": 0.0
@@ -29,9 +29,23 @@
           "summary": "",
           "signal": {
             "metric": "stars",
-            "value": 1007
+            "value": 1275
           },
           "published_at": "2026-12-17T17:43:09Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "Bndrwe/bob",
+          "url": "https://github.com/Bndrwe/bob",
+          "source": "github",
+          "source_label": "GitHub",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "stars",
+            "value": 1234
+          },
+          "published_at": "2026-12-18T20:56:48Z",
           "relevance": 0.0
         },
         {
@@ -43,37 +57,9 @@
           "summary": "",
           "signal": {
             "metric": "stars",
-            "value": 754
+            "value": 829
           },
           "published_at": "2026-12-16T08:59:17Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "A7s-AI/a7s-builder",
-          "url": "https://github.com/A7s-AI/a7s-builder",
-          "source": "github",
-          "source_label": "GitHub",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "stars",
-            "value": 600
-          },
-          "published_at": "2026-12-14T15:33:41Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "icodehq/icode-dive",
-          "url": "https://github.com/icodehq/icode-dive",
-          "source": "github",
-          "source_label": "GitHub",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "stars",
-            "value": 561
-          },
-          "published_at": "2026-12-15T07:17:07Z",
           "relevance": 0.0
         },
         {
@@ -85,9 +71,23 @@
           "summary": "",
           "signal": {
             "metric": "stars",
-            "value": 519
+            "value": 714
           },
           "published_at": "2026-12-16T14:46:24Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "A7s-AI/a7s-builder",
+          "url": "https://github.com/A7s-AI/a7s-builder",
+          "source": "github",
+          "source_label": "GitHub",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "stars",
+            "value": 662
+          },
+          "published_at": "2026-12-14T15:33:41Z",
           "relevance": 0.0
         }
       ]
@@ -97,31 +97,59 @@
       "title": "Tech Discussion",
       "items": [
         {
-          "title": "Gmail \"Send as\" for third-party accounts is staying",
-          "url": "https://support.google.com/mail/answer/17101213?hl=en",
+          "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+          "url": "https://news.ycombinator.com/item?id=50962809",
           "source": "hackernews",
           "source_label": "Hacker News",
           "why": "",
           "summary": "",
           "signal": {
             "metric": "points",
-            "value": 496
+            "value": 1072
           },
-          "published_at": "2026-12-17T06:42:36Z",
+          "published_at": "2026-12-19T08:04:59Z",
           "relevance": 0.0
         },
         {
-          "title": "Lies, Damned Lies, and AI Benchmarks",
-          "url": "https://hamel.dev/blog/posts/benchmarks/",
+          "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+          "url": "https://news.ycombinator.com/item?id=50968353",
           "source": "hackernews",
           "source_label": "Hacker News",
           "why": "",
           "summary": "",
           "signal": {
             "metric": "points",
-            "value": 480
+            "value": 1016
           },
-          "published_at": "2026-12-18T08:44:07Z",
+          "published_at": "2026-12-19T18:29:30Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "Expanding our safeguards on AI research",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "points",
+            "value": 755
+          },
+          "published_at": "2026-12-19T01:45:19Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "Ask HN: How can one help improve open models?",
+          "url": "https://news.ycombinator.com/item?id=50960937",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "points",
+            "value": 398
+          },
+          "published_at": "2026-12-19T03:07:18Z",
           "relevance": 0.0
         },
         {
@@ -133,51 +161,23 @@
           "summary": "",
           "signal": {
             "metric": "points",
-            "value": 321
+            "value": 369
           },
           "published_at": "2026-12-18T12:25:18Z",
           "relevance": 0.0
         },
         {
-          "title": "Pangram Bounty Claimed",
-          "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
+          "title": "Cancel Claude and Keep AI Research Open",
+          "url": "https://dumpclaude.com/",
           "source": "hackernews",
           "source_label": "Hacker News",
           "why": "",
           "summary": "",
           "signal": {
             "metric": "points",
-            "value": 311
+            "value": 207
           },
-          "published_at": "2026-12-17T22:46:08Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-          "url": "https://github.com/web-casa/divemakeup",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "points",
-            "value": 273
-          },
-          "published_at": "2026-12-18T05:30:04Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
-          "url": "https://github.com/emberian/swarmholler",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "points",
-            "value": 197
-          },
-          "published_at": "2026-12-18T18:04:36Z",
+          "published_at": "2026-12-19T21:29:21Z",
           "relevance": 0.0
         }
       ]
@@ -187,8 +187,8 @@
       "title": "World",
       "items": [
         {
-          "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-          "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
           "source": "news",
           "source_label": "BBC World",
           "why": "",
@@ -197,7 +197,49 @@
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-18T23:54:54Z",
+          "published_at": "2026-12-19T17:22:40Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+          "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+          "source": "news",
+          "source_label": "BBC World",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "",
+            "value": 0
+          },
+          "published_at": "2026-12-19T15:59:59Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "US says thousands of Somali refugees could be deported",
+          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+          "source": "news",
+          "source_label": "BBC World",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "",
+            "value": 0
+          },
+          "published_at": "2026-12-19T07:27:23Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+          "source": "news",
+          "source_label": "BBC World",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "",
+            "value": 0
+          },
+          "published_at": "2026-12-19T20:38:17Z",
           "relevance": 0.0
         },
         {
@@ -211,54 +253,12 @@
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-18T21:45:15Z",
+          "published_at": "2026-12-19T05:13:33Z",
           "relevance": 0.0
         },
         {
-          "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-          "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-          "source": "news",
-          "source_label": "BBC World",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "",
-            "value": 0
-          },
-          "published_at": "2026-12-18T19:55:02Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-          "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-          "source": "news",
-          "source_label": "BBC World",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "",
-            "value": 0
-          },
-          "published_at": "2026-12-19T00:33:50Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-          "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
-          "source": "news",
-          "source_label": "BBC World",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "",
-            "value": 0
-          },
-          "published_at": "2026-12-18T21:18:24Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
-          "url": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
+          "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
           "source": "news",
           "source_label": "NPR News",
           "why": "",
@@ -267,14 +267,14 @@
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-18T15:53:15Z",
+          "published_at": "2026-12-20T00:38:41Z",
           "relevance": 0.0
         }
       ]
     }
   ],
   "readout": {
-    "scanned": 103,
+    "scanned": 106,
     "kept": 18,
     "levels": [
       {
