@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T00:55:37.356567Z",
+  "generated_at": "2026-12-21T01:15:23.976623Z",
   "generator_version": 1,
   "sections": [
     {
@@ -15,23 +15,9 @@
           "summary": "",
           "signal": {
             "metric": "stars",
-            "value": 33826
+            "value": 36179
           },
           "published_at": "2026-12-15T00:03:35Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "51bodila/101-percent-of-astra-6.3",
-          "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
-          "source": "github",
-          "source_label": "GitHub",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "stars",
-            "value": 1275
-          },
-          "published_at": "2026-12-17T17:43:09Z",
           "relevance": 0.0
         },
         {
@@ -43,9 +29,23 @@
           "summary": "",
           "signal": {
             "metric": "stars",
-            "value": 1234
+            "value": 2386
           },
           "published_at": "2026-12-18T20:56:48Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "51bodila/101-percent-of-astra-6.3",
+          "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
+          "source": "github",
+          "source_label": "GitHub",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "stars",
+            "value": 1433
+          },
+          "published_at": "2026-12-17T17:43:09Z",
           "relevance": 0.0
         },
         {
@@ -57,7 +57,7 @@
           "summary": "",
           "signal": {
             "metric": "stars",
-            "value": 829
+            "value": 874
           },
           "published_at": "2026-12-16T08:59:17Z",
           "relevance": 0.0
@@ -71,23 +71,23 @@
           "summary": "",
           "signal": {
             "metric": "stars",
-            "value": 714
+            "value": 852
           },
           "published_at": "2026-12-16T14:46:24Z",
           "relevance": 0.0
         },
         {
-          "title": "A7s-AI/a7s-builder",
-          "url": "https://github.com/A7s-AI/a7s-builder",
+          "title": "azakhary/humanoit",
+          "url": "https://github.com/azakhary/humanoit",
           "source": "github",
           "source_label": "GitHub",
           "why": "",
           "summary": "",
           "signal": {
             "metric": "stars",
-            "value": 662
+            "value": 5434
           },
-          "published_at": "2026-12-14T15:33:41Z",
+          "published_at": "2026-12-15T16:09:30Z",
           "relevance": 0.0
         }
       ]
@@ -97,20 +97,6 @@
       "title": "Tech Discussion",
       "items": [
         {
-          "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-          "url": "https://news.ycombinator.com/item?id=50962809",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "points",
-            "value": 1072
-          },
-          "published_at": "2026-12-19T08:04:59Z",
-          "relevance": 0.0
-        },
-        {
           "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
           "url": "https://news.ycombinator.com/item?id=50968353",
           "source": "hackernews",
@@ -119,65 +105,79 @@
           "summary": "",
           "signal": {
             "metric": "points",
-            "value": 1016
+            "value": 1829
           },
           "published_at": "2026-12-19T18:29:30Z",
           "relevance": 0.0
         },
         {
-          "title": "Expanding our safeguards on AI research",
-          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+          "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
           "source": "hackernews",
           "source_label": "Hacker News",
           "why": "",
           "summary": "",
           "signal": {
             "metric": "points",
-            "value": 755
+            "value": 376
           },
-          "published_at": "2026-12-19T01:45:19Z",
+          "published_at": "2026-12-20T00:59:15Z",
           "relevance": 0.0
         },
         {
-          "title": "Ask HN: How can one help improve open models?",
-          "url": "https://news.ycombinator.com/item?id=50960937",
+          "title": "City Wikis could make the internet kinda fun again",
+          "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
           "source": "hackernews",
           "source_label": "Hacker News",
           "why": "",
           "summary": "",
           "signal": {
             "metric": "points",
-            "value": 398
+            "value": 368
           },
-          "published_at": "2026-12-19T03:07:18Z",
+          "published_at": "2026-12-18T18:47:10Z",
           "relevance": 0.0
         },
         {
-          "title": "Ask HN: Should HN have its own /meet page?",
-          "url": "https://news.ycombinator.com/item?id=50950472",
+          "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
+          "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
           "source": "hackernews",
           "source_label": "Hacker News",
           "why": "",
           "summary": "",
           "signal": {
             "metric": "points",
-            "value": 369
+            "value": 213
           },
-          "published_at": "2026-12-18T12:25:18Z",
+          "published_at": "2026-12-20T16:57:50Z",
           "relevance": 0.0
         },
         {
-          "title": "Cancel Claude and Keep AI Research Open",
-          "url": "https://dumpclaude.com/",
+          "title": "The reconstructed Simula 1986 standard is now available",
+          "url": "https://news.ycombinator.com/item?id=50929628",
           "source": "hackernews",
           "source_label": "Hacker News",
           "why": "",
           "summary": "",
           "signal": {
             "metric": "points",
-            "value": 207
+            "value": 161
           },
-          "published_at": "2026-12-19T21:29:21Z",
+          "published_at": "2026-12-17T02:15:52Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "Ask HN: Future of AI?",
+          "url": "https://news.ycombinator.com/item?id=50977135",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "points",
+            "value": 158
+          },
+          "published_at": "2026-12-20T14:12:38Z",
           "relevance": 0.0
         }
       ]
@@ -187,8 +187,8 @@
       "title": "World",
       "items": [
         {
-          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+          "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
           "source": "news",
           "source_label": "BBC World",
           "why": "",
@@ -197,12 +197,12 @@
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-19T17:22:40Z",
+          "published_at": "2026-12-20T22:19:15Z",
           "relevance": 0.0
         },
         {
-          "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-          "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+          "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+          "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
           "source": "news",
           "source_label": "BBC World",
           "why": "",
@@ -211,12 +211,12 @@
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-19T15:59:59Z",
+          "published_at": "2026-12-20T13:11:23Z",
           "relevance": 0.0
         },
         {
-          "title": "US says thousands of Somali refugees could be deported",
-          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+          "title": "Vance calls out hecklers as he's booed at conservative conference",
+          "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
           "source": "news",
           "source_label": "BBC World",
           "why": "",
@@ -225,12 +225,12 @@
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-19T07:27:23Z",
+          "published_at": "2026-12-20T15:29:13Z",
           "relevance": 0.0
         },
         {
-          "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-          "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+          "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+          "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
           "source": "news",
           "source_label": "BBC World",
           "why": "",
@@ -239,26 +239,12 @@
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-19T20:38:17Z",
+          "published_at": "2026-12-20T05:26:43Z",
           "relevance": 0.0
         },
         {
-          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-          "source": "news",
-          "source_label": "BBC World",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "",
-            "value": 0
-          },
-          "published_at": "2026-12-19T05:13:33Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
-          "url": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
+          "title": "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them",
+          "url": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai",
           "source": "news",
           "source_label": "NPR News",
           "why": "",
@@ -267,14 +253,28 @@
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-20T00:38:41Z",
+          "published_at": "2026-12-21T00:08:55Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "Struggling to restart an old habit? Sign up for Life Kit's Guide to Trying Again",
+          "url": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
+          "source": "news",
+          "source_label": "NPR News",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "",
+            "value": 0
+          },
+          "published_at": "2026-12-20T17:02:00Z",
           "relevance": 0.0
         }
       ]
     }
   ],
   "readout": {
-    "scanned": 106,
+    "scanned": 105,
     "kept": 18,
     "levels": [
       {
