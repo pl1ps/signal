@@ -1,25 +1,11 @@
 {
-  "generated_at": "2026-12-21T01:15:23.976623Z",
+  "generated_at": "2026-12-22T03:19:14.355622Z",
   "generator_version": 1,
   "sections": [
     {
       "id": "code-projects",
       "title": "Code & Projects",
       "items": [
-        {
-          "title": "walidboulanouar/freefall",
-          "url": "https://github.com/walidboulanouar/freefall",
-          "source": "github",
-          "source_label": "GitHub",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "stars",
-            "value": 36179
-          },
-          "published_at": "2026-12-15T00:03:35Z",
-          "relevance": 0.0
-        },
         {
           "title": "Bndrwe/bob",
           "url": "https://github.com/Bndrwe/bob",
@@ -29,7 +15,7 @@
           "summary": "",
           "signal": {
             "metric": "stars",
-            "value": 2386
+            "value": 2855
           },
           "published_at": "2026-12-18T20:56:48Z",
           "relevance": 0.0
@@ -43,23 +29,9 @@
           "summary": "",
           "signal": {
             "metric": "stars",
-            "value": 1433
+            "value": 1511
           },
           "published_at": "2026-12-17T17:43:09Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "huizhi-ai/AI-IAM",
-          "url": "https://github.com/huizhi-ai/AI-IAM",
-          "source": "github",
-          "source_label": "GitHub",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "stars",
-            "value": 874
-          },
-          "published_at": "2026-12-16T08:59:17Z",
           "relevance": 0.0
         },
         {
@@ -71,23 +43,51 @@
           "summary": "",
           "signal": {
             "metric": "stars",
-            "value": 852
+            "value": 884
           },
           "published_at": "2026-12-16T14:46:24Z",
           "relevance": 0.0
         },
         {
-          "title": "azakhary/humanoit",
-          "url": "https://github.com/azakhary/humanoit",
+          "title": "huizhi-ai/AI-IAM",
+          "url": "https://github.com/huizhi-ai/AI-IAM",
           "source": "github",
           "source_label": "GitHub",
           "why": "",
           "summary": "",
           "signal": {
             "metric": "stars",
-            "value": 5434
+            "value": 839
           },
-          "published_at": "2026-12-15T16:09:30Z",
+          "published_at": "2026-12-16T08:59:17Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "SirilLM/siri-llm",
+          "url": "https://github.com/SirilLM/siri-llm",
+          "source": "github",
+          "source_label": "GitHub",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "stars",
+            "value": 2522
+          },
+          "published_at": "2026-12-16T14:01:50Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "julianpatrick73/Anime-AI-Image-Video-Generator",
+          "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
+          "source": "github",
+          "source_label": "GitHub",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "stars",
+            "value": 2228
+          },
+          "published_at": "2026-12-17T18:51:24Z",
           "relevance": 0.0
         }
       ]
@@ -97,87 +97,87 @@
       "title": "Tech Discussion",
       "items": [
         {
-          "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-          "url": "https://news.ycombinator.com/item?id=50968353",
+          "title": "Upload your agent logs to accelerate open-source LLM research",
+          "url": "https://commontraces.org/",
           "source": "hackernews",
           "source_label": "Hacker News",
           "why": "",
           "summary": "",
           "signal": {
             "metric": "points",
-            "value": 1829
+            "value": 504
           },
-          "published_at": "2026-12-19T18:29:30Z",
+          "published_at": "2026-12-21T19:52:37Z",
           "relevance": 0.0
         },
         {
-          "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-          "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+          "title": "Vending-Bench 3",
+          "url": "https://andonlabs.com/evals/vending-bench-3",
           "source": "hackernews",
           "source_label": "Hacker News",
           "why": "",
           "summary": "",
           "signal": {
             "metric": "points",
-            "value": 376
+            "value": 94
           },
-          "published_at": "2026-12-20T00:59:15Z",
+          "published_at": "2026-12-19T02:07:57Z",
           "relevance": 0.0
         },
         {
-          "title": "City Wikis could make the internet kinda fun again",
-          "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+          "title": "OpenAI Voyager",
+          "url": "https://openai.com/index/voyager/",
           "source": "hackernews",
           "source_label": "Hacker News",
           "why": "",
           "summary": "",
           "signal": {
             "metric": "points",
-            "value": 368
+            "value": 561
           },
-          "published_at": "2026-12-18T18:47:10Z",
+          "published_at": "2026-12-21T13:58:01Z",
           "relevance": 0.0
         },
         {
-          "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
-          "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
+          "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+          "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
           "source": "hackernews",
           "source_label": "Hacker News",
           "why": "",
           "summary": "",
           "signal": {
             "metric": "points",
-            "value": 213
+            "value": 333
           },
-          "published_at": "2026-12-20T16:57:50Z",
+          "published_at": "2026-12-21T12:54:46Z",
           "relevance": 0.0
         },
         {
-          "title": "The reconstructed Simula 1986 standard is now available",
-          "url": "https://news.ycombinator.com/item?id=50929628",
+          "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+          "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
           "source": "hackernews",
           "source_label": "Hacker News",
           "why": "",
           "summary": "",
           "signal": {
             "metric": "points",
-            "value": 161
+            "value": 319
           },
-          "published_at": "2026-12-17T02:15:52Z",
+          "published_at": "2026-12-21T01:58:31Z",
           "relevance": 0.0
         },
         {
-          "title": "Ask HN: Future of AI?",
-          "url": "https://news.ycombinator.com/item?id=50977135",
+          "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+          "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
           "source": "hackernews",
           "source_label": "Hacker News",
           "why": "",
           "summary": "",
           "signal": {
             "metric": "points",
-            "value": 158
+            "value": 284
           },
-          "published_at": "2026-12-20T14:12:38Z",
+          "published_at": "2026-12-21T15:50:02Z",
           "relevance": 0.0
         }
       ]
@@ -187,64 +187,8 @@
       "title": "World",
       "items": [
         {
-          "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-          "source": "news",
-          "source_label": "BBC World",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "",
-            "value": 0
-          },
-          "published_at": "2026-12-20T22:19:15Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "Maldives says it has documents showing historic claim to Chagos Islands",
-          "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
-          "source": "news",
-          "source_label": "BBC World",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "",
-            "value": 0
-          },
-          "published_at": "2026-12-20T13:11:23Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "Vance calls out hecklers as he's booed at conservative conference",
-          "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-          "source": "news",
-          "source_label": "BBC World",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "",
-            "value": 0
-          },
-          "published_at": "2026-12-20T15:29:13Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-          "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
-          "source": "news",
-          "source_label": "BBC World",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "",
-            "value": 0
-          },
-          "published_at": "2026-12-20T05:26:43Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them",
-          "url": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai",
+          "title": "Struggling Americans turn to 'buy now, pay later' loans for groceries",
+          "url": "https://www.npr.org/2026/12/21/nx-s1-6085148/buy-now-pay-later-loans-groceries",
           "source": "news",
           "source_label": "NPR News",
           "why": "",
@@ -253,28 +197,84 @@
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-21T00:08:55Z",
+          "published_at": "2026-12-21T10:00:00Z",
           "relevance": 0.0
         },
         {
-          "title": "Struggling to restart an old habit? Sign up for Life Kit's Guide to Trying Again",
-          "url": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
+          "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
           "source": "news",
-          "source_label": "NPR News",
+          "source_label": "BBC World",
           "why": "",
           "summary": "",
           "signal": {
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-20T17:02:00Z",
+          "published_at": "2026-12-22T01:35:15Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+          "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+          "source": "news",
+          "source_label": "BBC World",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "",
+            "value": 0
+          },
+          "published_at": "2026-12-21T18:35:49Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+          "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+          "source": "news",
+          "source_label": "BBC World",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "",
+            "value": 0
+          },
+          "published_at": "2026-12-21T17:59:27Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "Two polar bears killed in Iceland after rare sighting in country",
+          "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+          "source": "news",
+          "source_label": "BBC World",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "",
+            "value": 0
+          },
+          "published_at": "2026-12-21T18:58:37Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "Greenland's PM says plan made in case he was seized by US",
+          "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
+          "source": "news",
+          "source_label": "BBC World",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "",
+            "value": 0
+          },
+          "published_at": "2026-12-21T16:47:35Z",
           "relevance": 0.0
         }
       ]
     }
   ],
   "readout": {
-    "scanned": 105,
+    "scanned": 104,
     "kept": 18,
     "levels": [
       {
