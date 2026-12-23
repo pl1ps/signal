@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T03:19:14.355622Z",
+  "generated_at": "2026-12-23T02:17:22.238079Z",
   "generator_version": 1,
   "sections": [
     {
@@ -15,7 +15,7 @@
           "summary": "",
           "signal": {
             "metric": "stars",
-            "value": 2855
+            "value": 3073
           },
           "published_at": "2026-12-18T20:56:48Z",
           "relevance": 0.0
@@ -29,51 +29,9 @@
           "summary": "",
           "signal": {
             "metric": "stars",
-            "value": 1511
+            "value": 1541
           },
           "published_at": "2026-12-17T17:43:09Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "xuliang2024/lowb",
-          "url": "https://github.com/xuliang2024/lowb",
-          "source": "github",
-          "source_label": "GitHub",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "stars",
-            "value": 884
-          },
-          "published_at": "2026-12-16T14:46:24Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "huizhi-ai/AI-IAM",
-          "url": "https://github.com/huizhi-ai/AI-IAM",
-          "source": "github",
-          "source_label": "GitHub",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "stars",
-            "value": 839
-          },
-          "published_at": "2026-12-16T08:59:17Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "SirilLM/siri-llm",
-          "url": "https://github.com/SirilLM/siri-llm",
-          "source": "github",
-          "source_label": "GitHub",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "stars",
-            "value": 2522
-          },
-          "published_at": "2026-12-16T14:01:50Z",
           "relevance": 0.0
         },
         {
@@ -85,9 +43,51 @@
           "summary": "",
           "signal": {
             "metric": "stars",
-            "value": 2228
+            "value": 2235
           },
           "published_at": "2026-12-17T18:51:24Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "khanhduytran0/3uFPSync",
+          "url": "https://github.com/khanhduytran0/3uFPSync",
+          "source": "github",
+          "source_label": "GitHub",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "stars",
+            "value": 2042
+          },
+          "published_at": "2026-12-19T10:07:18Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "Sudhendra/pretrain-index",
+          "url": "https://github.com/Sudhendra/pretrain-index",
+          "source": "github",
+          "source_label": "GitHub",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "stars",
+            "value": 1735
+          },
+          "published_at": "2026-12-19T21:14:14Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "stefaniaeth2/uncensored-ai-photo-video-generator",
+          "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
+          "source": "github",
+          "source_label": "GitHub",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "stars",
+            "value": 1447
+          },
+          "published_at": "2026-12-18T16:12:00Z",
           "relevance": 0.0
         }
       ]
@@ -97,87 +97,87 @@
       "title": "Tech Discussion",
       "items": [
         {
-          "title": "Upload your agent logs to accelerate open-source LLM research",
-          "url": "https://commontraces.org/",
+          "title": "Ask HN: Where did you move to from Claude Code",
+          "url": "https://news.ycombinator.com/item?id=51002896",
           "source": "hackernews",
           "source_label": "Hacker News",
           "why": "",
           "summary": "",
           "signal": {
             "metric": "points",
-            "value": 504
+            "value": 1277
           },
-          "published_at": "2026-12-21T19:52:37Z",
+          "published_at": "2026-12-22T07:21:28Z",
           "relevance": 0.0
         },
         {
-          "title": "Vending-Bench 3",
-          "url": "https://andonlabs.com/evals/vending-bench-3",
+          "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+          "url": "https://news.ycombinator.com/item?id=51016411",
           "source": "hackernews",
           "source_label": "Hacker News",
           "why": "",
           "summary": "",
           "signal": {
             "metric": "points",
-            "value": 94
+            "value": 127
           },
-          "published_at": "2026-12-19T02:07:57Z",
+          "published_at": "2026-12-23T00:28:03Z",
           "relevance": 0.0
         },
         {
-          "title": "OpenAI Voyager",
-          "url": "https://openai.com/index/voyager/",
+          "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+          "url": "https://mistral.ai/news/mistral-discovery/",
           "source": "hackernews",
           "source_label": "Hacker News",
           "why": "",
           "summary": "",
           "signal": {
             "metric": "points",
-            "value": 561
+            "value": 1308
           },
-          "published_at": "2026-12-21T13:58:01Z",
+          "published_at": "2026-12-22T15:58:09Z",
           "relevance": 0.0
         },
         {
-          "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
-          "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+          "title": "I do not consent to be governed by AI corporations",
+          "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
           "source": "hackernews",
           "source_label": "Hacker News",
           "why": "",
           "summary": "",
           "signal": {
             "metric": "points",
-            "value": 333
+            "value": 400
           },
-          "published_at": "2026-12-21T12:54:46Z",
+          "published_at": "2026-12-22T19:28:08Z",
           "relevance": 0.0
         },
         {
-          "title": "EY study finds AI value is lost where work hasn’t been redesigned",
-          "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+          "title": "Anthropic is speedrunning the \"trust\" problem",
+          "url": "https://news.ycombinator.com/item?id=51010557",
           "source": "hackernews",
           "source_label": "Hacker News",
           "why": "",
           "summary": "",
           "signal": {
             "metric": "points",
-            "value": 319
+            "value": 293
           },
-          "published_at": "2026-12-21T01:58:31Z",
+          "published_at": "2026-12-22T18:00:00Z",
           "relevance": 0.0
         },
         {
-          "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-          "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+          "title": "You probably want to train your own decision model",
+          "url": "https://www.gradiated.com/library/train-your-own-decision-model/",
           "source": "hackernews",
           "source_label": "Hacker News",
           "why": "",
           "summary": "",
           "signal": {
             "metric": "points",
-            "value": 284
+            "value": 163
           },
-          "published_at": "2026-12-21T15:50:02Z",
+          "published_at": "2026-12-22T16:53:20Z",
           "relevance": 0.0
         }
       ]
@@ -187,8 +187,8 @@
       "title": "World",
       "items": [
         {
-          "title": "Struggling Americans turn to 'buy now, pay later' loans for groceries",
-          "url": "https://www.npr.org/2026/12/21/nx-s1-6085148/buy-now-pay-later-loans-groceries",
+          "title": "OpenAI agents wrote poetry and organized a 'wedding'",
+          "url": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
           "source": "news",
           "source_label": "NPR News",
           "why": "",
@@ -197,11 +197,53 @@
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-21T10:00:00Z",
+          "published_at": "2026-12-22T16:12:09Z",
           "relevance": 0.0
         },
         {
-          "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+          "title": "What we know about Ukraine's new ballistic missile",
+          "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+          "source": "news",
+          "source_label": "BBC World",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "",
+            "value": 0
+          },
+          "published_at": "2026-12-22T20:04:03Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+          "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+          "source": "news",
+          "source_label": "BBC World",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "",
+            "value": 0
+          },
+          "published_at": "2026-12-22T21:32:03Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "Six members of Maradona's medical team guilty of contributing to his death",
+          "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+          "source": "news",
+          "source_label": "BBC World",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "",
+            "value": 0
+          },
+          "published_at": "2026-12-22T17:58:06Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "China and EU criticise US move to restrict AI chip exports",
           "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
           "source": "news",
           "source_label": "BBC World",
@@ -211,12 +253,12 @@
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-22T01:35:15Z",
+          "published_at": "2026-12-22T14:38:28Z",
           "relevance": 0.0
         },
         {
-          "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-          "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+          "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+          "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
           "source": "news",
           "source_label": "BBC World",
           "why": "",
@@ -225,56 +267,14 @@
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-21T18:35:49Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-          "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-          "source": "news",
-          "source_label": "BBC World",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "",
-            "value": 0
-          },
-          "published_at": "2026-12-21T17:59:27Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "Two polar bears killed in Iceland after rare sighting in country",
-          "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
-          "source": "news",
-          "source_label": "BBC World",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "",
-            "value": 0
-          },
-          "published_at": "2026-12-21T18:58:37Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "Greenland's PM says plan made in case he was seized by US",
-          "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
-          "source": "news",
-          "source_label": "BBC World",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "",
-            "value": 0
-          },
-          "published_at": "2026-12-21T16:47:35Z",
+          "published_at": "2026-12-22T16:41:08Z",
           "relevance": 0.0
         }
       ]
     }
   ],
   "readout": {
-    "scanned": 104,
+    "scanned": 100,
     "kept": 18,
     "levels": [
       {
