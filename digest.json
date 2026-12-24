@@ -1,11 +1,25 @@
 {
-  "generated_at": "2026-12-23T02:17:22.238079Z",
+  "generated_at": "2026-12-24T02:35:59.526924Z",
   "generator_version": 1,
   "sections": [
     {
       "id": "code-projects",
       "title": "Code & Projects",
       "items": [
+        {
+          "title": "thom-heinrich/piratecontextprotocol",
+          "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+          "source": "github",
+          "source_label": "GitHub",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "stars",
+            "value": 515
+          },
+          "published_at": "2026-12-20T12:23:43Z",
+          "relevance": 0.0
+        },
         {
           "title": "Bndrwe/bob",
           "url": "https://github.com/Bndrwe/bob",
@@ -15,37 +29,23 @@
           "summary": "",
           "signal": {
             "metric": "stars",
-            "value": 3073
+            "value": 3531
           },
           "published_at": "2026-12-18T20:56:48Z",
           "relevance": 0.0
         },
         {
-          "title": "51bodila/101-percent-of-astra-6.3",
-          "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
+          "title": "PycKamil/skyfall",
+          "url": "https://github.com/PycKamil/skyfall",
           "source": "github",
           "source_label": "GitHub",
           "why": "",
           "summary": "",
           "signal": {
             "metric": "stars",
-            "value": 1541
+            "value": 1996
           },
-          "published_at": "2026-12-17T17:43:09Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "julianpatrick73/Anime-AI-Image-Video-Generator",
-          "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
-          "source": "github",
-          "source_label": "GitHub",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "stars",
-            "value": 2235
-          },
-          "published_at": "2026-12-17T18:51:24Z",
+          "published_at": "2026-12-19T22:45:06Z",
           "relevance": 0.0
         },
         {
@@ -57,7 +57,7 @@
           "summary": "",
           "signal": {
             "metric": "stars",
-            "value": 2042
+            "value": 2090
           },
           "published_at": "2026-12-19T10:07:18Z",
           "relevance": 0.0
@@ -71,23 +71,23 @@
           "summary": "",
           "signal": {
             "metric": "stars",
-            "value": 1735
+            "value": 1774
           },
           "published_at": "2026-12-19T21:14:14Z",
           "relevance": 0.0
         },
         {
-          "title": "stefaniaeth2/uncensored-ai-photo-video-generator",
-          "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
+          "title": "RitOnchain/opentick",
+          "url": "https://github.com/RitOnchain/opentick",
           "source": "github",
           "source_label": "GitHub",
           "why": "",
           "summary": "",
           "signal": {
             "metric": "stars",
-            "value": 1447
+            "value": 1470
           },
-          "published_at": "2026-12-18T16:12:00Z",
+          "published_at": "2026-12-19T18:23:00Z",
           "relevance": 0.0
         }
       ]
@@ -97,31 +97,17 @@
       "title": "Tech Discussion",
       "items": [
         {
-          "title": "Ask HN: Where did you move to from Claude Code",
-          "url": "https://news.ycombinator.com/item?id=51002896",
+          "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+          "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
           "source": "hackernews",
           "source_label": "Hacker News",
           "why": "",
           "summary": "",
           "signal": {
             "metric": "points",
-            "value": 1277
+            "value": 118
           },
-          "published_at": "2026-12-22T07:21:28Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-          "url": "https://news.ycombinator.com/item?id=51016411",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "points",
-            "value": 127
-          },
-          "published_at": "2026-12-23T00:28:03Z",
+          "published_at": "2026-12-23T19:56:25Z",
           "relevance": 0.0
         },
         {
@@ -133,51 +119,65 @@
           "summary": "",
           "signal": {
             "metric": "points",
-            "value": 1308
+            "value": 1564
           },
           "published_at": "2026-12-22T15:58:09Z",
           "relevance": 0.0
         },
         {
-          "title": "I do not consent to be governed by AI corporations",
-          "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+          "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+          "url": "https://news.ycombinator.com/item?id=51027707",
           "source": "hackernews",
           "source_label": "Hacker News",
           "why": "",
           "summary": "",
           "signal": {
             "metric": "points",
-            "value": 400
+            "value": 444
           },
-          "published_at": "2026-12-22T19:28:08Z",
+          "published_at": "2026-12-23T19:26:21Z",
           "relevance": 0.0
         },
         {
-          "title": "Anthropic is speedrunning the \"trust\" problem",
-          "url": "https://news.ycombinator.com/item?id=51010557",
+          "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+          "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
           "source": "hackernews",
           "source_label": "Hacker News",
           "why": "",
           "summary": "",
           "signal": {
             "metric": "points",
-            "value": 293
+            "value": 353
           },
-          "published_at": "2026-12-22T18:00:00Z",
+          "published_at": "2026-12-23T17:46:50Z",
           "relevance": 0.0
         },
         {
-          "title": "You probably want to train your own decision model",
-          "url": "https://www.gradiated.com/library/train-your-own-decision-model/",
+          "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+          "url": "https://yle.fi/a/74-20263893",
           "source": "hackernews",
           "source_label": "Hacker News",
           "why": "",
           "summary": "",
           "signal": {
             "metric": "points",
-            "value": 163
+            "value": 311
           },
-          "published_at": "2026-12-22T16:53:20Z",
+          "published_at": "2026-12-23T14:00:19Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+          "url": "https://github.com/erfanzar/inferrex",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "points",
+            "value": 309
+          },
+          "published_at": "2026-12-23T13:43:24Z",
           "relevance": 0.0
         }
       ]
@@ -187,22 +187,8 @@
       "title": "World",
       "items": [
         {
-          "title": "OpenAI agents wrote poetry and organized a 'wedding'",
-          "url": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
-          "source": "news",
-          "source_label": "NPR News",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "",
-            "value": 0
-          },
-          "published_at": "2026-12-22T16:12:09Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "What we know about Ukraine's new ballistic missile",
-          "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+          "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
           "source": "news",
           "source_label": "BBC World",
           "why": "",
@@ -211,12 +197,12 @@
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-22T20:04:03Z",
+          "published_at": "2026-12-23T12:36:17Z",
           "relevance": 0.0
         },
         {
-          "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-          "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+          "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
           "source": "news",
           "source_label": "BBC World",
           "why": "",
@@ -225,12 +211,12 @@
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-22T21:32:03Z",
+          "published_at": "2026-12-23T18:43:15Z",
           "relevance": 0.0
         },
         {
-          "title": "Six members of Maradona's medical team guilty of contributing to his death",
-          "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+          "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
           "source": "news",
           "source_label": "BBC World",
           "why": "",
@@ -239,12 +225,12 @@
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-22T17:58:06Z",
+          "published_at": "2026-12-23T23:54:02Z",
           "relevance": 0.0
         },
         {
-          "title": "China and EU criticise US move to restrict AI chip exports",
-          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+          "title": "'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties",
+          "url": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
           "source": "news",
           "source_label": "BBC World",
           "why": "",
@@ -253,12 +239,12 @@
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-22T14:38:28Z",
+          "published_at": "2026-12-23T19:55:03Z",
           "relevance": 0.0
         },
         {
-          "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-          "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+          "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+          "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
           "source": "news",
           "source_label": "BBC World",
           "why": "",
@@ -267,14 +253,28 @@
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-22T16:41:08Z",
+          "published_at": "2026-12-23T16:02:19Z",
+          "relevance": 0.0
+        },
+        {
+          "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+          "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+          "source": "news",
+          "source_label": "BBC World",
+          "why": "",
+          "summary": "",
+          "signal": {
+            "metric": "",
+            "value": 0
+          },
+          "published_at": "2026-12-23T16:56:28Z",
           "relevance": 0.0
         }
       ]
     }
   ],
   "readout": {
-    "scanned": 100,
+    "scanned": 106,
     "kept": 18,
     "levels": [
       {
