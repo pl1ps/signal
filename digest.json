@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T02:32:23.496425Z",
+  "generated_at": "2026-12-26T02:18:36.992298Z",
   "generator_version": 1,
   "sections": [
     {
@@ -7,32 +7,46 @@
       "title": "AI & Tools",
       "items": [
         {
-          "title": "PycKamil/skyfall",
-          "url": "https://github.com/PycKamil/skyfall",
-          "source": "github",
-          "source_label": "GitHub",
-          "why": "It gives you a practical look at how to run private, screen-aware AI agents on your local Mac.",
-          "summary": "Skyfall is a local macOS computer-use agent powered by Gemma that controls your screen without sending data to cloud servers.",
+          "title": "Getting Started with Open Models",
+          "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "why": "It is an accessible guide for anyone starting out with running open-source AI models locally.",
+          "summary": "This article serves as a beginner-friendly tutorial for downloading, setting up, and experimenting with open LLMs.",
           "signal": {
-            "metric": "stars",
-            "value": 2676
+            "metric": "points",
+            "value": 1388
           },
-          "published_at": "2026-12-19T22:45:06Z",
-          "relevance": 0.9
+          "published_at": "2026-12-21T14:59:51Z",
+          "relevance": 0.95
         },
         {
-          "title": "qybaihe/skyphone",
-          "url": "https://github.com/qybaihe/skyphone",
+          "title": "yetone/alma",
+          "url": "https://github.com/yetone/alma",
           "source": "github",
           "source_label": "GitHub",
-          "why": "It shows how to connect real-time vision and voice models to physical mobile devices using practical scripts.",
-          "summary": "Skyphone is a command-line utility that connects your Android phone screen to ChatGPT for real-time voice and text automation.",
+          "why": "It is a practical open-source GUI for exploring how AI agents operate across platforms.",
+          "summary": "Alma is a cross-platform desktop and mobile app for managing and interacting with AI agents.",
           "signal": {
             "metric": "stars",
-            "value": 1092
+            "value": 4998
           },
-          "published_at": "2026-12-20T16:38:28Z",
-          "relevance": 0.88
+          "published_at": "2026-12-24T12:09:19Z",
+          "relevance": 0.85
+        },
+        {
+          "title": "taehnkim/webxtract",
+          "url": "https://github.com/taehnkim/webxtract",
+          "source": "github",
+          "source_label": "GitHub",
+          "why": "It demonstrates how lightweight machine learning models can solve routine web development tasks efficiently.",
+          "summary": "Webxtract is a tiny 99KB machine learning model engineered to parse and extract structured data from HTML.",
+          "signal": {
+            "metric": "stars",
+            "value": 925
+          },
+          "published_at": "2026-12-21T00:55:36Z",
+          "relevance": 0.82
         }
       ]
     },
@@ -41,60 +55,46 @@
       "title": "Code & Projects",
       "items": [
         {
-          "title": "erfanzar/inferrax",
-          "url": "https://github.com/erfanzar/inferrax",
+          "title": "Abomination81/magic-scraper",
+          "url": "https://github.com/Abomination81/magic-scraper",
           "source": "github",
           "source_label": "GitHub",
-          "why": "It demonstrates how systems programming languages like Rust can optimize local machine learning workloads.",
-          "summary": "Inferrax is a custom inference engine built in Rust to run massive open-source language models on Apple Silicon.",
+          "why": "It is a practical Python project that helps early developers learn web scraping and data extraction.",
+          "summary": "Magic-scraper is a terminal-based Python tool for extracting structured data from web pages and documents.",
           "signal": {
             "metric": "stars",
-            "value": 690
+            "value": 533
           },
-          "published_at": "2026-12-22T23:17:36Z",
-          "relevance": 0.82
+          "published_at": "2026-12-24T22:23:31Z",
+          "relevance": 0.88
         },
         {
-          "title": "RitOnchain/opentick",
-          "url": "https://github.com/RitOnchain/opentick",
-          "source": "github",
-          "source_label": "GitHub",
-          "why": "It serves as a clean reference for building hyper-efficient desktop software without bloated frameworks.",
-          "summary": "Opentick is a fast, zero-dependency financial charting application packed into a lightweight desktop binary.",
+          "title": "Show HN: Open-source Pixel Art games harness",
+          "url": "https://pixelart.studio/",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "why": "It provides a great example of combining lightweight languages for game development.",
+          "summary": "This open-source game harness lets developers quickly create pixel art games using Rust and Lua.",
           "signal": {
-            "metric": "stars",
-            "value": 1536
+            "metric": "points",
+            "value": 76
           },
-          "published_at": "2026-12-19T18:23:00Z",
+          "published_at": "2026-12-25T11:34:31Z",
           "relevance": 0.8
         },
         {
-          "title": "whstudio123/ChipCell",
-          "url": "https://github.com/whstudio123/ChipCell",
+          "title": "Sujalx77/Rustyrar",
+          "url": "https://github.com/Sujalx77/Rustyrar",
           "source": "github",
           "source_label": "GitHub",
-          "why": "It provides a fascinating look at embedded programming and wireless communication fundamentals.",
-          "summary": "ChipCell configures a low-cost ESP32 microcontroller to act as a functional cellular LTE base station for test phones.",
+          "why": "It is a clean open-source desktop app showcasing modern Rust and web frontend integration.",
+          "summary": "Rustyrar is a multi-threaded desktop archive manager application built with Rust and the Tauri v2 framework.",
           "signal": {
             "metric": "stars",
-            "value": 1168
+            "value": 927
           },
-          "published_at": "2026-12-21T10:00:52Z",
-          "relevance": 0.78
-        },
-        {
-          "title": "the-shop/mitnc",
-          "url": "https://github.com/the-shop/mitnc",
-          "source": "github",
-          "source_label": "GitHub",
-          "why": "It reflects current debates in open-source licensing regarding commercial AI model providers.",
-          "summary": "The MITNC license modifies standard open-source rules to prohibit Anthropic from using the covered source code.",
-          "signal": {
-            "metric": "stars",
-            "value": 24183
-          },
-          "published_at": "2026-12-19T13:24:49Z",
-          "relevance": 0.75
+          "published_at": "2026-12-20T07:32:49Z",
+          "relevance": 0.79
         }
       ]
     },
@@ -103,18 +103,18 @@
       "title": "Learn & Career",
       "items": [
         {
-          "title": "21ar/open-ui",
-          "url": "https://github.com/21ar/open-ui",
-          "source": "github",
-          "source_label": "GitHub",
-          "why": "Studying solid UI design patterns will help you polish the frontend user experience of your early projects.",
-          "summary": "Open UI offers a collection of real-world user interface interactions, motion designs, and styling guidelines.",
+          "title": "The Grug Brained Developer (2022)",
+          "url": "https://grugbrain.dev/",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "why": "It offers timeless advice on practical programming and simplicity that every CS student should read.",
+          "summary": "This classic humorous article breaks down software engineering wisdom into simple principles about avoiding complexity.",
           "signal": {
-            "metric": "stars",
-            "value": 4268
+            "metric": "points",
+            "value": 581
           },
-          "published_at": "2026-12-21T06:15:06Z",
-          "relevance": 0.88
+          "published_at": "2026-12-25T13:35:44Z",
+          "relevance": 0.92
         }
       ]
     },
@@ -123,46 +123,18 @@
       "title": "Tech Discussion",
       "items": [
         {
-          "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-          "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+          "title": "Bash is the only tool a coding agent needs",
+          "url": "https://ytimesy.com/blog/bash-only",
           "source": "hackernews",
           "source_label": "Hacker News",
-          "why": "This shift by the industry's biggest chipmaker significantly impacts the future landscape of software development.",
-          "summary": "Nvidia announced it is expanding beyond chip manufacturing to directly train and release frontier AI models.",
+          "why": "It explains core concepts behind building practical AI coding agents with simple tools.",
+          "summary": "This post discusses how simple command-line tools like Bash are often all an AI agent needs to perform tasks.",
           "signal": {
             "metric": "points",
-            "value": 1095
+            "value": 60
           },
-          "published_at": "2026-12-24T11:33:09Z",
-          "relevance": 0.95
-        },
-        {
-          "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-          "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "why": "Understanding how to isolate untrusted AI code execution is a critical concept for backend engineering.",
-          "summary": "This article compares Firecracker microVMs and gVisor isolation technology for running automated AI agents safely.",
-          "signal": {
-            "metric": "points",
-            "value": 212
-          },
-          "published_at": "2026-12-23T19:56:25Z",
-          "relevance": 0.85
-        },
-        {
-          "title": "The night sky will change dramatically if SpaceX launches 1 million AI data centers",
-          "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
-          "source": "news",
-          "source_label": "NPR News",
-          "why": "It covers the surprising real-world environmental trade-offs of massive AI compute demands.",
-          "summary": "Astronomers warn that launching thousands of orbital AI data centers could obstruct night sky observations.",
-          "signal": {
-            "metric": "",
-            "value": 0
-          },
-          "published_at": "2026-12-24T10:01:00Z",
-          "relevance": 0.8
+          "published_at": "2026-12-26T00:25:10Z",
+          "relevance": 0.86
         }
       ]
     },
@@ -171,46 +143,46 @@
       "title": "World",
       "items": [
         {
-          "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-          "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+          "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+          "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
           "source": "news",
-          "source_label": "BBC World",
-          "why": "This is a major update on the ongoing geopolitical situation in Europe.",
-          "summary": "Ukrainian and Russian leaders confirmed that a temporary holiday ceasefire is holding across most sectors.",
+          "source_label": "NPR News",
+          "why": "It highlights major political and trade decisions affecting global AI hardware supply chains.",
+          "summary": "The US president announced upcoming legislation to restrict exports of advanced computing chips to China.",
           "signal": {
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-24T17:14:35Z",
-          "relevance": 0.9
+          "published_at": "2026-12-25T10:56:42Z",
+          "relevance": 0.84
         },
         {
           "title": "Sale of Meta smart glasses banned in Netherlands",
           "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
           "source": "news",
           "source_label": "BBC World",
-          "why": "It highlights international regulatory compliance challenges surrounding wearable AI technology.",
-          "summary": "Dutch authorities banned sales of Meta's smart glasses following formal assessments regarding user privacy risks.",
+          "why": "It keeps you updated on major tech privacy regulations impacting mainstream consumer products.",
+          "summary": "Dutch authorities banned sales of Meta smart glasses due to privacy concerns regarding their data collection.",
           "signal": {
             "metric": "",
             "value": 0
           },
           "published_at": "2026-12-24T16:40:54Z",
-          "relevance": 0.85
+          "relevance": 0.78
         }
       ]
     }
   ],
   "readout": {
-    "scanned": 104,
-    "kept": 12,
+    "scanned": 105,
+    "kept": 10,
     "levels": [
       {
         "v": 0.25,
         "kept": false
       },
       {
-        "v": 0.9,
+        "v": 0.85,
         "kept": true
       },
       {
@@ -218,15 +190,51 @@
         "kept": false
       },
       {
-        "v": 0.25,
+        "v": 0.88,
+        "kept": true
+      },
+      {
+        "v": 0.143,
         "kept": false
       },
       {
-        "v": 0.25,
+        "v": 0.143,
         "kept": false
       },
       {
-        "v": 0.85,
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.92,
         "kept": true
       },
       {
@@ -251,6 +259,70 @@
       },
       {
         "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.86,
+        "kept": true
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.78,
+        "kept": true
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.84,
+        "kept": true
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.0,
         "kept": false
       },
       {
@@ -258,135 +330,23 @@
         "kept": true
       },
       {
-        "v": 0.88,
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.79,
         "kept": true
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
       },
       {
         "v": 0.82,
-        "kept": true
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.9,
-        "kept": true
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.85,
-        "kept": true
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.8,
-        "kept": true
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.75,
-        "kept": true
-      },
-      {
-        "v": 0.88,
         "kept": true
       },
       {
@@ -394,8 +354,20 @@
         "kept": false
       },
       {
-        "v": 0.78,
-        "kept": true
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
       },
       {
         "v": 0.0,
