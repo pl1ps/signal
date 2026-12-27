@@ -1,197 +1,58 @@
 {
-  "generated_at": "2026-12-26T02:18:36.992298Z",
+  "generated_at": "2026-12-27T01:29:14.972171Z",
   "generator_version": 1,
-  "sections": [
-    {
-      "id": "ai-tools",
-      "title": "AI & Tools",
-      "items": [
-        {
-          "title": "Getting Started with Open Models",
-          "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "why": "It is an accessible guide for anyone starting out with running open-source AI models locally.",
-          "summary": "This article serves as a beginner-friendly tutorial for downloading, setting up, and experimenting with open LLMs.",
-          "signal": {
-            "metric": "points",
-            "value": 1388
-          },
-          "published_at": "2026-12-21T14:59:51Z",
-          "relevance": 0.95
-        },
-        {
-          "title": "yetone/alma",
-          "url": "https://github.com/yetone/alma",
-          "source": "github",
-          "source_label": "GitHub",
-          "why": "It is a practical open-source GUI for exploring how AI agents operate across platforms.",
-          "summary": "Alma is a cross-platform desktop and mobile app for managing and interacting with AI agents.",
-          "signal": {
-            "metric": "stars",
-            "value": 4998
-          },
-          "published_at": "2026-12-24T12:09:19Z",
-          "relevance": 0.85
-        },
-        {
-          "title": "taehnkim/webxtract",
-          "url": "https://github.com/taehnkim/webxtract",
-          "source": "github",
-          "source_label": "GitHub",
-          "why": "It demonstrates how lightweight machine learning models can solve routine web development tasks efficiently.",
-          "summary": "Webxtract is a tiny 99KB machine learning model engineered to parse and extract structured data from HTML.",
-          "signal": {
-            "metric": "stars",
-            "value": 925
-          },
-          "published_at": "2026-12-21T00:55:36Z",
-          "relevance": 0.82
-        }
-      ]
-    },
-    {
-      "id": "code-projects",
-      "title": "Code & Projects",
-      "items": [
-        {
-          "title": "Abomination81/magic-scraper",
-          "url": "https://github.com/Abomination81/magic-scraper",
-          "source": "github",
-          "source_label": "GitHub",
-          "why": "It is a practical Python project that helps early developers learn web scraping and data extraction.",
-          "summary": "Magic-scraper is a terminal-based Python tool for extracting structured data from web pages and documents.",
-          "signal": {
-            "metric": "stars",
-            "value": 533
-          },
-          "published_at": "2026-12-24T22:23:31Z",
-          "relevance": 0.88
-        },
-        {
-          "title": "Show HN: Open-source Pixel Art games harness",
-          "url": "https://pixelart.studio/",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "why": "It provides a great example of combining lightweight languages for game development.",
-          "summary": "This open-source game harness lets developers quickly create pixel art games using Rust and Lua.",
-          "signal": {
-            "metric": "points",
-            "value": 76
-          },
-          "published_at": "2026-12-25T11:34:31Z",
-          "relevance": 0.8
-        },
-        {
-          "title": "Sujalx77/Rustyrar",
-          "url": "https://github.com/Sujalx77/Rustyrar",
-          "source": "github",
-          "source_label": "GitHub",
-          "why": "It is a clean open-source desktop app showcasing modern Rust and web frontend integration.",
-          "summary": "Rustyrar is a multi-threaded desktop archive manager application built with Rust and the Tauri v2 framework.",
-          "signal": {
-            "metric": "stars",
-            "value": 927
-          },
-          "published_at": "2026-12-20T07:32:49Z",
-          "relevance": 0.79
-        }
-      ]
-    },
-    {
-      "id": "learn-career",
-      "title": "Learn & Career",
-      "items": [
-        {
-          "title": "The Grug Brained Developer (2022)",
-          "url": "https://grugbrain.dev/",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "why": "It offers timeless advice on practical programming and simplicity that every CS student should read.",
-          "summary": "This classic humorous article breaks down software engineering wisdom into simple principles about avoiding complexity.",
-          "signal": {
-            "metric": "points",
-            "value": 581
-          },
-          "published_at": "2026-12-25T13:35:44Z",
-          "relevance": 0.92
-        }
-      ]
-    },
-    {
-      "id": "tech-discussion",
-      "title": "Tech Discussion",
-      "items": [
-        {
-          "title": "Bash is the only tool a coding agent needs",
-          "url": "https://ytimesy.com/blog/bash-only",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "why": "It explains core concepts behind building practical AI coding agents with simple tools.",
-          "summary": "This post discusses how simple command-line tools like Bash are often all an AI agent needs to perform tasks.",
-          "signal": {
-            "metric": "points",
-            "value": 60
-          },
-          "published_at": "2026-12-26T00:25:10Z",
-          "relevance": 0.86
-        }
-      ]
-    },
-    {
-      "id": "world",
-      "title": "World",
-      "items": [
-        {
-          "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-          "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-          "source": "news",
-          "source_label": "NPR News",
-          "why": "It highlights major political and trade decisions affecting global AI hardware supply chains.",
-          "summary": "The US president announced upcoming legislation to restrict exports of advanced computing chips to China.",
-          "signal": {
-            "metric": "",
-            "value": 0
-          },
-          "published_at": "2026-12-25T10:56:42Z",
-          "relevance": 0.84
-        },
-        {
-          "title": "Sale of Meta smart glasses banned in Netherlands",
-          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-          "source": "news",
-          "source_label": "BBC World",
-          "why": "It keeps you updated on major tech privacy regulations impacting mainstream consumer products.",
-          "summary": "Dutch authorities banned sales of Meta smart glasses due to privacy concerns regarding their data collection.",
-          "signal": {
-            "metric": "",
-            "value": 0
-          },
-          "published_at": "2026-12-24T16:40:54Z",
-          "relevance": 0.78
-        }
-      ]
-    }
-  ],
+  "sections": [],
   "readout": {
-    "scanned": 105,
-    "kept": 10,
+    "scanned": 100,
+    "kept": 0,
     "levels": [
       {
         "v": 0.25,
         "kept": false
       },
       {
-        "v": 0.85,
-        "kept": true
-      },
-      {
         "v": 0.25,
         "kept": false
       },
       {
-        "v": 0.88,
-        "kept": true
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
       },
       {
         "v": 0.143,
@@ -234,10 +95,6 @@
         "kept": false
       },
       {
-        "v": 0.92,
-        "kept": true
-      },
-      {
         "v": 0.143,
         "kept": false
       },
@@ -254,48 +111,12 @@
         "kept": false
       },
       {
-        "v": 0.8,
-        "kept": true
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.86,
-        "kept": true
-      },
-      {
         "v": 0.143,
         "kept": false
       },
       {
         "v": 0.143,
         "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.78,
-        "kept": true
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.84,
-        "kept": true
       },
       {
         "v": 0.143,
@@ -326,8 +147,16 @@
         "kept": false
       },
       {
-        "v": 0.95,
-        "kept": true
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
       },
       {
         "v": 0.0,
@@ -342,12 +171,12 @@
         "kept": false
       },
       {
-        "v": 0.79,
-        "kept": true
+        "v": 0.0,
+        "kept": false
       },
       {
-        "v": 0.82,
-        "kept": true
+        "v": 0.0,
+        "kept": false
       },
       {
         "v": 0.0,
