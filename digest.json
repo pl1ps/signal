@@ -1,18 +1,295 @@
 {
-  "generated_at": "2026-12-27T01:29:14.972171Z",
+  "generated_at": "2026-12-28T02:06:48.284169Z",
   "generator_version": 1,
-  "sections": [],
+  "sections": [
+    {
+      "id": "ai-tools",
+      "title": "AI & Tools",
+      "items": [
+        {
+          "title": "gwevans/skills",
+          "url": "https://github.com/gwevans/skills",
+          "source": "github",
+          "source_label": "GitHub",
+          "why": "It provides useful, practical tools you can integrate into AI coding assistants to automate programming workflows.",
+          "summary": "This project offers a collection of pre-built capabilities that help automated AI coding agents perform software development tasks.",
+          "signal": {
+            "metric": "stars",
+            "value": 790
+          },
+          "published_at": "2026-12-22T23:08:52Z",
+          "relevance": 0.88
+        },
+        {
+          "title": "yetone/alma",
+          "url": "https://github.com/yetone/alma",
+          "source": "github",
+          "source_label": "GitHub",
+          "why": "It gives you a multi-platform graphical interface to easily test and manage AI agents on your own devices.",
+          "summary": "Alma is an open-source application harness and graphical interface that lets you run and control AI software agents across desktop and mobile devices.",
+          "signal": {
+            "metric": "stars",
+            "value": 6987
+          },
+          "published_at": "2026-12-24T12:09:19Z",
+          "relevance": 0.82
+        },
+        {
+          "title": "adaptyteam/paywall-expert",
+          "url": "https://github.com/adaptyteam/paywall-expert",
+          "source": "github",
+          "source_label": "GitHub",
+          "why": "It illustrates how developer AI assistants can be extended with specialized domain knowledge to solve real business tasks.",
+          "summary": "Paywall Expert is a specialized skill extension for Claude Code that assists software developers in making app monetization and pricing decisions.",
+          "signal": {
+            "metric": "stars",
+            "value": 1239
+          },
+          "published_at": "2026-12-24T01:17:11Z",
+          "relevance": 0.8
+        },
+        {
+          "title": "erfanzar/inferrax",
+          "url": "https://github.com/erfanzar/inferrax",
+          "source": "github",
+          "source_label": "GitHub",
+          "why": "It is an interesting open-source project demonstrating how to run large AI models efficiently on standard Mac hardware.",
+          "summary": "Inferrax is an open-source engine built in Rust that enables Mac computers to efficiently run massive 95-billion parameter AI models locally.",
+          "signal": {
+            "metric": "stars",
+            "value": 965
+          },
+          "published_at": "2026-12-22T23:17:36Z",
+          "relevance": 0.78
+        }
+      ]
+    },
+    {
+      "id": "code-projects",
+      "title": "Code & Projects",
+      "items": [
+        {
+          "title": "context-dot-dev/blood-browser",
+          "url": "https://github.com/context-dot-dev/blood-browser",
+          "source": "github",
+          "source_label": "GitHub",
+          "why": "It is a unique open-source project showing how browser automation and AI agent integration work under the hood.",
+          "summary": "Blood Browser is an all-in-one headless browser built from scratch that supports web automation, screenshots, and AI tool protocols.",
+          "signal": {
+            "metric": "stars",
+            "value": 3345
+          },
+          "published_at": "2026-12-25T22:36:33Z",
+          "relevance": 0.77
+        },
+        {
+          "title": "everettjf/PocketNT",
+          "url": "https://github.com/everettjf/PocketNT",
+          "source": "github",
+          "source_label": "GitHub",
+          "why": "It is a creative low-level systems project demonstrating how desktop software can run on mobile operating systems.",
+          "summary": "PocketNT is an open-source project that allows Windows programs to run natively on ARM-based Android devices without needing virtual machines.",
+          "signal": {
+            "metric": "stars",
+            "value": 1314
+          },
+          "published_at": "2026-12-26T01:02:34Z",
+          "relevance": 0.74
+        }
+      ]
+    },
+    {
+      "id": "learn-career",
+      "title": "Learn & Career",
+      "items": [
+        {
+          "title": "Pulling up the ladder, locking down the future",
+          "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "why": "It offers valuable perspective on the current software job market and early-career realities for CS students.",
+          "summary": "This article analyzes changing hiring practices in software engineering and the hurdles entry-level developers face when entering the industry.",
+          "signal": {
+            "metric": "points",
+            "value": 1066
+          },
+          "published_at": "2026-12-27T15:02:38Z",
+          "relevance": 0.85
+        }
+      ]
+    },
+    {
+      "id": "tech-discussion",
+      "title": "Tech Discussion",
+      "items": [
+        {
+          "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "why": "It shows how quickly powerful AI capabilities are becoming accessible to individual developers without expensive cloud servers.",
+          "summary": "This article examines how state-of-the-art open AI models become optimized enough to run on personal laptops within roughly eleven months of release.",
+          "signal": {
+            "metric": "points",
+            "value": 1171
+          },
+          "published_at": "2026-12-26T16:19:19Z",
+          "relevance": 0.85
+        },
+        {
+          "title": "The president is now in charge of picking the head of the Copyright Office",
+          "url": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
+          "source": "news",
+          "source_label": "NPR News",
+          "why": "It explains important legal governance shifts that could affect how AI models use copyrighted software and text.",
+          "summary": "A change shifting Copyright Office leadership appointments to the US president has raised concerns over policy neutrality during ongoing legal cases regarding AI training data.",
+          "signal": {
+            "metric": "",
+            "value": 0
+          },
+          "published_at": "2026-12-27T10:00:00Z",
+          "relevance": 0.76
+        },
+        {
+          "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+          "url": "https://www.nippon.com/en/articles/-/58275",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "why": "It offers insight into how AI adoption is impacting tech jobs and labor trends globally.",
+          "summary": "Japan selected 'gyurareru'—a term describing job loss due to AI automation—as its word of the year amid changing workforce trends.",
+          "signal": {
+            "metric": "points",
+            "value": 520
+          },
+          "published_at": "2026-12-27T09:16:39Z",
+          "relevance": 0.75
+        },
+        {
+          "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "why": "It highlights the immense physical hardware infrastructure driving the current wave of AI development.",
+          "summary": "Reports indicate Nvidia's AI processors now require up to nine percent of the world's advanced chip-manufacturing capacity.",
+          "signal": {
+            "metric": "points",
+            "value": 355
+          },
+          "published_at": "2026-12-27T13:29:24Z",
+          "relevance": 0.72
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "items": [
+        {
+          "title": "Serbia's student-led movement declares victory in presidential election",
+          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+          "source": "news",
+          "source_label": "BBC World",
+          "why": "It covers a major global news story about a student-led political movement winning a national election.",
+          "summary": "A student-led movement in Serbia achieved a major political milestone as its presidential candidate declared victory with over 80 percent of preliminary votes.",
+          "signal": {
+            "metric": "",
+            "value": 0
+          },
+          "published_at": "2026-12-27T21:08:48Z",
+          "relevance": 0.85
+        },
+        {
+          "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+          "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+          "source": "news",
+          "source_label": "NPR News",
+          "why": "It provides crucial updates on a major international public health crisis.",
+          "summary": "Health officials in the Democratic Republic of Congo reported over 14,000 cases and 7,000 deaths since an Ebola outbreak began in May.",
+          "signal": {
+            "metric": "",
+            "value": 0
+          },
+          "published_at": "2026-12-27T19:07:38Z",
+          "relevance": 0.8
+        },
+        {
+          "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+          "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+          "source": "news",
+          "source_label": "BBC World",
+          "why": "It reports on significant civil unrest and political volatility in the Middle East.",
+          "summary": "Riot police used stun grenades in Tel Aviv after hundreds of pro-government demonstrators breached barricades on a primary highway.",
+          "signal": {
+            "metric": "",
+            "value": 0
+          },
+          "published_at": "2026-12-27T09:13:58Z",
+          "relevance": 0.78
+        },
+        {
+          "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+          "source": "news",
+          "source_label": "BBC World",
+          "why": "It keeps you informed on major diplomatic developments and potential political shifts near US borders.",
+          "summary": "The US ambassador to the UN noted political instability in Cuba as regional military activity draws international concern.",
+          "signal": {
+            "metric": "",
+            "value": 0
+          },
+          "published_at": "2026-12-27T08:33:11Z",
+          "relevance": 0.75
+        }
+      ]
+    }
+  ],
   "readout": {
-    "scanned": 100,
-    "kept": 0,
+    "scanned": 99,
+    "kept": 15,
     "levels": [
       {
-        "v": 0.25,
+        "v": 0.82,
+        "kept": true
+      },
+      {
+        "v": 0.143,
         "kept": false
       },
       {
-        "v": 0.25,
+        "v": 0.143,
         "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.85,
+        "kept": true
+      },
+      {
+        "v": 0.78,
+        "kept": true
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.88,
+        "kept": true
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.75,
+        "kept": true
+      },
+      {
+        "v": 0.72,
+        "kept": true
       },
       {
         "v": 0.143,
@@ -39,8 +316,12 @@
         "kept": false
       },
       {
-        "v": 0.143,
-        "kept": false
+        "v": 0.85,
+        "kept": true
+      },
+      {
+        "v": 0.75,
+        "kept": true
       },
       {
         "v": 0.143,
@@ -51,8 +332,16 @@
         "kept": false
       },
       {
+        "v": 0.78,
+        "kept": true
+      },
+      {
         "v": 0.143,
         "kept": false
+      },
+      {
+        "v": 0.8,
+        "kept": true
       },
       {
         "v": 0.143,
@@ -63,48 +352,8 @@
         "kept": false
       },
       {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
-      },
-      {
-        "v": 0.143,
-        "kept": false
+        "v": 0.76,
+        "kept": true
       },
       {
         "v": 0.143,
@@ -143,8 +392,8 @@
         "kept": false
       },
       {
-        "v": 0.0,
-        "kept": false
+        "v": 0.77,
+        "kept": true
       },
       {
         "v": 0.0,
@@ -163,8 +412,12 @@
         "kept": false
       },
       {
-        "v": 0.0,
-        "kept": false
+        "v": 0.74,
+        "kept": true
+      },
+      {
+        "v": 0.8,
+        "kept": true
       },
       {
         "v": 0.0,
@@ -179,20 +432,8 @@
         "kept": false
       },
       {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.0,
-        "kept": false
+        "v": 0.85,
+        "kept": true
       },
       {
         "v": 0.0,
