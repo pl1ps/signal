@@ -1,94 +1,106 @@
 {
-  "generated_at": "2026-12-30T02:41:31.050857Z",
+  "generated_at": "2026-12-31T02:37:24.472430Z",
   "generator_version": 1,
   "sections": [
     {
-      "id": "code-projects",
-      "title": "Code & Projects",
+      "id": "ai-tools",
+      "title": "AI & Tools",
       "items": [
-        {
-          "title": "yetone/alma",
-          "url": "https://github.com/yetone/alma",
-          "source": "github",
-          "source_label": "GitHub",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "stars",
-            "value": 8078
-          },
-          "published_at": "2026-12-24T12:09:19Z",
-          "relevance": 0.0
-        },
         {
           "title": "andrew-babo/gflow4ai",
           "url": "https://github.com/andrew-babo/gflow4ai",
           "source": "github",
           "source_label": "GitHub",
-          "why": "",
-          "summary": "",
+          "why": "It provides a free open-source tool for AI agents like Claude or ChatGPT to create images and videos automatically.",
+          "summary": "GFlow4AI is a Windows application that connects AI coding agents to Google Flow accounts using standard API interfaces.",
           "signal": {
             "metric": "stars",
-            "value": 2084
+            "value": 2126
           },
           "published_at": "2026-12-29T09:47:29Z",
-          "relevance": 0.0
+          "relevance": 0.88
         },
         {
-          "title": "AgentlyLabs/OpenFactory",
-          "url": "https://github.com/AgentlyLabs/OpenFactory",
+          "title": "DeadInternetStudios/wet-pixels",
+          "url": "https://github.com/DeadInternetStudios/wet-pixels",
           "source": "github",
           "source_label": "GitHub",
-          "why": "",
-          "summary": "",
+          "why": "It offers a practical Python toolkit and AI agent integration for adding dynamic lighting to pixel art game projects.",
+          "summary": "Wet-pixels is a tool that allows AI agents and Python developers to generate pixel art with real-time 3D lighting and weather effects in Godot.",
           "signal": {
             "metric": "stars",
-            "value": 1190
+            "value": 2198
           },
-          "published_at": "2026-12-24T15:28:49Z",
-          "relevance": 0.0
+          "published_at": "2026-12-30T17:21:59Z",
+          "relevance": 0.85
         },
         {
           "title": "AliSharjeell/BUADive",
           "url": "https://github.com/AliSharjeell/BUADive",
           "source": "github",
           "source_label": "GitHub",
-          "why": "",
-          "summary": "",
+          "why": "It is an open-source computer-use AI agent built in Rust that lets you interrupt and redirect tasks while it works.",
+          "summary": "BUADive is a high-speed agent framework that allows users to interact with their computer using voice controls while tasks execute in real time.",
           "signal": {
             "metric": "stars",
-            "value": 1011
+            "value": 1317
           },
           "published_at": "2026-12-25T15:26:17Z",
-          "relevance": 0.0
-        },
+          "relevance": 0.82
+        }
+      ]
+    },
+    {
+      "id": "code-projects",
+      "title": "Code & Projects",
+      "items": [
         {
-          "title": "SandAI-org/MAGI-2",
-          "url": "https://github.com/SandAI-org/MAGI-2",
+          "title": "zhinea/tinydroid",
+          "url": "https://github.com/zhinea/tinydroid",
           "source": "github",
           "source_label": "GitHub",
-          "why": "",
-          "summary": "",
+          "why": "It is an impressive open-source project showing how to run Android apps in extremely lightweight environments.",
+          "summary": "TinyDroid is an open-source emulator that runs Android 11 apps using only 50 MB of RAM without requiring a virtual machine.",
           "signal": {
             "metric": "stars",
-            "value": 684
+            "value": 3734
           },
-          "published_at": "2026-12-28T14:07:39Z",
-          "relevance": 0.0
+          "published_at": "2026-12-28T04:20:34Z",
+          "relevance": 0.84
+        }
+      ]
+    },
+    {
+      "id": "learn-career",
+      "title": "Learn & Career",
+      "items": [
+        {
+          "title": "How LLMs work, an intuitive and visual guide",
+          "url": "https://www.jonathanlhuang.com/llms/",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "why": "It gives you a clear, intuitive visual explanation of how Large Language Models work without overwhelming technical jargon.",
+          "summary": "This visual guide breaks down the core architecture and inner mechanics of LLMs using simple diagrams designed for beginners.",
+          "signal": {
+            "metric": "points",
+            "value": 768
+          },
+          "published_at": "2026-12-30T16:38:29Z",
+          "relevance": 0.95
         },
         {
-          "title": "saieno/FF6-HD2D",
-          "url": "https://github.com/saieno/FF6-HD2D",
-          "source": "github",
-          "source_label": "GitHub",
-          "why": "",
-          "summary": "",
+          "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+          "url": "https://news.ycombinator.com/item?id=51090202",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "why": "It highlights potential red flags and security concerns to watch out for during technical job interviews.",
+          "summary": "Software developers are discussing whether technical screening platforms requiring intrusive system permissions on personal computers are acceptable standard practice.",
           "signal": {
-            "metric": "stars",
-            "value": 675
+            "metric": "points",
+            "value": 1092
           },
-          "published_at": "2026-12-26T19:43:08Z",
-          "relevance": 0.0
+          "published_at": "2026-12-28T16:44:20Z",
+          "relevance": 0.92
         }
       ]
     },
@@ -97,88 +109,32 @@
       "title": "Tech Discussion",
       "items": [
         {
-          "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
-          "url": "https://github.com/colombo-77/trapman",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "why": "",
-          "summary": "",
+          "title": "Hacker steals Google's powerful AI code, feds search for attacker",
+          "url": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
+          "source": "news",
+          "source_label": "NPR News",
+          "why": "It covers a major security incident involving Google's flagship Gemini AI model source code.",
+          "summary": "Federal authorities are investigating a cyber attack where hackers used stolen employee credentials to exfiltrate proprietary source code powering Google Gemini.",
           "signal": {
-            "metric": "points",
-            "value": 72
+            "metric": "",
+            "value": 0
           },
-          "published_at": "2026-12-29T11:30:35Z",
-          "relevance": 0.0
+          "published_at": "2026-12-30T17:16:54Z",
+          "relevance": 0.9
         },
         {
-          "title": "Ask HN: With cheap cracked LLMs – will jailbreaking \"freemium\" services bloom?",
-          "url": "https://news.ycombinator.com/item?id=51104172",
+          "title": "A 26-year-old glibc bug that gives you root without a password",
+          "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
           "source": "hackernews",
           "source_label": "Hacker News",
-          "why": "",
-          "summary": "",
+          "why": "It details a major newly disclosed flaw in fundamental Linux systems software.",
+          "summary": "Security researchers uncovered a 26-year-old vulnerability in glibc, the standard C library for Linux, that allows unauthorized users to gain administrator root access.",
           "signal": {
             "metric": "points",
-            "value": 70
+            "value": 1399
           },
-          "published_at": "2026-12-29T14:28:09Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "Unauthorized exfiltration from a testing environment",
-          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "points",
-            "value": 1556
-          },
-          "published_at": "2026-12-29T14:16:35Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-          "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "points",
-            "value": 698
-          },
-          "published_at": "2026-12-29T11:37:46Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "Ask HN: Best short but information dense books?",
-          "url": "https://news.ycombinator.com/item?id=51109767",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "points",
-            "value": 323
-          },
-          "published_at": "2026-12-29T20:50:58Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
-          "url": "https://github.com/constantterm/gln",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "points",
-            "value": 297
-          },
-          "published_at": "2026-12-29T11:58:22Z",
-          "relevance": 0.0
+          "published_at": "2026-12-29T20:01:30Z",
+          "relevance": 0.87
         }
       ]
     },
@@ -187,295 +143,239 @@
       "title": "World",
       "items": [
         {
-          "title": "Cuba backlash puts distance between US and European allies",
-          "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+          "title": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
           "source": "news",
-          "source_label": "BBC World",
-          "why": "",
-          "summary": "",
+          "source_label": "Al Jazeera",
+          "why": "It covers critical news on escalating military conflicts impacting global trade and shipping.",
+          "summary": "Oil tankers caught fire in the Strait of Hormuz after striking sea mines amid rising military tensions between the US and Iran.",
           "signal": {
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-30T01:33:11Z",
-          "relevance": 0.0
+          "published_at": "2026-12-31T00:00:00Z",
+          "relevance": 0.82
         },
         {
-          "title": "Cubans tell of anxiety and fears over what could follow US strikes",
-          "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+          "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
           "source": "news",
           "source_label": "BBC World",
-          "why": "",
-          "summary": "",
+          "why": "It keeps you updated on major ongoing international developments regarding the war in Ukraine.",
+          "summary": "A second 48-hour New Year truce has taken effect between Russia and Ukraine following recent deadly strikes.",
           "signal": {
             "metric": "",
             "value": 0
           },
-          "published_at": "2026-12-29T21:34:32Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "Google says cutting-edge AI code stolen in Christmas hack",
-          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-          "source": "news",
-          "source_label": "BBC World",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "",
-            "value": 0
-          },
-          "published_at": "2026-12-30T02:07:18Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "Adoption rights campaigner Philomena Lee dies aged 93",
-          "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-          "source": "news",
-          "source_label": "BBC World",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "",
-            "value": 0
-          },
-          "published_at": "2026-12-30T00:47:02Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-          "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-          "source": "news",
-          "source_label": "BBC World",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "",
-            "value": 0
-          },
-          "published_at": "2026-12-30T02:07:07Z",
-          "relevance": 0.0
-        },
-        {
-          "title": "Texas Landowners push back against the Trump administration's border wall plans",
-          "url": "https://www.npr.org/2026/12/29/nx-s1-6073039/border-wall-rio-grande-texas-trump",
-          "source": "news",
-          "source_label": "NPR News",
-          "why": "",
-          "summary": "",
-          "signal": {
-            "metric": "",
-            "value": 0
-          },
-          "published_at": "2026-12-29T21:46:38Z",
-          "relevance": 0.0
+          "published_at": "2026-12-30T21:03:27Z",
+          "relevance": 0.8
         }
       ]
     }
   ],
   "readout": {
-    "scanned": 103,
-    "kept": 18,
+    "scanned": 100,
+    "kept": 10,
     "levels": [
       {
-        "v": 0.55,
+        "v": 0.85,
         "kept": true
       },
       {
-        "v": 0.55,
+        "v": 0.88,
         "kept": true
       },
       {
-        "v": 0.55,
+        "v": 0.25,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.82,
         "kept": true
       },
       {
-        "v": 0.55,
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.95,
         "kept": true
       },
       {
-        "v": 0.55,
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.8,
         "kept": true
       },
       {
-        "v": 0.55,
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.9,
         "kept": true
       },
       {
-        "v": 0.55,
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.82,
         "kept": true
       },
       {
-        "v": 0.55,
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.84,
         "kept": true
       },
       {
-        "v": 0.55,
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.87,
         "kept": true
       },
       {
-        "v": 0.55,
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.92,
         "kept": true
       },
       {
-        "v": 0.55,
-        "kept": true
+        "v": 0.0,
+        "kept": false
       },
       {
-        "v": 0.55,
-        "kept": true
+        "v": 0.0,
+        "kept": false
       },
       {
-        "v": 0.55,
-        "kept": true
+        "v": 0.0,
+        "kept": false
       },
       {
-        "v": 0.55,
-        "kept": true
+        "v": 0.0,
+        "kept": false
       },
       {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
-      },
-      {
-        "v": 0.55,
-        "kept": true
+        "v": 0.0,
+        "kept": false
       }
     ]
   },
@@ -487,6 +387,6 @@
       "news"
     ],
     "sources_failed": [],
-    "ai_used": false
+    "ai_used": true
   }
 }
