@@ -1,189 +1,22 @@
 {
-  "generated_at": "2026-12-31T02:37:24.472430Z",
+  "generated_at": "2027-01-01T02:43:01.555120Z",
   "generator_version": 1,
-  "sections": [
-    {
-      "id": "ai-tools",
-      "title": "AI & Tools",
-      "items": [
-        {
-          "title": "andrew-babo/gflow4ai",
-          "url": "https://github.com/andrew-babo/gflow4ai",
-          "source": "github",
-          "source_label": "GitHub",
-          "why": "It provides a free open-source tool for AI agents like Claude or ChatGPT to create images and videos automatically.",
-          "summary": "GFlow4AI is a Windows application that connects AI coding agents to Google Flow accounts using standard API interfaces.",
-          "signal": {
-            "metric": "stars",
-            "value": 2126
-          },
-          "published_at": "2026-12-29T09:47:29Z",
-          "relevance": 0.88
-        },
-        {
-          "title": "DeadInternetStudios/wet-pixels",
-          "url": "https://github.com/DeadInternetStudios/wet-pixels",
-          "source": "github",
-          "source_label": "GitHub",
-          "why": "It offers a practical Python toolkit and AI agent integration for adding dynamic lighting to pixel art game projects.",
-          "summary": "Wet-pixels is a tool that allows AI agents and Python developers to generate pixel art with real-time 3D lighting and weather effects in Godot.",
-          "signal": {
-            "metric": "stars",
-            "value": 2198
-          },
-          "published_at": "2026-12-30T17:21:59Z",
-          "relevance": 0.85
-        },
-        {
-          "title": "AliSharjeell/BUADive",
-          "url": "https://github.com/AliSharjeell/BUADive",
-          "source": "github",
-          "source_label": "GitHub",
-          "why": "It is an open-source computer-use AI agent built in Rust that lets you interrupt and redirect tasks while it works.",
-          "summary": "BUADive is a high-speed agent framework that allows users to interact with their computer using voice controls while tasks execute in real time.",
-          "signal": {
-            "metric": "stars",
-            "value": 1317
-          },
-          "published_at": "2026-12-25T15:26:17Z",
-          "relevance": 0.82
-        }
-      ]
-    },
-    {
-      "id": "code-projects",
-      "title": "Code & Projects",
-      "items": [
-        {
-          "title": "zhinea/tinydroid",
-          "url": "https://github.com/zhinea/tinydroid",
-          "source": "github",
-          "source_label": "GitHub",
-          "why": "It is an impressive open-source project showing how to run Android apps in extremely lightweight environments.",
-          "summary": "TinyDroid is an open-source emulator that runs Android 11 apps using only 50 MB of RAM without requiring a virtual machine.",
-          "signal": {
-            "metric": "stars",
-            "value": 3734
-          },
-          "published_at": "2026-12-28T04:20:34Z",
-          "relevance": 0.84
-        }
-      ]
-    },
-    {
-      "id": "learn-career",
-      "title": "Learn & Career",
-      "items": [
-        {
-          "title": "How LLMs work, an intuitive and visual guide",
-          "url": "https://www.jonathanlhuang.com/llms/",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "why": "It gives you a clear, intuitive visual explanation of how Large Language Models work without overwhelming technical jargon.",
-          "summary": "This visual guide breaks down the core architecture and inner mechanics of LLMs using simple diagrams designed for beginners.",
-          "signal": {
-            "metric": "points",
-            "value": 768
-          },
-          "published_at": "2026-12-30T16:38:29Z",
-          "relevance": 0.95
-        },
-        {
-          "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
-          "url": "https://news.ycombinator.com/item?id=51090202",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "why": "It highlights potential red flags and security concerns to watch out for during technical job interviews.",
-          "summary": "Software developers are discussing whether technical screening platforms requiring intrusive system permissions on personal computers are acceptable standard practice.",
-          "signal": {
-            "metric": "points",
-            "value": 1092
-          },
-          "published_at": "2026-12-28T16:44:20Z",
-          "relevance": 0.92
-        }
-      ]
-    },
-    {
-      "id": "tech-discussion",
-      "title": "Tech Discussion",
-      "items": [
-        {
-          "title": "Hacker steals Google's powerful AI code, feds search for attacker",
-          "url": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
-          "source": "news",
-          "source_label": "NPR News",
-          "why": "It covers a major security incident involving Google's flagship Gemini AI model source code.",
-          "summary": "Federal authorities are investigating a cyber attack where hackers used stolen employee credentials to exfiltrate proprietary source code powering Google Gemini.",
-          "signal": {
-            "metric": "",
-            "value": 0
-          },
-          "published_at": "2026-12-30T17:16:54Z",
-          "relevance": 0.9
-        },
-        {
-          "title": "A 26-year-old glibc bug that gives you root without a password",
-          "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "why": "It details a major newly disclosed flaw in fundamental Linux systems software.",
-          "summary": "Security researchers uncovered a 26-year-old vulnerability in glibc, the standard C library for Linux, that allows unauthorized users to gain administrator root access.",
-          "signal": {
-            "metric": "points",
-            "value": 1399
-          },
-          "published_at": "2026-12-29T20:01:30Z",
-          "relevance": 0.87
-        }
-      ]
-    },
-    {
-      "id": "world",
-      "title": "World",
-      "items": [
-        {
-          "title": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
-          "source": "news",
-          "source_label": "Al Jazeera",
-          "why": "It covers critical news on escalating military conflicts impacting global trade and shipping.",
-          "summary": "Oil tankers caught fire in the Strait of Hormuz after striking sea mines amid rising military tensions between the US and Iran.",
-          "signal": {
-            "metric": "",
-            "value": 0
-          },
-          "published_at": "2026-12-31T00:00:00Z",
-          "relevance": 0.82
-        },
-        {
-          "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-          "source": "news",
-          "source_label": "BBC World",
-          "why": "It keeps you updated on major ongoing international developments regarding the war in Ukraine.",
-          "summary": "A second 48-hour New Year truce has taken effect between Russia and Ukraine following recent deadly strikes.",
-          "signal": {
-            "metric": "",
-            "value": 0
-          },
-          "published_at": "2026-12-30T21:03:27Z",
-          "relevance": 0.8
-        }
-      ]
-    }
-  ],
+  "sections": [],
   "readout": {
-    "scanned": 100,
-    "kept": 10,
+    "scanned": 96,
+    "kept": 0,
     "levels": [
       {
-        "v": 0.85,
-        "kept": true
+        "v": 0.25,
+        "kept": false
       },
       {
-        "v": 0.88,
-        "kept": true
+        "v": 0.25,
+        "kept": false
+      },
+      {
+        "v": 0.25,
+        "kept": false
       },
       {
         "v": 0.25,
@@ -194,16 +27,8 @@
         "kept": false
       },
       {
-        "v": 0.82,
-        "kept": true
-      },
-      {
         "v": 0.143,
         "kept": false
-      },
-      {
-        "v": 0.95,
-        "kept": true
       },
       {
         "v": 0.143,
@@ -246,8 +71,28 @@
         "kept": false
       },
       {
-        "v": 0.8,
-        "kept": true
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
+      },
+      {
+        "v": 0.143,
+        "kept": false
       },
       {
         "v": 0.143,
@@ -274,10 +119,6 @@
         "kept": false
       },
       {
-        "v": 0.9,
-        "kept": true
-      },
-      {
         "v": 0.143,
         "kept": false
       },
@@ -290,48 +131,16 @@
         "kept": false
       },
       {
-        "v": 0.82,
-        "kept": true
+        "v": 0.143,
+        "kept": false
       },
       {
         "v": 0.143,
         "kept": false
       },
       {
-        "v": 0.0,
+        "v": 0.143,
         "kept": false
-      },
-      {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.84,
-        "kept": true
-      },
-      {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.0,
-        "kept": false
-      },
-      {
-        "v": 0.87,
-        "kept": true
       },
       {
         "v": 0.0,
@@ -354,8 +163,28 @@
         "kept": false
       },
       {
-        "v": 0.92,
-        "kept": true
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
+      },
+      {
+        "v": 0.0,
+        "kept": false
       },
       {
         "v": 0.0,
